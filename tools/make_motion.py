@@ -423,6 +423,10 @@ def sc_cta(t, c, k):
 SCENES = [(sc_open, 3.0), (sc_pain, 3.2), (sc_tease, 2.6), (sc_content, 4.0), (sc_points, 4.2),
           (sc_tease3, 2.4), (sc_reveal, 3.6), (sc_cta, 4.4)]
 FADE = 6
+# Reading pace (Hugo 04/12 19:04: 'a bit faster in reading, slow it'): animations play 1.3x slower
+# and every scene stays on screen 1.45x longer, so text holds before the next scene.
+SLOW_ANIM = float(os.environ.get('SLOW_ANIM', 1.3))
+HOLD = float(os.environ.get('HOLD', 1.45))
 
 def progress(im, frac, bg):
     d = ImageDraw.Draw(im)
@@ -434,19 +438,19 @@ BGS = [NAVY, IVORY, NAVY, IVORY, IVORY, NAVY, IVORY, GOLD]
 
 def build(c, out, workdir):
     os.makedirs(workdir, exist_ok=True)
-    total = sum(d for _, d in SCENES); acc = 0; files = []; k = {}
+    total = sum(d * HOLD for _, d in SCENES); acc = 0; files = []; k = {}
     for idx, (fn, dur) in enumerate(SCENES):
-        n = int(round(dur * FPS)); tmp = os.path.join(workdir, f'_s{idx}.tmp.mp4'); fin = os.path.join(workdir, f's{idx}.mp4')
+        dur = dur * HOLD; n = int(round(dur * FPS)); tmp = os.path.join(workdir, f'_s{idx}.tmp.mp4'); fin = os.path.join(workdir, f's{idx}.mp4')
         prev = None
         if idx:
-            pf, pd = SCENES[idx - 1]; prev = pf(pd - 1 / FPS, c, k).convert('RGB')
+            pf, pd = SCENES[idx - 1]; prev = pf((pd * HOLD - 1 / FPS) / SLOW_ANIM, c, k).convert('RGB')
             progress_frac = (acc - 1 / FPS) / total
         p = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
                               '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '20',
                               '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
         for f in range(n):
             t = f / FPS
-            fr = fn(t, c, k).convert('RGB')
+            fr = fn(t / SLOW_ANIM, c, k).convert('RGB')
             progress(fr, (acc + t) / total, BGS[idx])
             if prev is not None and f < FADE:
                 pv = prev.copy(); progress(pv, (acc + t) / total, BGS[idx - 1])
