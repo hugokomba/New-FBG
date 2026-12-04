@@ -243,10 +243,42 @@ def sc_tease(t, c, k):
         d.polygon([(W / 2 + 300, ay - 40), (W / 2 + 270, ay + 5), (W / 2 + 330, ay + 5)], fill=GOLD)
     return im
 
+def content_pie(im, d, t, c):
+    cx, cy, r = W / 2, 820, 270
+    fp = ease_in_out(seg(t, .5, 2.2)); pct = c['pie_pct']
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=LINE)
+    if fp > 0: d.pieslice((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * pct / 100 * fp + (8 if fp >= 1 else 0), fill=GOLD)
+    d.ellipse((cx - r * .62, cy - r * .62, cx + r * .62, cy + r * .62), fill=IVORY)
+    n = int(round(pct * fp)); lab = (c['pie_prefix'] if fp >= 1 else '') + f'{n}%'
+    paste_c(im, text_img(lab, font('Black', 110), NAVY, 600), cx, cy - 10, 1 + .08 * math.sin(math.pi * seg(t, 2.2, 2.5)))
+    paste_c(im, text_img(c['pie_label'], font('Bold', 40), GOLD, 360), cx, cy + 90, alpha=seg(t, 2.2, 2.5))
+
+def content_date(im, d, t, c):
+    cx, cy = W / 2, 820
+    q = seg(t, .3, .8); y = lerp(cy - 700, cy, back(q) if q < 1 else 1)
+    d.rounded_rectangle((cx - 230, y - 250, cx + 230, y + 250), 36, fill=WHITE, outline=LINE, width=4)
+    d.rounded_rectangle((cx - 230, y - 250, cx + 230, y - 120), 36, fill=RED)
+    d.rectangle((cx - 230, y - 160, cx + 230, y - 120), fill=RED)
+    for rx in (cx - 120, cx + 120): d.rounded_rectangle((rx - 14, y - 280, rx + 14, y - 210), 10, fill=NAVY)
+    ft = font('Bold', 52); m = c['date_month']
+    d.text((cx - d.textlength(m, font=ft) / 2, y - 220), m, font=ft, fill=WHITE)
+    fl = seg(t, .9, 1.9); day = c['date_day'] if fl >= 1 else str(1 + int(fl * 27) % 28)
+    fd = font('Black', 190); d.text((cx - d.textlength(day, font=fd) / 2, y - 120), day, font=fd, fill=NAVY)
+    fy = font('Bold', 46); yr = c['date_year']; d.text((cx - d.textlength(yr, font=fy) / 2, y + 150), yr, font=fy, fill=GREY)
+    if t > 2.0:
+        st = make_stamp(c['date_stamp']); paste_c(im, st, cx + 150, y + 335, lerp(1.8, .6, ease_out(seg(t, 2.0, 2.15))), seg(t, 2.0, 2.08))
+
 def sc_content(t, c, k):
     im = canvas(IVORY); badge(im, c, False); d = ImageDraw.Draw(im)
     p = seg(t, 0, .35)
     paste_c(im, text_img(c['content_title'], font('ExtraBold', 76), NAVY, 920), W / 2, 330, back(p) if p < 1 else 1, p)
+    mode = c.get('content_mode', 'timeline')
+    if mode != 'timeline':
+        (content_pie if mode == 'pie' else content_date)(im, d, t, c)
+        paste_c(im, text_img(c['content'], font('SemiBold', 50), NAVY, 900), W / 2, 1330, alpha=seg(t, 2.6, 3.0))
+        paste_c(im, text_img(c['source'], font('Medium', 34), GREY, 900), W / 2, 1520, alpha=seg(t, 3.0, 3.3))
+        footer(im, c)
+        return im
     # timeline: year-end -> 6 months
     x0, x1, ty = 140, W - 140, 760
     d.rounded_rectangle((x0, ty - 14, x1, ty + 14), 14, fill=LINE)
@@ -326,8 +358,9 @@ def sc_tease3(t, c, k):
 def sc_reveal(t, c, k):
     im = canvas(IVORY); badge(im, c, False); d = ImageDraw.Draw(im)
     p = seg(t, 0, .35)
-    paste_c(im, text_img(c['steps'][2]['t'], font('Black', 104), NAVY, 920), W / 2, 340, back(p) if p < 1 else 1, p)
-    paste_c(im, text_img(c['steps'][2]['s'], font('Medium', 44), GREY, 900), W / 2, 450, alpha=seg(t, .3, .6))
+    ti = text_img(c['steps'][2]['t'], font('Black', 96), NAVY, 940)
+    paste_c(im, ti, W / 2, 260 + ti.height / 2, back(p) if p < 1 else 1, p)
+    paste_c(im, text_img(c['steps'][2]['s'], font('Medium', 44), GREY, 900), W / 2, 300 + ti.height + 20, alpha=seg(t, .3, .6))
     m = ease_out(seg(t, .4, 1.3))
     lx, rx = lerp(-300, W / 2 - 255, m), lerp(W + 300, W / 2 + 255, m)
     cy = 900
@@ -350,7 +383,7 @@ def sc_reveal(t, c, k):
         if q > 0:
             x = W / 2 + (i - 1) * 300; y = 1460
             check_mark(d, x - 110, y, 30, q)
-            paste_tl(im, text_img(c['steps'][i]['short'], font('Bold', 34), NAVY, 220, align='left'), x - 70, y - 22, alpha=q)
+            paste_tl(im, text_img(c['steps'][i]['short'], font('Bold', 30), NAVY, 220, align='left'), x - 72, y - 22, alpha=q)
     footer(im, c)
     return im
 
@@ -362,7 +395,7 @@ def sc_cta(t, c, k):
     # comment box
     by = 800
     d.rounded_rectangle((110, by, W - 110, by + 150), 75, fill=WHITE)
-    typ = typed('START', seg(t, .6, 1.3))
+    typ = typed(c.get('comment_kw', 'START'), seg(t, .6, 1.3))
     d.text((170, by + 40), typ or c['comment_ph'], font=font('Bold', 60) if typ else font('Medium', 48), fill=NAVY if typ else (170, 176, 188))
     if typ and int(t * 3) % 2 == 0 and t < 1.6:
         tx = 170 + d.textlength(typ, font=font('Bold', 60)); d.rectangle((tx + 6, by + 42, tx + 12, by + 110), fill=NAVY)

@@ -1,0 +1,256 @@
+[
+ {
+  "badge": "MARKET ENTRY · DRC",
+  "disclaimer": "General information, not legal advice",
+  "doc_sign": "Signature",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal · structuring"
+   ],
+   [
+    "First Business Group",
+    "On the ground · filings"
+   ]
+  ],
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "comment_ph": "Add a comment…",
+  "tease_3": "And number 3…",
+  "lang": "HOLD_EN",
+  "out": "/home/claude/new-fbg/media/SmartLawyer_PROMO_Holding_EN_03-12-2026_hugo.mp4",
+  "pre_hook": "Running several businesses in one company?",
+  "pre_sub": "Watch this to the end.",
+  "stamp": "RISK!",
+  "doc_title": "COMPANY",
+  "doc_clause": "Liabilities · all activities",
+  "hook_lines": [
+   "One company",
+   "carries mining,",
+   "logistics, services…",
+   "and every risk."
+  ],
+  "sub_hook": "Une société porte toutes les activités… et tous les risques.",
+  "tease": "3 things a holding fixes.",
+  "tease_sub": "Wait for number 3.",
+  "content_title": "The rule",
+  "content_mode": "pie",
+  "pie_pct": 50,
+  "pie_prefix": ">",
+  "pie_label": "of the capital",
+  "content": "Hold more than half of the capital and you are the parent company.",
+  "source": "OHADA Uniform Act on commercial companies, art. 179",
+  "check_title": "What a holding gives you",
+  "steps": [
+   {
+    "t": "Risks separated",
+    "s": "Each activity in its own company",
+    "short": "Risks"
+   },
+   {
+    "t": "Control kept",
+    "s": "Over 50% of capital = parent company",
+    "short": "Control"
+   },
+   {
+    "t": "One door for investors",
+    "s": "They come in at the top, cleanly",
+    "short": "Investors"
+   }
+  ],
+  "tease_3_sub": "is what opens the door to investors.",
+  "cta_kw": "Comment HOLDING",
+  "comment_kw": "HOLDING",
+  "_frames": [
+   [
+    0,
+    1.8
+   ],
+   [
+    1,
+    2.2
+   ],
+   [
+    3,
+    3.4
+   ],
+   [
+    6,
+    2.8
+   ],
+   [
+    7,
+    2.6
+   ]
+  ]
+ },
+ {
+  "badge": "IMPLANTATION · RDC",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "doc_sign": "Signature",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique · structuration"
+   ],
+   [
+    "First Business Group",
+    "Terrain · dépôts et suivi"
+   ]
+  ],
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "comment_ph": "Ajouter un commentaire…",
+  "tease_3": "Et la n°3…",
+  "lang": "HOLD_FR",
+  "out": "/home/claude/new-fbg/media/SmartLawyer_PROMO_Holding_FR_03-12-2026_hugo.mp4",
+  "pre_hook": "Plusieurs activités dans une seule société ?",
+  "pre_sub": "Regardez jusqu'à la fin.",
+  "stamp": "RISQUE !",
+  "doc_title": "SOCIÉTÉ",
+  "doc_clause": "Passif · toutes activités",
+  "hook_lines": [
+   "Une société",
+   "porte les mines,",
+   "la logistique…",
+   "et tous les risques."
+  ],
+  "tease": "3 choses qu'une holding règle.",
+  "tease_sub": "Attendez la n°3.",
+  "content_title": "La règle",
+  "content_mode": "pie",
+  "pie_pct": 50,
+  "pie_prefix": ">",
+  "pie_label": "du capital",
+  "content": "Détenez plus de la moitié du capital : vous êtes la société mère.",
+  "source": "Acte uniforme OHADA (AUSCGIE), art. 179",
+  "check_title": "Ce que vous apporte une holding",
+  "steps": [
+   {
+    "t": "Risques séparés",
+    "s": "Chaque activité dans sa société",
+    "short": "Risques"
+   },
+   {
+    "t": "Contrôle gardé",
+    "s": "Plus de 50 % du capital = société mère",
+    "short": "Contrôle"
+   },
+   {
+    "t": "Une porte pour les investisseurs",
+    "s": "Ils entrent par le haut, proprement",
+    "short": "Investisseurs"
+   }
+  ],
+  "tease_3_sub": "ouvre la porte aux investisseurs.",
+  "cta_kw": "Commentez HOLDING",
+  "comment_kw": "HOLDING",
+  "_frames": [
+   [
+    0,
+    1.8
+   ],
+   [
+    1,
+    2.2
+   ],
+   [
+    3,
+    3.4
+   ],
+   [
+    6,
+    2.8
+   ],
+   [
+    7,
+    2.6
+   ]
+  ]
+ },
+ {
+  "badge": "GLOBAL MOBILITY · DRC",
+  "disclaimer": "General information, not legal advice",
+  "doc_sign": "Signature",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal · permits"
+   ],
+   [
+    "First Business Group",
+    "On the ground · filings"
+   ]
+  ],
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "comment_ph": "Add a comment…",
+  "tease_3": "And number 3…",
+  "lang": "VISA_EN",
+  "out": "/home/claude/new-fbg/media/SmartLawyer_PROMO_VISA_EN_02-12-2026_hugo.mp4",
+  "pre_hook": "Your engineer just landed in Kinshasa…",
+  "pre_sub": "Can he work on Monday?",
+  "stamp": "STOP!",
+  "doc_title": "BUSINESS VISA",
+  "doc_clause": "Purpose · business visit",
+  "hook_lines": [
+   "A business visa",
+   "is not a",
+   "work permit."
+  ],
+  "sub_hook": "Un visa d'affaires n'est pas un permis de travail.",
+  "tease": "3 papers before day one.",
+  "tease_sub": "Wait for number 3.",
+  "content_title": "Since",
+  "content_mode": "date",
+  "date_month": "OCTOBER",
+  "date_day": "9",
+  "date_year": "2025",
+  "date_stamp": "ORDER 075",
+  "content": "Hiring a foreigner without prior authorisation is a serious offence in the DRC.",
+  "source": "Ministerial Order 075 of 9 October 2025",
+  "check_title": "Before day one",
+  "steps": [
+   {
+    "t": "Prior authorisation",
+    "s": "The employer's, before hiring",
+    "short": "Authorisation"
+   },
+   {
+    "t": "Work card",
+    "s": "For each foreign employee",
+    "short": "Work card"
+   },
+   {
+    "t": "Residence papers",
+    "s": "That match the job",
+    "short": "Residence"
+   }
+  ],
+  "tease_3_sub": "is the one people forget.",
+  "cta_kw": "Comment VISA",
+  "comment_kw": "VISA",
+  "_frames": [
+   [
+    0,
+    1.8
+   ],
+   [
+    1,
+    2.2
+   ],
+   [
+    3,
+    3.4
+   ],
+   [
+    6,
+    2.8
+   ],
+   [
+    7,
+    2.6
+   ]
+  ]
+ }
+]
