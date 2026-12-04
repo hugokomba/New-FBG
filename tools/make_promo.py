@@ -94,12 +94,50 @@ def screen_cta(c):
     d.text(((W - d.textlength(t, font=ff)) / 2, H - 120), t, font=ff, fill=NAVY)
     return im
 
+def screen_tease(c, text, sub=None, dots=None):
+    """Anticipation screen (open loop): navy background, teaser that withholds the payoff."""
+    im = Image.new('RGB', (W, H), NAVY); d = ImageDraw.Draw(im)
+    bf = font('Bold', 34); bw = d.textlength(c['badge'], font=bf) + 60
+    d.rounded_rectangle(((W - bw) / 2, 110, (W + bw) / 2, 176), 33, outline=GOLD, width=3)
+    d.text(((W - bw) / 2 + 30, 124), c['badge'], font=bf, fill=GOLD)
+    y = text_block(d, text, font('ExtraBold', 92), 620, (255, 255, 255))
+    if sub: y = text_block(d, sub, font('SemiBold', 46), y + 50, GOLD)
+    if dots:
+        n, lit = dots
+        x0 = W / 2 - (n * 120 - 40) / 2
+        for i in range(n):
+            x = x0 + i * 120
+            if i < lit: d.ellipse((x, y + 90, x + 80, y + 170), fill=GOLD)
+            else: d.ellipse((x, y + 90, x + 80, y + 170), outline=GOLD, width=5)
+            nf = font('Bold', 40); t = '?' if i >= lit else str(i + 1)
+            d.text((x + 40 - d.textlength(t, font=nf) / 2, y + 106), t, font=nf, fill=NAVY if i < lit else GOLD)
+    return im
+
+def progress(img, frac):
+    """Thin gold progress bar at the very top: keeps viewers waiting for the end."""
+    im = img.copy(); d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, W, 14), fill=(220, 214, 200) if im.getpixel((5, 300)) != NAVY else (40, 60, 90))
+    d.rectangle((0, 0, int(W * frac), 14), fill=GOLD if im.getpixel((5, 300)) != GOLD else NAVY)
+    return im
+
 def build(c, out):
-    seq = [(screen_hook(c), 3.2), (screen_context(c), 4.2)]
+    seq = []
+    # Anticipation hooks first (optional keys, the old configs still work)
+    if c.get('pre_hook'): seq.append((screen_tease(c, c['pre_hook'], c.get('pre_sub')), 2.8))
+    seq.append((screen_hook(c), 3.0))
+    if c.get('tease'): seq.append((screen_tease(c, c['tease'], c.get('tease_sub'), (3, 0)), 2.6))
+    seq.append((screen_context(c), 4.2))
     for k in range(3):
+        if k == 2 and c.get('tease_3'):
+            seq.append((screen_tease(c, c['tease_3'], c.get('tease_3_sub'), (3, 2)), 2.2))
         seq.append((screen_check(c, k, k), 1.4))
         seq.append((screen_check(c, k + 1, k), 2.4))
     seq += [(screen_team(c), 3.4), (screen_cta(c), 4.6)]
+    if c.get('pre_hook') or c.get('tease'):
+        tot = sum(d for _, d in seq); acc = 0; s2 = []
+        for img, dur in seq:
+            acc += dur; s2.append((progress(img, acc / tot), dur))
+        seq = s2
     proc = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'rgb24',
                              '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                              '-i', __import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)), 'music_intro%d.wav' % (1 + sum(map(ord, __import__('os').path.basename(out))) % 2)),
