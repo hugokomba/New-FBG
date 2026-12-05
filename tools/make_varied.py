@@ -500,9 +500,88 @@ def i_cta(t, c):
 
 INVESTOR = [(i_scene, 4.6, 'open'), (i_costs, 3.4, 'costs'), (i_target, 4.0, 'target'), (i_steps, 8.6, 'steps'), (i_core, 3.6, 'core'), (i_cta, 4.6, 'cta')]
 
+# ============ INVESTOR · variant 'deadline' : opening (e) deadline, centred typography, one step per screen ============
+_bg2 = {}
+def j_bg(c):
+    if 'bg' not in _bg2:
+        im = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(im)
+        for r in range(160, 1500, 110): d.ellipse((W - 60 - r, 140 - r, W - 60 + r, 140 + r), outline=(20, 43, 76), width=2)
+        _bg2['bg'] = im
+    im = _bg2['bg'].copy()
+    put(im, timg(c['tag'], font('SemiBold', 32), GOLD, 900), W / 2, 92)
+    return im
+
+def j_open(t, c):
+    im = j_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['dl_kicker'], font('Bold', 46), IVO, 920), W / 2, 330)
+    z = 1.0 + .05 * math.sin(min(t, 3) * 2.2) * (1 - seg(t, 2.5, 3))
+    put(im, timg(c['dl_big'], font('Black', 340), GOLD, 1000), W / 2, 600, scale=z)
+    put(im, timg(c['dl_unit'], font('Black', 80), GOLD, 900), W / 2, 820)
+    put(im, timg(c['dl_text'], font('ExtraBold', 58), IVO, 900), W / 2, 1000, alpha=seg(t, .3, .7))
+    # timeline 30 Jul -> +180 days, with today marker
+    x0, x1, y = 130, W - 130, 1270; p = eo(seg(t, .9, 2.0))
+    d.line((x0, y, x1, y), fill=(52, 72, 102), width=10)
+    d.line((x0, y, x0 + (x1 - x0) * c['today_frac'] * p, y), fill=GOLD, width=10)
+    d.ellipse((x0 - 16, y - 16, x0 + 16, y + 16), fill=GOLD); d.ellipse((x1 - 16, y - 16, x1 + 16, y + 16), outline=GOLD, width=5, fill=NAVY)
+    put(im, timg(c['tl_start'], font('SemiBold', 34), SOFT, 400, align='left'), x0 - 20, y + 40, 'tl', alpha=seg(t, .9, 1.2))
+    e = timg(c['tl_end'], font('SemiBold', 34), SOFT, 300); put(im, e, x1 + 20 - e.width, y + 40, 'tl', alpha=seg(t, .9, 1.2))
+    q = seg(t, 2.0, 2.3)
+    if q > 0:
+        tx = x0 + (x1 - x0) * c['today_frac']
+        d.polygon([(tx - 18, y - 48), (tx + 18, y - 48), (tx, y - 18)], fill=IVO)
+        put(im, timg(c['tl_today'], font('Bold', 36), IVO, 400), tx, y - 85, alpha=q)
+    put(im, timg(c['dl_src'], font('Medium', 32), SOFT, 900), W / 2, 1480, alpha=seg(t, 2.3, 2.7))
+    i_footer(im, c); return im
+
+def j_costs(t, c):
+    im = j_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['cost_title'], font('Black', 72), IVO, 900), W / 2, 380, alpha=seg(t, 0, .3))
+    d.rectangle((W / 2 - 60, 450, W / 2 + 60, 458), fill=GOLD)
+    for i, txt in enumerate(c['costs']):
+        p = eo(seg(t, .35 + i * .6, .85 + i * .6)); y = 620 + i * 280
+        ti = timg(txt, font('ExtraBold', 56), IVO, 880)
+        put(im, timg('—', font('Black', 50), GOLD, 100), W / 2, y - 70, alpha=p)
+        put(im, ti, W / 2, y + 60 * (1 - p) + 20, alpha=p)
+    put(im, timg(c['cost_src'], font('Medium', 32), SOFT, 900), W / 2, 1500, alpha=seg(t, 2.2, 2.6))
+    i_footer(im, c); return im
+
+def j_step(k):
+    def f(t, c):
+        im = j_bg(c); d = ImageDraw.Draw(im)
+        tt, ss = c['steps'][k]
+        put(im, timg(c['steps_title'], font('Bold', 40), GOLD, 900), W / 2, 330)
+        put(im, timg(str(k + 1), font('Black', 620), (24, 50, 86), 600), W / 2, 820)
+        w = (W - 180) * eo(seg(t, 0, .45)); d.rectangle((90, 1180, 90 + w, 1186), fill=GOLD)
+        p = eo(seg(t, .1, .55))
+        put(im, timg(tt, font('Black', 76), IVO, 900), W / 2, 760 + 40 * (1 - p), alpha=p)
+        put(im, timg(ss, font('Medium', 46), SOFT, 880), W / 2, 1300, alpha=seg(t, .5, .9))
+        for j in range(3):
+            cx = W / 2 + (j - 1) * 60; col = GOLD if j <= k else (52, 72, 102)
+            d.ellipse((cx - 12, 1460 - 12, cx + 12, 1460 + 12), fill=col)
+        i_footer(im, c); return im
+    return f
+
+def j_core(t, c):
+    im = j_bg(c); d = ImageDraw.Draw(im)
+    f = font('Black', 88); lines = wrap(c['core'], f, 880); st = int(88 * 1.22)
+    y0 = 960 - st * len(lines) / 2
+    for li, l in enumerate(lines):
+        p = eo(seg(t, .1 + li * .35, .6 + li * .35))
+        ws = l.split(' '); tw = _D.textlength(l, font=f); x = (W - tw) / 2 - 80 * (1 - p)
+        if p <= 0: continue
+        layer = Image.new('RGBA', (W, st + 20), (0, 0, 0, 0)); ld = ImageDraw.Draw(layer)
+        for w_ in ws:
+            col = GOLD if w_.strip('.,').lower() in c.get('core_gold', []) else IVO
+            ld.text((x, 0), w_, font=f, fill=col); x += _D.textlength(w_ + ' ', font=f)
+        put(im, layer, 0, y0 + li * st, 'tl', alpha=p)
+    i_footer(im, c); return im
+
+INVESTOR_DL = [(j_open, 4.8, 'open'), (j_costs, 3.6, 'costs'), (j_step(0), 2.6, 'step1'), (j_step(1), 2.6, 'step2'),
+               (j_step(2), 2.8, 'step3'), (j_core, 3.4, 'core'), (i_cta, 4.6, 'cta')]
+
 def build(c):
-    scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR}[c['model']]
-    fade = 4 if c['model'] == 'ALERTE' else (8 if c['model'] == 'INVESTOR' else 10)
+    scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR, 'INVESTOR_DL': INVESTOR_DL}[c['model']]
+    fade = 4 if c['model'] == 'ALERTE' else (8 if c['model'].startswith('INVESTOR') else 10)
     hold = c.get('hold', 1.0)
     total = sum(dur * hold for _, dur, _ in scenes)
     silent = c['out'][:-4] + '.silent.mp4'
@@ -516,7 +595,7 @@ def build(c):
             fr = fn(t, c).convert('RGB')
             # thin progress bar (gold) keeps the 'anticipation' rule
             dd = ImageDraw.Draw(fr); done = (sum(s[1] * hold for s in scenes[:idx]) + f / FPS) / total
-            dd.rectangle((0, 0, W, 10), fill=(40, 60, 90) if c['model'] in ('ALERTE', 'INVESTOR') else LINE); dd.rectangle((0, 0, int(W * done), 10), fill=GOLD)
+            dd.rectangle((0, 0, W, 10), fill=(40, 60, 90) if c['model'] in ('ALERTE', 'INVESTOR', 'INVESTOR_DL') else LINE); dd.rectangle((0, 0, int(W * done), 10), fill=GOLD)
             if prev_last is not None and f < fade: fr = Image.blend(prev_last, fr, (f + 1) / (fade + 1))
             p.stdin.write(fr.tobytes())
             if f == n - 1: prev_last = fr
@@ -532,7 +611,7 @@ if __name__ == '__main__':
     cfg = json.load(open(sys.argv[1]))
     if len(sys.argv) > 2 and sys.argv[2] == 'frames':   # preview: python3 make_varied.py cfg.json frames
         for c in cfg:
-            scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR}[c['model']]
+            scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR, 'INVESTOR_DL': INVESTOR_DL}[c['model']]
             for fn, dur, k in scenes:
                 fn(dur * .95, c).convert('RGB').save(c['out'][:-4] + f'_{k}.png')
                 if k in ('open', 'myth'): fn(0.0, c).convert('RGB').save(c['out'][:-4] + '_open0.png')
