@@ -1,0 +1,182 @@
+[
+ {
+  "model": "ALERTE",
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "hold": 1.15,
+  "slow": 1.1,
+  "disclaimer": "General information, not legal advice",
+  "out": "/tmp/claude-0/out/SmartLawyer_Mining-Risk_EN_05-12-2026_hugo.mp4",
+  "open_kicker": "DRC · SURVEY OF MINING COMPANIES",
+  "n1": 17,
+  "n1_den": 41,
+  "n1_of": "of 41 jurisdictions",
+  "n1_label": "MINERAL POTENTIAL",
+  "n2": 63,
+  "n2_den": 68,
+  "n2_of": "of 68 jurisdictions",
+  "n2_label": "POLICY CLIMATE",
+  "legal1": "The risk isn't in the ground.",
+  "legal2": "It's legal.",
+  "src_kicker": "WHO SAYS SO",
+  "src_title": "Fraser Institute, Annual Survey of Mining Companies",
+  "src_line": "2025 edition, published 26 Feb 2026 · reported in Kinshasa on 5 Dec 2026",
+  "ov_kicker": "OVERALL ATTRACTIVENESS",
+  "ov_big": "50th of 68",
+  "ov_up": "Geology pulls the score up",
+  "ov_down": "Policy pulls it down",
+  "date_big": "NOV. 2026",
+  "date_text": "The ARSP orders mining firms to fix their subcontracting contracts",
+  "date_note": "ARSP: the DRC's subcontracting regulator",
+  "map_title": "Map it before you sign",
+  "map_items": [
+   "Structure",
+   "Subcontracting",
+   "Licences",
+   "Tax"
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "RISK",
+  "cta_line": "Free 15 min consultation",
+  "subs": {
+   "open": "Potentiel minéral : 17e sur 41 · Politiques publiques : 63e sur 68",
+   "legal": "Le risque n'est pas dans le sol. Il est juridique.",
+   "source": "Institut Fraser, enquête auprès des sociétés minières (publiée le 26/02/2026)",
+   "overall": "Au global : 50e sur 68. La géologie tire vers le haut, les politiques vers le bas.",
+   "date": "Nov. 2026 : l’ARSP enjoint aux miniers de corriger leurs contrats de sous-traitance",
+   "map": "À cartographier avant de signer : structure, sous-traitance, licences, fiscalité",
+   "cta": "Commentez RISQUE · consultation gratuite de 15 min"
+  }
+ },
+ {
+  "model": "ALERTE",
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "hold": 1.15,
+  "slow": 1.1,
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "out": "/tmp/claude-0/out/SmartLawyer_Risque-Minier_FR_05-12-2026_hugo.mp4",
+  "open_kicker": "RDC · ENQUÊTE AUPRÈS DES SOCIÉTÉS MINIÈRES",
+  "n1": 17,
+  "n1_den": 41,
+  "n1_of": "sur 41 juridictions",
+  "n1_label": "POTENTIEL MINÉRAL",
+  "n2": 63,
+  "n2_den": 68,
+  "n2_of": "sur 68 juridictions",
+  "n2_label": "POLITIQUES PUBLIQUES",
+  "legal1": "Le risque n'est pas dans le sol.",
+  "legal2": "Il est juridique.",
+  "src_kicker": "QUI LE DIT",
+  "src_title": "Institut Fraser, enquête annuelle auprès des sociétés minières",
+  "src_line": "Édition 2025, publiée le 26/02/2026 · reprise à Kinshasa le 05/12/2026",
+  "ov_kicker": "ATTRACTIVITÉ GLOBALE",
+  "ov_big": "50e sur 68",
+  "ov_up": "La géologie tire la note vers le haut",
+  "ov_down": "Les politiques la tirent vers le bas",
+  "date_big": "NOV. 2026",
+  "date_text": "L'ARSP enjoint aux miniers de corriger leurs contrats de sous-traitance",
+  "date_note": "ARSP : autorité de régulation de la sous-traitance",
+  "map_title": "À cartographier\navant de signer",
+  "map_items": [
+   "Structure",
+   "Sous-traitance",
+   "Licences",
+   "Fiscalité"
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "RISQUE",
+  "cta_line": "Consultation gratuite\nde 15 min",
+  "subs": {}
+ },
+ {
+  "model": "SOLUTION",
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "hold": 1.2,
+  "slow": 1.15,
+  "disclaimer": "General information, not legal advice",
+  "out": "/tmp/claude-0/out/SmartLawyer_PROMO_Brazzaville-Investors_EN_05-12-2026_hugo.mp4",
+  "pain1": "Your Kinshasa company",
+  "pain2": "doesn't exist in Brazzaville.",
+  "river_label": "Congo River",
+  "law1": "Same OHADA law.",
+  "law2": "Separate register.",
+  "law_note": "Kinshasa and Brazzaville share OHADA business law, not the company register.",
+  "steps_title": "Before you cross the river",
+  "steps": [
+   [
+    "Register again",
+    "Brazzaville keeps its own company register"
+   ],
+   [
+    "Protect your brand",
+    "OAPI covers Congo, not the DRC"
+   ],
+   [
+    "Plan your incentives",
+    "A new investment charter bill was adopted on 25 Nov 2026"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal"
+   ],
+   [
+    "First Business Group",
+    "On the ground"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "BRAZZA",
+  "cta_line": "Free 15 min consultation",
+  "cta_price": "Fees on request"
+ },
+ {
+  "model": "SOLUTION",
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "hold": 1.2,
+  "slow": 1.15,
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "out": "/tmp/claude-0/out/SmartLawyer_PROMO_Brazzaville-Investors_FR_05-12-2026_hugo.mp4",
+  "pain1": "Votre société de Kinshasa",
+  "pain2": "n'existe pas à Brazzaville.",
+  "river_label": "Fleuve Congo",
+  "law1": "Même droit OHADA.",
+  "law2": "Registre séparé.",
+  "law_note": "Kinshasa et Brazzaville partagent le droit OHADA, pas le registre des sociétés.",
+  "steps_title": "Avant de traverser le fleuve",
+  "steps": [
+   [
+    "Immatriculer à nouveau",
+    "Brazzaville tient son propre registre des sociétés"
+   ],
+   [
+    "Protéger votre marque",
+    "L'OAPI couvre le Congo, pas la RDC"
+   ],
+   [
+    "Anticiper vos avantages",
+    "Projet de charte des investissements adopté le 25/11/2026"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group\n(sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "BRAZZA",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande"
+ }
+]
