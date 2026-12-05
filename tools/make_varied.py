@@ -1,5 +1,5 @@
 """Varied openings (Hugo, 05/12/2026 22:39: 'les videos ont toutes le meme debut').
-Two constructions, every frame drawn with PIL, piped to ffmpeg, then Hugo's music track.
+Constructions (ALERTE, SOLUTION, PREUVE, INVESTOR), every frame drawn with PIL, piped to ffmpeg, then Hugo's music track.
   ALERTE  'bignum' : opening (b) big animated numbers, full-screen typography, count-up + zoom.
   SOLUTION 'map'   : opening (h) map/route drawn in simple shapes, left-aligned text, line drawing,
                      checklist shaped as a vertical timeline (frise) with numbered nodes.
@@ -368,9 +368,141 @@ def p_cards(t, c):
 
 PREUVE = [(p_myth, 5.0, 'myth'), (p_ring, 3.8, 'ring'), (p_cards, 9.0, 'cards'), (s_team, 3.0, 'team'), (s_cta, 4.4, 'cta')]
 
+# ======================= INVESTOR · opening (d) concrete scene =======================
+# navy / ivory / gold, no alert red. Layout: side frame (gold bar on the left), blocks appear one by one,
+# background = soft vertical gradient + thin gold horizon line. Country · sector tag small at the top.
+IVO = IVORY; SOFT = (178, 186, 200)
+_bgc = {}
+def i_bg(c):
+    if 'bg' not in _bgc:
+        im = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(im)
+        for y in range(H):
+            k = y / H; col = tuple(int(NAVY[j] + (NAVY2[j] - NAVY[j]) * (1 - abs(k - .45) * 2) * .8) for j in range(3))
+            d.line((0, y, W, y), fill=col)
+        for x in range(0, W, 120): d.line((x, 0, x, H), fill=(19, 41, 72), width=1)
+        _bgc['bg'] = im
+    im = _bgc['bg'].copy()
+    put(im, timg(c['tag'], font('SemiBold', 32), GOLD, 900), W / 2, 92)
+    return im
+
+def i_footer(im, c):
+    d = ImageDraw.Draw(im); ff = font('Medium', 28)
+    d.line((90, H - 175, W - 90, H - 175), fill=(52, 72, 102), width=2)
+    for i, t in enumerate(['Smart Lawyer · First Business Group', c['disclaimer']]):
+        d.text(((W - d.textlength(t, font=ff)) / 2, H - 150 + i * 44), t, font=ff, fill=SOFT)
+
+def barrier(d, x, y, p, closed):
+    # simple border post: road line, post, boom (down = closed)
+    d.line((90, y + 120, W - 90, y + 120), fill=(60, 82, 114), width=6)
+    for k in range(6): d.line((120 + k * 150, y + 120, 180 + k * 150, y + 120), fill=GOLD, width=6)
+    d.rectangle((x - 18, y - 60, x + 18, y + 120), fill=IVO)
+    ang = -70 * (1 - p) if closed else -70
+    a = math.radians(ang); L = 440
+    ex, ey = x + L * math.cos(a), y - 30 + L * math.sin(a)
+    d.line((x, y - 30, ex, ey), fill=IVO, width=26)
+    for k in range(1, 5, 2):
+        f0, f1 = k / 5, (k + 1) / 5
+        d.line((x + L * f0 * math.cos(a), y - 30 + L * f0 * math.sin(a), x + L * f1 * math.cos(a), y - 30 + L * f1 * math.sin(a)), fill=GOLD, width=26)
+    d.ellipse((x - 26, y - 56, x + 26, y - 4), fill=GOLD)
+
+def i_scene(t, c):
+    im = i_bg(c); d = ImageDraw.Draw(im)
+    d.rectangle((90, 230, 100, 900), fill=GOLD)
+    y = 230
+    for i, (txt, col, wt, sz) in enumerate(c['scene']):
+        p = 1. if i == 0 else eo(seg(t, .25 + (i - 1) * .9, .75 + (i - 1) * .9))
+        ti = timg(txt, font(wt, sz), tuple(col), 840, align='left')
+        put(im, ti, 140, y + 40 * (1 - p), 'tl', alpha=p); y += ti.height + 30
+    barrier(d, 300, 1180, eo(seg(t, 1.9, 2.6)), True)
+    put(im, timg(c['scene_label'], font('Bold', 40), IVO, 400), 820, 1100, alpha=seg(t, 2.4, 2.8))
+    put(im, timg(c['scene_src'], font('Medium', 34), SOFT, 900, align='left'), 100, 1420, 'tl', alpha=seg(t, 2.6, 3.0))
+    i_footer(im, c); return im
+
+def i_costs(t, c):
+    im = i_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['cost_title'], font('Bold', 40), GOLD, 900, align='left'), 100, 330, 'tl', alpha=seg(t, 0, .3))
+    for i, txt in enumerate(c['costs']):
+        p = eo(seg(t, .3 + i * .55, .8 + i * .55)); y = 470 + i * 300
+        if p <= 0: continue
+        d.rounded_rectangle((90, y, W - 90, y + 240), 24, fill=(20, 44, 78), outline=(52, 72, 102), width=2)
+        d.rectangle((90, y, 90 + 12, y + 240), fill=GOLD)
+        ti = timg(txt, font('ExtraBold', 58), IVO, 800, align='left')
+        put(im, ti, 150 + 50 * (1 - p), y + 120 - ti.height / 2, 'tl', alpha=p)
+    i_footer(im, c); return im
+
+def i_target(t, c):
+    im = i_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['tgt_kicker'], font('Bold', 40), GOLD, 900), W / 2, 420, alpha=seg(t, 0, .3))
+    z = 1.25 - .25 * eo(seg(t, 0, .6))
+    put(im, timg(c['tgt_big'], font('Black', 170), IVO, 1000), W / 2, 640, scale=z, alpha=seg(t, 0, .3))
+    w = 640 * eo(seg(t, .4, .9)); d.rectangle((W / 2 - w / 2, 770, W / 2 + w / 2, 778), fill=GOLD)
+    put(im, timg(c['tgt_text'], font('ExtraBold', 60), IVO, 900), W / 2, 950, alpha=seg(t, .6, 1.0))
+    q = seg(t, 1.3, 1.7)
+    if q > 0:
+        ti = timg(c['tgt_note'], font('SemiBold', 46), IVO, 820)
+        y0 = 1190; d.rounded_rectangle((W / 2 - 460, y0, W / 2 + 460, y0 + ti.height + 70), 24, outline=GOLD, width=3)
+        put(im, ti, W / 2, y0 + 35 + ti.height / 2, alpha=q)
+    put(im, timg(c['tgt_src'], font('Medium', 34), SOFT, 900), W / 2, 1530, alpha=seg(t, 1.8, 2.2))
+    i_footer(im, c); return im
+
+def i_steps(t, c):
+    im = i_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['steps_title'], font('ExtraBold', 70), IVO, 940, align='left'), 100, 300, 'tl', alpha=seg(t, 0, .4))
+    per = 2.6
+    for i, (tt, ss) in enumerate(c['steps']):
+        t0 = .4 + i * per; p = seg(t, t0, t0 + .45); y = 520 + i * 360
+        if p <= 0: continue
+        sc = 1.6 - .6 * eo(p)
+        put(im, timg('0%d' % (i + 1), font('Black', 120), GOLD, 300), 175, y + 70, scale=sc, alpha=p)
+        d.line((300, y + 10, 300, y + 260), fill=(52, 72, 102), width=3)
+        tti = timg(tt, font('ExtraBold', 56), IVO, 660, align='left')
+        put(im, tti, 340, y + 20, 'tl', alpha=p)
+        put(im, timg(ss, font('Medium', 40), SOFT, 660, align='left'), 340, y + 40 + tti.height, 'tl', alpha=seg(t, t0 + .4, t0 + .8))
+    i_footer(im, c); return im
+
+def i_core(t, c):
+    im = i_bg(c); d = ImageDraw.Draw(im)
+    words = c['core'].split(' '); n = len(words)
+    k = int(math.ceil(n * seg(t, .1, 1.9)))
+    f = font('Black', 92); lines = wrap(c['core'], f, 860); st = int(92 * 1.2)
+    y0 = 960 - st * len(lines) / 2; shown = 0
+    for li, l in enumerate(lines):
+        ws = l.split(' '); x = 110
+        for w_ in ws:
+            if shown < k:
+                col = GOLD if w_.strip('.,').lower() in c.get('core_gold', []) else IVO
+                d.text((x, y0 + li * st), w_, font=f, fill=col)
+            x += _D.textlength(w_ + ' ', font=f); shown += 1
+    q = eo(seg(t, 2.0, 2.5)); d.rectangle((110, y0 + st * len(lines) + 40, 110 + 300 * q, y0 + st * len(lines) + 50), fill=GOLD)
+    i_footer(im, c); return im
+
+_logo = {}
+def logo(name, h):
+    if (name, h) not in _logo:
+        lo = Image.open(os.path.join(HERE, 'logos', name)).convert('RGBA'); s = h / lo.height
+        _logo[(name, h)] = lo.resize((int(lo.width * s), h), Image.LANCZOS)
+    return _logo[(name, h)]
+
+def i_cta(t, c):
+    im = i_bg(c); d = ImageDraw.Draw(im)
+    p = eo(seg(t, 0, .5))
+    put(im, timg(c['cta_main'], font('Black', 104), IVO, 920), W / 2, 420, scale=1.15 - .15 * p, alpha=p)
+    put(im, timg(c['cta_alt'], font('SemiBold', 52), GOLD, 900), W / 2, 640, alpha=seg(t, .4, .7))
+    for i, (name, role, lg) in enumerate(c['team']):
+        q = eo(seg(t, .7 + i * .35, 1.1 + i * .35)); y = 780 + i * 330
+        d.rounded_rectangle((110, y + 30 * (1 - q), W - 110, y + 280 + 30 * (1 - q)), 26, fill=IVO)
+        if q > 0:
+            put(im, logo(lg, 200), 230, y + 140 + 30 * (1 - q), alpha=q)
+            put(im, timg(name, font('ExtraBold', 52), NAVY, 560, align='left'), 360, y + 70 + 30 * (1 - q), 'tl', alpha=q)
+            put(im, timg(role, font('SemiBold', 40), GOLD, 560, align='left'), 360, y + 170 + 30 * (1 - q), 'tl', alpha=q)
+    put(im, timg('smartlawyer.cd · fbgroup.cd', font('Bold', 54), GOLD, 960), W / 2, 1520, alpha=seg(t, 1.5, 1.8))
+    i_footer(im, c); return im
+
+INVESTOR = [(i_scene, 4.6, 'open'), (i_costs, 3.4, 'costs'), (i_target, 4.0, 'target'), (i_steps, 8.6, 'steps'), (i_core, 3.6, 'core'), (i_cta, 4.6, 'cta')]
+
 def build(c):
-    scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE}[c['model']]
-    fade = 4 if c['model'] == 'ALERTE' else 10
+    scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR}[c['model']]
+    fade = 4 if c['model'] == 'ALERTE' else (8 if c['model'] == 'INVESTOR' else 10)
     hold = c.get('hold', 1.0)
     total = sum(dur * hold for _, dur, _ in scenes)
     silent = c['out'][:-4] + '.silent.mp4'
@@ -384,7 +516,7 @@ def build(c):
             fr = fn(t, c).convert('RGB')
             # thin progress bar (gold) keeps the 'anticipation' rule
             dd = ImageDraw.Draw(fr); done = (sum(s[1] * hold for s in scenes[:idx]) + f / FPS) / total
-            dd.rectangle((0, 0, W, 10), fill=(40, 60, 90) if c['model'] == 'ALERTE' else LINE); dd.rectangle((0, 0, int(W * done), 10), fill=GOLD)
+            dd.rectangle((0, 0, W, 10), fill=(40, 60, 90) if c['model'] in ('ALERTE', 'INVESTOR') else LINE); dd.rectangle((0, 0, int(W * done), 10), fill=GOLD)
             if prev_last is not None and f < fade: fr = Image.blend(prev_last, fr, (f + 1) / (fade + 1))
             p.stdin.write(fr.tobytes())
             if f == n - 1: prev_last = fr
@@ -400,7 +532,7 @@ if __name__ == '__main__':
     cfg = json.load(open(sys.argv[1]))
     if len(sys.argv) > 2 and sys.argv[2] == 'frames':   # preview: python3 make_varied.py cfg.json frames
         for c in cfg:
-            scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE}[c['model']]
+            scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR}[c['model']]
             for fn, dur, k in scenes:
                 fn(dur * .95, c).convert('RGB').save(c['out'][:-4] + f'_{k}.png')
                 if k in ('open', 'myth'): fn(0.0, c).convert('RGB').save(c['out'][:-4] + '_open0.png')
