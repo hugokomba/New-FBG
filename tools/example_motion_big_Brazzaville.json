@@ -1,0 +1,87 @@
+[
+ {
+  "lang": "PROMO_EN",
+  "out": "/home/claude/new-fbg/media/SmartLawyer_PROMO_Brazzaville-Setup_EN_05-12-2026_hugo.mp4",
+  "badge": "MARKET ENTRY · CONGO-BRAZZAVILLE",
+  "disclaimer": "General information, not legal advice",
+  "pre_hook": "Expanding from Kinshasa to Brazzaville?",
+  "pre_sub": "Watch this to the end.",
+  "stamp": "WAIT!",
+  "doc_title": "COMPANY",
+  "doc_clause": "Registered in Kinshasa only",
+  "doc_sign": "Signature",
+  "hook_lines": [
+   "Same law.",
+   "Two capitals.",
+   "Your company",
+   "stops at the river."
+  ],
+  "sub_hook": "Même droit, deux capitales. Votre société s'arrête au fleuve.",
+  "tease": "3 checks before you cross.",
+  "tease_sub": "Number 3 is the one people skip.",
+  "content_title": "Did you know?",
+  "content_mode": "big",
+  "big_num": 17,
+  "big_label": "OAPI countries",
+  "big_not": "Not the DRC",
+  "content": "An OAPI trademark covers 17 countries, Congo-Brazzaville included, but not the DRC.",
+  "source": "OAPI member states (WIPO, 2022)",
+  "check_title": "The 3 checks",
+  "steps": [
+   {
+    "t": "Separate registration",
+    "s": "Brazzaville needs its own company filing",
+    "short": "Register"
+   },
+   {
+    "t": "Trademark scope",
+    "s": "OAPI covers Congo, not the DRC",
+    "short": "Trademark"
+   },
+   {
+    "t": "One team, both sides",
+    "s": "Lawyers and field team on each bank",
+    "short": "One team"
+   }
+  ],
+  "tease_3": "And number 3…",
+  "tease_3_sub": "is what makes the first two work.",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal · OHADA structuring"
+   ],
+   [
+    "First Business Group",
+    "On the ground · filings"
+   ]
+  ],
+  "cta_kw": "Comment BRAZZA",
+  "comment_kw": "BRAZZA",
+  "comment_ph": "Add a comment…",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "_frames": [
+   [
+    0,
+    1.8
+   ],
+   [
+    3,
+    3.4
+   ],
+   [
+    4,
+    3.6
+   ],
+   [
+    6,
+    2.8
+   ],
+   [
+    7,
+    2.6
+   ]
+  ]
+ }
+]

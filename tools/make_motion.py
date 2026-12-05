@@ -268,13 +268,25 @@ def content_date(im, d, t, c):
     if t > 2.0:
         st = make_stamp(c['date_stamp']); paste_c(im, st, cx + 150, y + 335, lerp(1.8, .6, ease_out(seg(t, 2.0, 2.15))), seg(t, 2.0, 2.08))
 
+def content_big(im, d, t, c):
+    """Big number counting up (e.g. 17 countries) + label + optional red 'not' line."""
+    cx, cy = W / 2, 780
+    fp = ease_out(seg(t, .4, 1.8)); n = int(round(c['big_num'] * fp))
+    pop = 1 + .1 * math.sin(math.pi * seg(t, 1.8, 2.1))
+    d.ellipse((cx - 250, cy - 250, cx + 250, cy + 250), fill=WHITE, outline=GOLD, width=14)
+    paste_c(im, text_img(str(n), font('Black', 230), NAVY, 480), cx, cy - 30, pop)
+    paste_c(im, text_img(c['big_label'], font('Bold', 44), GOLD, 420), cx, cy + 130, alpha=seg(t, 1.8, 2.1))
+    if c.get('big_not'):
+        q = seg(t, 2.1, 2.3)
+        paste_c(im, text_img(c['big_not'], font('Black', 64), RED, 900), cx, 1130, lerp(1.6, 1, ease_out(q)), q)
+
 def sc_content(t, c, k):
     im = canvas(IVORY); badge(im, c, False); d = ImageDraw.Draw(im)
     p = seg(t, 0, .35)
     paste_c(im, text_img(c['content_title'], font('ExtraBold', 76), NAVY, 920), W / 2, 330, back(p) if p < 1 else 1, p)
     mode = c.get('content_mode', 'timeline')
     if mode != 'timeline':
-        (content_pie if mode == 'pie' else content_date)(im, d, t, c)
+        {'pie': content_pie, 'date': content_date, 'big': content_big}[mode](im, d, t, c)
         paste_c(im, text_img(c['content'], font('SemiBold', 50), NAVY, 900), W / 2, 1330, alpha=seg(t, 2.6, 3.0))
         paste_c(im, text_img(c['source'], font('Medium', 34), GREY, 900), W / 2, 1520, alpha=seg(t, 3.0, 3.3))
         footer(im, c)
