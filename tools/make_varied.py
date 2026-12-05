@@ -297,8 +297,79 @@ def s_cta(t, c):
 
 SOLUTION = [(s_open, 4.6, 'open'), (s_law, 3.0, 'law'), (s_steps, 8.6, 'steps'), (s_team, 3.0, 'team'), (s_cta, 4.4, 'cta')]
 
+
+# ======================= PREUVE · opening (g) Myth / Reality =======================
+def p_bg():
+    im = Image.new('RGBA', (W, H), IVORY + (255,)); d = ImageDraw.Draw(im)
+    for y in range(60, H - 200, 70):
+        for x in range(40 + (y // 70 % 2) * 35, W, 70): d.ellipse((x - 3, y - 3, x + 3, y + 3), fill=(233, 227, 212))
+    return im
+
+def p_myth(t, c):
+    im = p_bg(); d = ImageDraw.Draw(im)
+    # MYTH card, on screen from frame 0
+    mt = timg(c['myth'], font('ExtraBold', 64), NAVY, 820, align='left')
+    y0 = 250; h0 = mt.height + 170
+    d.rounded_rectangle((90, y0, W - 90, y0 + h0), 30, fill=WHITE, outline=LINE, width=3)
+    d.rounded_rectangle((130, y0 + 40, 130 + _D.textlength(c['myth_lbl'], font=font('Black', 34)) + 40, y0 + 92), 26, fill=RED)
+    d.text((150, y0 + 46), c['myth_lbl'], font=font('Black', 34), fill=WHITE)
+    put(im, mt, 130, y0 + 120, 'tl', alpha=1. - .45 * seg(t, .9, 1.3))
+    k = eo(seg(t, .7, 1.1))
+    if k > 0:
+        lines = wrap(c['myth'], font('ExtraBold', 64), 820); st = int(64 * 1.18)
+        for i, l in enumerate(lines):
+            lw = _D.textlength(l, font=font('ExtraBold', 64)); yy = y0 + 120 + i * st + 40
+            d.line((125, yy, 125 + (lw + 10) * clamp(k * len(lines) - i), yy), fill=RED, width=9)
+    # REALITY card slides up
+    q = eo(seg(t, 1.4, 2.0))
+    if q > 0:
+        rt = timg(c['reality'], font('ExtraBold', 60), NAVY, 820, align='left')
+        y1 = y0 + h0 + 60 + 120 * (1 - q); h1 = rt.height + 170
+        d.rounded_rectangle((90, y1, W - 90, y1 + h1), 30, fill=WHITE, outline=GREEN, width=5)
+        d.rounded_rectangle((130, y1 + 40, 130 + _D.textlength(c['real_lbl'], font=font('Black', 34)) + 40, y1 + 92), 26, fill=GREEN)
+        d.text((150, y1 + 46), c['real_lbl'], font=font('Black', 34), fill=WHITE)
+        put(im, rt, 130, y1 + 120, 'tl', alpha=q)
+        put(im, timg(c['real_src'], font('Medium', 34), GREY, 860, align='left'), 100, y1 + h1 + 30, 'tl', alpha=seg(t, 2.2, 2.6))
+    footer(im, c, False); return im
+
+def p_ring(t, c):
+    im = p_bg(); d = ImageDraw.Draw(im)
+    put(im, timg(c['ring_kicker'], font('Black', 44), RED, 900), W / 2, 330, alpha=seg(t, 0, .3))
+    cx, cy, R = W / 2, 760, 250
+    d.ellipse((cx - R, cy - R, cx + R, cy + R), outline=LINE, width=34)
+    a = 360 * eo(seg(t, .2, 1.6))
+    if a > 0: d.arc((cx - R, cy - R, cx + R, cy + R), -90, -90 + a, fill=GOLD, width=34)
+    n = max(1, int(round(30 * eo(seg(t, .2, 1.6)))))
+    put(im, timg(str(n), font('Black', 200), NAVY, 500), cx, cy - 30)
+    put(im, timg(c['ring_unit'], font('Bold', 52), NAVY, 500), cx, cy + 110)
+    put(im, timg(c['ring_text'], font('ExtraBold', 58), NAVY, 920), W / 2, 1240, alpha=seg(t, .8, 1.2))
+    put(im, timg(c['ring_src'], font('Medium', 34), GREY, 900), W / 2, 1480, alpha=seg(t, 1.3, 1.7))
+    footer(im, c, False); return im
+
+def p_cards(t, c):
+    im = p_bg(); d = ImageDraw.Draw(im)
+    put(im, timg(c['steps_title'], font('ExtraBold', 68), NAVY, 940), W / 2, 300, alpha=seg(t, 0, .4))
+    per = 2.7
+    for i, (tt, ss) in enumerate(c['steps']):
+        t0 = .4 + i * per; p = seg(t, t0, t0 + .4)
+        if p <= 0: continue
+        y = 450 + i * 380; sc = .85 + .15 * (back(p) if p < 1 else 1)
+        x0, x1 = W / 2 - 450 * sc, W / 2 + 450 * sc; y1 = y + 320 * sc
+        d.rounded_rectangle((x0, y, x1, y1), 30, fill=NAVY if i == 2 else WHITE, outline=GOLD, width=4)
+        fg = WHITE if i == 2 else NAVY
+        ck = seg(t, t0 + 1.0, t0 + 1.4)
+        if ck > 0: check(d, x0 + 90, y + 95, 48, ck)
+        else:
+            d.ellipse((x0 + 42, y + 47, x0 + 138, y + 143), fill=GOLD)
+            put(im, timg(str(i + 1), font('Black', 52), NAVY, 100), x0 + 90, y + 93)
+        put(im, timg(tt, font('ExtraBold', 56), fg, 700, align='left'), x0 + 170, y + 60, 'tl', alpha=p)
+        put(im, timg(ss, font('Medium', 40), (200, 208, 222) if i == 2 else GREY, 760, align='left'), x0 + 50, y + 170, 'tl', alpha=seg(t, t0 + .4, t0 + .8))
+    footer(im, c, False); return im
+
+PREUVE = [(p_myth, 5.0, 'myth'), (p_ring, 3.8, 'ring'), (p_cards, 9.0, 'cards'), (s_team, 3.0, 'team'), (s_cta, 4.4, 'cta')]
+
 def build(c):
-    scenes = ALERTE if c['model'] == 'ALERTE' else SOLUTION
+    scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE}[c['model']]
     fade = 4 if c['model'] == 'ALERTE' else 10
     hold = c.get('hold', 1.0)
     total = sum(dur * hold for _, dur, _ in scenes)
@@ -329,9 +400,9 @@ if __name__ == '__main__':
     cfg = json.load(open(sys.argv[1]))
     if len(sys.argv) > 2 and sys.argv[2] == 'frames':   # preview: python3 make_varied.py cfg.json frames
         for c in cfg:
-            scenes = ALERTE if c['model'] == 'ALERTE' else SOLUTION
+            scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE}[c['model']]
             for fn, dur, k in scenes:
                 fn(dur * .95, c).convert('RGB').save(c['out'][:-4] + f'_{k}.png')
-                if k == 'open': fn(0.0, c).convert('RGB').save(c['out'][:-4] + '_open0.png')
+                if k in ('open', 'myth'): fn(0.0, c).convert('RGB').save(c['out'][:-4] + '_open0.png')
         sys.exit()
     for c in cfg: build(c); print('ok', c['out'])

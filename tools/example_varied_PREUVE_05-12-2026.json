@@ -1,0 +1,98 @@
+[
+ {
+  "model": "PREUVE",
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "hold": 1.3,
+  "slow": 1.15,
+  "disclaimer": "General information, not legal advice",
+  "out": "/tmp/claude-0/out/SmartLawyer_PREUVE_Subcontracting_EN_05-12-2026_hugo.mp4",
+  "myth_lbl": "MYTH",
+  "myth": "Any contractor can work on your DRC mine.",
+  "real_lbl": "REALITY",
+  "reality": "The subcontracting law (art. 6) reserves it to companies with Congolese capital and a head office in the DRC.",
+  "real_src": "Sources: ACP, 11/11/2026 · actualite.cd, 29/11/2026",
+  "ring_kicker": "ARSP · NOV. 2026",
+  "ring_unit": "days",
+  "ring_text": "to end ineligible contracts and file a corrective plan",
+  "ring_src": "Order to mining companies · ACP, 11/11/2026 · actualite.cd, 29/11/2026",
+  "steps_title": "3 steps before you sign",
+  "steps": [
+   [
+    "Check eligibility",
+    "Each subcontractor's eligibility and ARSP registration"
+   ],
+   [
+    "Structure first",
+    "Foreign group: the right structure or local partner from day one"
+   ],
+   [
+    "Audit + exit clause",
+    "Review the contracts you already signed and add an exit clause"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal"
+   ],
+   [
+    "First Business Group",
+    "On the ground"
+   ]
+  ],
+  "cta_pre": "Book a free",
+  "cta_kw": "CALL",
+  "cta_line": "Free 15 min consultation",
+  "cta_price": ""
+ },
+ {
+  "model": "PREUVE",
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "hold": 1.3,
+  "slow": 1.15,
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "out": "/tmp/claude-0/out/SmartLawyer_PREUVE_Sous-traitance_FR_05-12-2026_hugo.mp4",
+  "myth_lbl": "MYTHE",
+  "myth": "N'importe quel sous-traitant peut travailler sur votre mine en RDC.",
+  "real_lbl": "RÉALITÉ",
+  "reality": "La loi sur la sous-traitance (art. 6) la réserve aux entreprises à capitaux congolais ayant leur siège en RDC.",
+  "real_src": "Sources : ACP, 11/11/2026 · actualite.cd, 29/11/2026",
+  "ring_kicker": "ARSP · NOV. 2026",
+  "ring_unit": "jours",
+  "ring_text": "pour rompre les contrats non éligibles et présenter un plan correctif",
+  "ring_src": "Injonction aux sociétés minières · ACP, 11/11/2026 · actualite.cd, 29/11/2026",
+  "steps_title": "3 étapes avant de signer",
+  "steps": [
+   [
+    "Vérifier l'éligibilité",
+    "Éligibilité et enregistrement ARSP de chaque sous-traitant"
+   ],
+   [
+    "La structure d'abord",
+    "Groupe étranger : bonne structure ou bon partenaire local dès le départ"
+   ],
+   [
+    "Audit + clause de sortie",
+    "Revoir les contrats déjà signés et prévoir une clause de sortie"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group\n(sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain"
+   ]
+  ],
+  "cta_pre": "Réservez un",
+  "cta_kw": "APPEL",
+  "cta_line": "Consultation gratuite\nde 15 min",
+  "cta_price": ""
+ }
+]
