@@ -1,0 +1,442 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "DRC · OUR METHOD",
+  "scene": [
+   [
+    "This week.",
+    [
+     201,
+     162,
+     39
+    ],
+    "Bold",
+    54
+   ],
+   [
+    "We removed a date from our own video.",
+    [
+     247,
+     244,
+     236
+    ],
+    "Black",
+    88
+   ],
+   [
+    "It had only one open source.",
+    [
+     178,
+     186,
+     200
+    ],
+    "ExtraBold",
+    60
+   ]
+  ],
+  "scene_first": 2,
+  "scene_icon": "strike",
+  "strike_text": "DEADLINE · ONE SOURCE",
+  "scene_src": "The question: is that DRC deadline real?",
+  "cost_title": "WHAT HELD, WHAT DID NOT",
+  "costs": [
+   "Rule: 10% Congolese ownership",
+   "Confirmed: 2018 Mining Code, art. 71 bis",
+   "Reported date: one source, so removed"
+  ],
+  "cost_src": "Sources: Chambers, 25/01/2024 · Mining Weekly, 22/07/2026",
+  "steps_title": "OUR METHOD",
+  "steps": [
+   [
+    "Official text first",
+    "We read the law itself before any article"
+   ],
+   [
+    "Two dated sources",
+    "Every date or figure needs two open, dated sources"
+   ],
+   [
+    "Certain · announced · unknown",
+    "Each point sorted and written down"
+   ]
+  ],
+  "gain_line": "Decisions on facts, not on noise.",
+  "gain": [
+   "Facts that hold",
+   "What is still open",
+   "No surprise later"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "scene_open",
+    4.6
+   ],
+   [
+    "ctx_cards",
+    4.4
+   ],
+   [
+    "step1",
+    2.6
+   ],
+   [
+    "step2",
+    2.6
+   ],
+   [
+    "step3",
+    2.8
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_fade",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.22,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Two-Sources_EN_09-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "myth_chip": "MYTHE",
+  "real_chip": "RÉALITÉ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "RDC · NOTRE MÉTHODE",
+  "scene": [
+   [
+    "Cette semaine.",
+    [
+     201,
+     162,
+     39
+    ],
+    "Bold",
+    54
+   ],
+   [
+    "Nous avons retiré une date de notre propre vidéo.",
+    [
+     247,
+     244,
+     236
+    ],
+    "Black",
+    84
+   ],
+   [
+    "Elle n’avait qu’une source ouverte.",
+    [
+     178,
+     186,
+     200
+    ],
+    "ExtraBold",
+    60
+   ]
+  ],
+  "scene_first": 2,
+  "scene_icon": "strike",
+  "strike_text": "ÉCHÉANCE · UNE SOURCE",
+  "scene_src": "La question : cette échéance en RDC est-elle réelle ?",
+  "cost_title": "CE QUI TIENT, CE QUI NE TIENT PAS",
+  "costs": [
+   "Règle : 10 % de Congolais au capital",
+   "Confirmée : Code minier 2018, art. 71 bis",
+   "Date annoncée : une source, donc retirée"
+  ],
+  "cost_src": "Sources : Chambers, 25/01/2024 · Mining Weekly, 22/07/2026",
+  "steps_title": "NOTRE MÉTHODE",
+  "steps": [
+   [
+    "Le texte officiel d’abord",
+    "Nous lisons la loi elle-même avant tout article"
+   ],
+   [
+    "Deux sources datées",
+    "Chaque date ou chiffre exige deux sources ouvertes et datées"
+   ],
+   [
+    "Sûr · annoncé · inconnu",
+    "Chaque point classé et écrit"
+   ]
+  ],
+  "gain_line": "Des décisions sur des faits, pas sur du bruit.",
+  "gain": [
+   "Des faits solides",
+   "Ce qui reste ouvert",
+   "Aucune surprise ensuite"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "scene_open",
+    4.6
+   ],
+   [
+    "ctx_cards",
+    4.4
+   ],
+   [
+    "step1",
+    2.6
+   ],
+   [
+    "step2",
+    2.6
+   ],
+   [
+    "step3",
+    2.8
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_fade",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.22,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Deux-Sources_FR_09-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "ANGOLA · WITH JLF ADVOGADOS",
+  "q": "Engineers to Angola on a tourist visa?",
+  "q_sub": "Check this first.",
+  "date": "March 2026",
+  "date_what": "Two circulars: 01/03 and 16/03/2026",
+  "ctx1": "No work or service delivery on a tourist visa.",
+  "ctx2": "Closer checks in oil, gas and offshore.",
+  "ctx_src": "Sources: EY, 15/04/2026 · Fragomen, 04/05/2026",
+  "steps_title": "How we work",
+  "steps": [
+   [
+    "What the mission really is",
+    "What each person will actually do on site"
+   ],
+   [
+    "The matching visa",
+    "With JLF Advogados in Luanda: the right visa and permit"
+   ],
+   [
+    "The contract chain",
+    "Who carries that obligation in your subcontract"
+   ]
+  ],
+  "gain": [
+   "Right papers",
+   "Questions settled early",
+   "No surprise"
+  ],
+  "gain_line": "You plan mobilisation on documents that match the work.",
+  "bg": "tri",
+  "scenes": [
+   [
+    "q_open",
+    4.0
+   ],
+   [
+    "ctx_card",
+    5.2
+   ],
+   [
+    "steps_frise",
+    8.6
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Angola-Visa_EN_09-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "myth_chip": "MYTHE",
+  "real_chip": "RÉALITÉ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "ANGOLA · AVEC JLF ADVOGADOS",
+  "q": "Des ingénieurs en Angola avec un visa touristique ?",
+  "q_sub": "Vérifiez d’abord ceci.",
+  "date": "Mars 2026",
+  "date_what": "Deux circulaires : 01/03 et 16/03/2026",
+  "ctx1": "Pas de travail ni de prestation sous visa touristique.",
+  "ctx2": "Contrôles renforcés dans le pétrole, le gaz et l’offshore.",
+  "ctx_src": "Sources : EY, 15/04/2026 · Fragomen, 04/05/2026",
+  "steps_title": "Notre méthode",
+  "steps": [
+   [
+    "La nature réelle de la mission",
+    "Ce que chaque personne fera réellement sur site"
+   ],
+   [
+    "Le visa correspondant",
+    "Avec JLF Advogados à Luanda : le bon visa et le bon permis"
+   ],
+   [
+    "La chaîne contractuelle",
+    "Qui porte cette obligation dans votre sous-traitance"
+   ]
+  ],
+  "gain": [
+   "Les bons papiers",
+   "Questions réglées tôt",
+   "Aucune surprise"
+  ],
+  "gain_line": "Vous planifiez la mobilisation sur des documents conformes au travail.",
+  "bg": "tri",
+  "scenes": [
+   [
+    "q_open",
+    4.0
+   ],
+   [
+    "ctx_card",
+    5.2
+   ],
+   [
+    "steps_frise",
+    8.6
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Angola-Visa_FR_09-12-2026_hugo.mp4"
+ }
+]

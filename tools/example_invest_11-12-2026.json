@@ -1,0 +1,378 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "DRC · MINING EXPORTS",
+  "myth": "A good legal file is enough in Kinshasa.",
+  "reality": "Legal and on the ground, together, in one file.",
+  "myth_src": "Why do some DRC files move and others wait?",
+  "cost_title": "One example",
+  "costs": [
+   "Concentrate export ban: 29/06/2026",
+   "One-year waivers, by the Minister of Mines",
+   "Criteria: not published"
+  ],
+  "cost_src": "Sources: TimesLive/Reuters, 06/08/2026 · Ecomatin, 07/08/2026",
+  "steps_title": "How we work",
+  "steps": [
+   [
+    "Legal: who may apply",
+    "Smart Lawyer checks if you are eligible"
+   ],
+   [
+    "Legal: a reasoned file",
+    "A complete file, built before filing"
+   ],
+   [
+    "Ground: the right office",
+    "First Business Group files it and follows it, step by step"
+   ]
+  ],
+  "gain": [
+   "One team",
+   "Questions answered early",
+   "No hand-off gaps"
+  ],
+  "gain_line": "No outcome promised. No step forgotten.",
+  "bg": "tri",
+  "scenes": [
+   [
+    "myth_open",
+    4.6
+   ],
+   [
+    "ctx_list",
+    4.4
+   ],
+   [
+    "steps_list",
+    8.6
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_fade",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Legal-and-Ground_EN_11-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "myth_chip": "MYTHE",
+  "real_chip": "RÉALITÉ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "RDC · EXPORTS MINIERS",
+  "myth": "À Kinshasa, un bon dossier juridique suffit.",
+  "reality": "Le juridique et le terrain, ensemble, dans un seul dossier.",
+  "myth_src": "Pourquoi certains dossiers avancent en RDC et d’autres attendent ?",
+  "cost_title": "Un exemple",
+  "costs": [
+   "Export des concentrés interdit : 29/06/2026",
+   "Dérogations d’un an, par le ministre des Mines",
+   "Critères : non publiés"
+  ],
+  "cost_src": "Sources : TimesLive/Reuters, 06/08/2026 · Ecomatin, 07/08/2026",
+  "steps_title": "Notre méthode",
+  "steps": [
+   [
+    "Juridique : qui peut demander",
+    "Smart Lawyer vérifie votre éligibilité"
+   ],
+   [
+    "Juridique : un dossier motivé",
+    "Un dossier complet, monté avant le dépôt"
+   ],
+   [
+    "Terrain : le bon service",
+    "First Business Group le dépose et le suit, étape par étape"
+   ]
+  ],
+  "gain": [
+   "Une équipe",
+   "Questions anticipées",
+   "Aucun temps mort"
+  ],
+  "gain_line": "Aucun résultat promis. Aucune étape oubliée.",
+  "bg": "tri",
+  "scenes": [
+   [
+    "myth_open",
+    4.6
+   ],
+   [
+    "ctx_list",
+    4.4
+   ],
+   [
+    "steps_list",
+    8.6
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_fade",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Juridique-Terrain_FR_11-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "DRC · COBALT",
+  "dl_kicker": "DRC COBALT EXPORTS · SUSPENDED",
+  "dl_big": "4",
+  "dl_unit": "MONTHS",
+  "dl_text": "Until further notice. A review is planned four months after entry into force.",
+  "today_frac": 0.09,
+  "tl_start": "30/11/2026",
+  "tl_end": "Review",
+  "tl_today": "Today",
+  "dl_src": "Sources: Investing News · Le360 Afrique, 24/11/2026",
+  "cost_title": "CERTAIN · OPEN",
+  "costs": [
+   "Certain: the suspension, since 30/11/2026",
+   "Open: what happens to quotas",
+   "Next: the review, four months on"
+  ],
+  "cost_src": "Sources: Investing News, 24/11/2026 · Le360 Afrique, 24/11/2026",
+  "steps_title": "What we check",
+  "steps": [
+   [
+    "Volumes and stock",
+    "Contracted, shipped and in stock"
+   ],
+   [
+    "Force majeure clause",
+    "Force majeure and change-in-law, read against the decision"
+   ],
+   [
+    "Financing covenants",
+    "What your lenders and trade financiers must be told"
+   ]
+  ],
+  "gain_line": "What is certain. What is open. The date to watch.",
+  "gain": [
+   "Full visibility",
+   "Informed decisions",
+   "No surprise later"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "dl_open",
+    4.8
+   ],
+   [
+    "ctx_cards",
+    4.4
+   ],
+   [
+    "steps_frise",
+    8.6
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Cobalt-Halt_EN_11-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "myth_chip": "MYTHE",
+  "real_chip": "RÉALITÉ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "RDC · COBALT",
+  "dl_kicker": "EXPORTS DE COBALT RDC · SUSPENDUS",
+  "dl_big": "4",
+  "dl_unit": "MOIS",
+  "dl_text": "Jusqu’à nouvel ordre. Une revue est prévue quatre mois après l’entrée en vigueur.",
+  "today_frac": 0.09,
+  "tl_start": "30/11/2026",
+  "tl_end": "Revue",
+  "tl_today": "Aujourd’hui",
+  "dl_src": "Sources : Investing News · Le360 Afrique, 24/11/2026",
+  "cost_title": "SÛR · OUVERT",
+  "costs": [
+   "Sûr : la suspension, depuis le 30/11/2026",
+   "Ouvert : le sort des quotas",
+   "Ensuite : la revue, quatre mois après"
+  ],
+  "cost_src": "Sources : Investing News, 24/11/2026 · Le360 Afrique, 24/11/2026",
+  "steps_title": "Ce que nous vérifions",
+  "steps": [
+   [
+    "Volumes et stocks",
+    "Contractés, expédiés et en stock"
+   ],
+   [
+    "Clause de force majeure",
+    "Force majeure et changement de loi, lus au regard de la décision"
+   ],
+   [
+    "Engagements de financement",
+    "Ce qui doit être notifié à vos prêteurs et financeurs"
+   ]
+  ],
+  "gain_line": "Ce qui est sûr. Ce qui reste ouvert. La date à surveiller.",
+  "gain": [
+   "Une visibilité complète",
+   "Des décisions éclairées",
+   "Aucune surprise ensuite"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "dl_open",
+    4.8
+   ],
+   [
+    "ctx_cards",
+    4.4
+   ],
+   [
+    "steps_frise",
+    8.6
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Cobalt-Suspension_FR_11-12-2026_hugo.mp4"
+ }
+]

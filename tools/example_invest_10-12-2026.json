@@ -1,0 +1,402 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "DRC · CRITICAL MINERALS",
+  "pins": [
+   "Washington",
+   "Kinshasa"
+  ],
+  "q": "A US company entering the DRC?",
+  "q_sub": "After the Washington Accords: three things first.",
+  "cost_title": "THREE LEGAL FACTS",
+  "costs": [
+   "04/12/2025: US–DRC partnership on critical minerals",
+   "FCPA: DOJ guidelines of 09/06/2025",
+   "US–DRC investment treaty, in force since 1989"
+  ],
+  "cost_src": "Sources: Washington Times · S&P Global · Skadden · Harvard Law Forum · USTR · UNCTAD",
+  "steps_title": "What we check",
+  "steps": [
+   [
+    "FCPA: every third party",
+    "Agents and partners screened before engagement"
+   ],
+   [
+    "Treaty: the right structure",
+    "A holding structured to keep the treaty’s protection"
+   ],
+   [
+    "Local titles: at the registry",
+    "Titles and entities verified before money moves"
+   ]
+  ],
+  "gain_line": "A written map: confirmed, announced, open.",
+  "gain": [
+   "Full visibility",
+   "Informed decisions",
+   "No surprise later"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "map_open",
+    4.4
+   ],
+   [
+    "ctx_cards",
+    4.8
+   ],
+   [
+    "steps_outline",
+    8.6
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_lines",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Washington-Accords_EN_10-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "myth_chip": "MYTHE",
+  "real_chip": "RÉALITÉ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "RDC · MINERAIS CRITIQUES",
+  "pins": [
+   "Washington",
+   "Kinshasa"
+  ],
+  "q": "Entreprise américaine, cap sur la RDC ?",
+  "q_sub": "Après les Accords de Washington : trois points d’abord.",
+  "cost_title": "TROIS FAITS JURIDIQUES",
+  "costs": [
+   "04/12/2025 : partenariat États-Unis–RDC, minerais critiques",
+   "FCPA : lignes directrices du DOJ du 09/06/2025",
+   "Traité d’investissement États-Unis–RDC, en vigueur depuis 1989"
+  ],
+  "cost_src": "Sources : Washington Times · S&P Global · Skadden · Harvard Law Forum · USTR · CNUCED",
+  "steps_title": "Ce que nous vérifions",
+  "steps": [
+   [
+    "FCPA : chaque tiers",
+    "Agents et partenaires vérifiés avant l’engagement"
+   ],
+   [
+    "Traité : la bonne structure",
+    "Une détention structurée pour garder la protection du traité"
+   ],
+   [
+    "Titres locaux : au registre",
+    "Titres et sociétés vérifiés avant tout transfert"
+   ]
+  ],
+  "gain_line": "Une carte écrite : confirmé, annoncé, ouvert.",
+  "gain": [
+   "Une visibilité complète",
+   "Des décisions éclairées",
+   "Aucune surprise ensuite"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "map_open",
+    4.4
+   ],
+   [
+    "ctx_cards",
+    4.8
+   ],
+   [
+    "steps_outline",
+    8.6
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_lines",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Accords-Washington_FR_10-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "DRC · MINING",
+  "hook": "Can a DRC regulator end your subcontracts?",
+  "doc_head": "LAW 17/001 · ART. 6 (AMENDED 30/06/2026) · SUMMARY",
+  "doc_lines": [
+   [
+    "Subcontracting is reserved to companies",
+    false
+   ],
+   [
+    "with Congolese capital",
+    true
+   ],
+   [
+    "and a head office in the DRC.",
+    true
+   ]
+  ],
+  "law_src": "Sources: ACP, 11/11/2026 · actualite.cd, 29/11/2026",
+  "cost_title": "IN NOVEMBER 2026",
+  "costs": [
+   "Orders of 10/11 and 27/11/2026",
+   "Miners told to end ineligible subcontracts",
+   "A corrective plan within 30 days"
+  ],
+  "cost_src": "Sources: ACP, 11/11/2026 · actualite.cd, 29/11/2026",
+  "steps_title": "How we work",
+  "steps_sub": "Before the regulator asks",
+  "steps": [
+   [
+    "List every subcontract",
+    "Every contract on your site, in one register"
+   ],
+   [
+    "Check each one’s eligibility",
+    "Capital, head office and registration"
+   ],
+   [
+    "Fix before the audit",
+    "Replacement or regularisation, planned"
+   ]
+  ],
+  "gain_line": "No surprise order.",
+  "gain": [
+   "A clean file for lenders",
+   "Informed decisions",
+   "Operations keep running"
+  ],
+  "bg": "grad",
+  "scenes": [
+   [
+    "law_open",
+    4.8
+   ],
+   [
+    "ctx_cards",
+    4.6
+   ],
+   [
+    "steps_cards",
+    8.4
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_zoom",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Subcontracting-Orders_EN_10-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "myth_chip": "MYTHE",
+  "real_chip": "RÉALITÉ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "RDC · MINES",
+  "hook": "Un régulateur en RDC peut-il rompre vos sous-traitances ?",
+  "doc_head": "LOI 17/001 · ART. 6 (MODIFIÉE LE 30/06/2026) · RÉSUMÉ",
+  "doc_lines": [
+   [
+    "La sous-traitance est réservée aux sociétés",
+    false
+   ],
+   [
+    "à capitaux congolais",
+    true
+   ],
+   [
+    "ayant leur siège en RDC.",
+    true
+   ]
+  ],
+  "law_src": "Sources : ACP, 11/11/2026 · actualite.cd, 29/11/2026",
+  "cost_title": "EN NOVEMBRE 2026",
+  "costs": [
+   "Décisions des 10/11 et 27/11/2026",
+   "Des miniers sommés de rompre avec des sous-traitants non éligibles",
+   "Un plan correctif sous 30 jours"
+  ],
+  "cost_src": "Sources : ACP, 11/11/2026 · actualite.cd, 29/11/2026",
+  "steps_title": "Notre méthode",
+  "steps_sub": "Avant que le régulateur ne le demande",
+  "steps": [
+   [
+    "Lister chaque sous-traitance",
+    "Chaque contrat du site, dans un registre"
+   ],
+   [
+    "Vérifier l’éligibilité",
+    "Capital, siège et enregistrement de chacun"
+   ],
+   [
+    "Corriger avant l’audit",
+    "Remplacement ou régularisation, planifiés"
+   ]
+  ],
+  "gain_line": "Aucune décision surprise.",
+  "gain": [
+   "Un dossier propre",
+   "Des décisions éclairées",
+   "L’activité continue"
+  ],
+  "bg": "grad",
+  "scenes": [
+   [
+    "law_open",
+    4.8
+   ],
+   [
+    "ctx_cards",
+    4.6
+   ],
+   [
+    "steps_cards",
+    8.4
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_zoom",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2114b96d-c0f8-58d9-99ac-f948dc1806f1/scratchpad/wk/SmartLawyer_INVEST_Sous-Traitance_FR_10-12-2026_hugo.mp4"
+ }
+]
