@@ -583,6 +583,7 @@ INVESTOR_DL = [(j_open, 4.8, 'open'), (j_costs, 3.6, 'costs'), (j_step(0), 2.6, 
 # side-sliding stacked cards, dotted background ============
 _bg3 = {}
 def k_bg(c):
+    if c.get('bgstyle') == 'arcs': return j_bg(c)
     if 'bg' not in _bg3:
         im = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(im)
         for y in range(200, H - 220, 64):
@@ -830,8 +831,11 @@ def m_check(t, c):
 
 SOLUTION_SPLIT = [(m_open, 4.6, 'open'), (m_law, 3.0, 'law'), (m_check, 9.0, 'steps'), (s_team, 3.0, 'team'), (s_cta, 4.4, 'cta')]
 
+INVESTOR_DL2 = [(j_open, 4.8, 'open'), (j_costs, 3.6, 'costs'), (j_step(0), 2.6, 'step1'), (j_step(1), 2.6, 'step2'),
+                (j_step(2), 2.8, 'step3'), (k_gain, 3.4, 'gain'), (j_core, 3.4, 'core'), (k_cta, 4.6, 'cta')]
+
 MODELS = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR, 'INVESTOR_DL': INVESTOR_DL,
-          'INVESTOR_Q': INVESTOR_Q, 'ALERTE_LAW': ALERTE_LAW, 'SOLUTION_SPLIT': SOLUTION_SPLIT}
+          'INVESTOR_Q': INVESTOR_Q, 'ALERTE_LAW': ALERTE_LAW, 'SOLUTION_SPLIT': SOLUTION_SPLIT, 'INVESTOR_DL2': INVESTOR_DL2}
 
 def build(c):
     scenes = MODELS[c['model']]
