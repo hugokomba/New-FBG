@@ -584,6 +584,8 @@ INVESTOR_DL = [(j_open, 4.8, 'open'), (j_costs, 3.6, 'costs'), (j_step(0), 2.6, 
 _bg3 = {}
 def k_bg(c):
     if c.get('bgstyle') == 'arcs': return j_bg(c)
+    if c.get('bgstyle') == 'route': return r_bg(c)
+    if c.get('bgstyle') == 'big': return b_bg(c)
     if 'bg' not in _bg3:
         im = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(im)
         for y in range(200, H - 220, 64):
@@ -834,8 +836,204 @@ SOLUTION_SPLIT = [(m_open, 4.6, 'open'), (m_law, 3.0, 'law'), (m_check, 9.0, 'st
 INVESTOR_DL2 = [(j_open, 4.8, 'open'), (j_costs, 3.6, 'costs'), (j_step(0), 2.6, 'step1'), (j_step(1), 2.6, 'step2'),
                 (j_step(2), 2.8, 'step3'), (k_gain, 3.4, 'gain'), (j_core, 3.4, 'core'), (k_cta, 4.6, 'cta')]
 
+# ============ INVESTOR · variant 'route' : opening (h) map / route Washington -> Kinshasa drawn in simple shapes,
+# date card, steps as a vertical route with three waypoints (frise), line drawing + slide ============
+_bgm = {}
+NA = [(60, 330), (150, 260), (300, 240), (420, 300), (430, 380), (380, 430), (330, 520), (260, 560), (220, 640), (170, 600), (120, 480), (70, 420)]
+AF = [(640, 520), (760, 470), (880, 490), (960, 560), (990, 650), (1040, 700), (990, 800), (930, 900), (880, 1040), (820, 1110),
+      (770, 1080), (740, 960), (700, 860), (620, 760), (580, 650)]
+def r_bg(c):
+    if 'bg' not in _bgm:
+        im = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(im)
+        for y in range(H):
+            k = y / H; d.line((0, y, W, y), fill=tuple(int(NAVY[j] + (NAVY2[j] - NAVY[j]) * k * .7) for j in range(3)))
+        for y in range(180, H - 200, 90): d.line((0, y, W, y), fill=(18, 40, 70), width=1)
+        _bgm['bg'] = im
+    im = _bgm['bg'].copy()
+    put(im, timg(c['tag'], font('SemiBold', 32), GOLD, 900), W / 2, 92)
+    return im
+
+def bez(p0, p1, p2, s): return ((1 - s) ** 2 * p0[0] + 2 * (1 - s) * s * p1[0] + s * s * p2[0], (1 - s) ** 2 * p0[1] + 2 * (1 - s) * s * p1[1] + s * s * p2[1])
+
+def r_map(d, t, oy=0, a0=0., a1=1.6):
+    sh = lambda P: [(x, y + oy) for x, y in P]
+    d.polygon(sh(NA), fill=(24, 50, 86), outline=(60, 84, 120))
+    d.polygon(sh(AF), fill=(24, 50, 86), outline=(60, 84, 120))
+    A, B, M = (330, 360 + oy), (800, 800 + oy), (560, 200 + oy)
+    p = eo(seg(t, a0, a1)); N = 60
+    for i in range(int(N * p)):
+        if i % 2 == 0: d.line((*bez(A, M, B, i / N), *bez(A, M, B, (i + 1) / N)), fill=GOLD, width=7)
+    for P, lab, al, q in ((A, c_lab[0], 'r', 1.), (B, c_lab[1], 'l', seg(t, a1 - .1, a1 + .3))):
+        if q <= 0: continue
+        r = 18 * (back(q) if q < 1 else 1); d.ellipse((P[0] - r, P[1] - r, P[0] + r, P[1] + r), fill=GOLD if lab == c_lab[1] else IVO)
+        f = font('Bold', 40); w = d.textlength(lab, font=f)
+        d.text((P[0] + 30 if al == 'r' else P[0] - w - 30, P[1] - 24), lab, font=f, fill=IVO)
+    if 0 < p < 1:
+        x, y = bez(A, M, B, p); d.ellipse((x - 12, y - 12, x + 12, y + 12), fill=IVO)
+c_lab = ['Washington', 'Kinshasa']
+
+def r_open(t, c):
+    im = r_bg(c); d = ImageDraw.Draw(im); c_lab[:] = c['pins']
+    r_map(d, t, oy=40, a0=0., a1=1.4)
+    ti = timg(c['q'], font('Black', 104), IVO, 900, align='left', lh=1.08)
+    p = eo(seg(t, 0, .7))
+    put(im, ti, 90 + 80 * (1 - p), 1230, 'tl', alpha=1.)
+    put(im, timg(c['q_sub'], font('SemiBold', 50), GOLD, 900, align='left'), 90, 1250 + ti.height, 'tl', alpha=seg(t, 1.4, 1.9))
+    i_footer(im, c); return im
+
+def r_ctx(t, c):
+    im = r_bg(c); d = ImageDraw.Draw(im)
+    p = eo(seg(t, 0, .6)); y = 300 - 60 * (1 - p)
+    dw = timg(c['date_what'], font('Bold', 44), (90, 70, 20), 820, align='left')
+    d.rounded_rectangle((90, y, W - 90, y + 240 + dw.height), 28, fill=IVO)
+    if p > .05:
+        put(im, timg(c['date'], font('Black', 120), NAVY, 860, align='left'), 140, y + 40, 'tl', alpha=p)
+        put(im, timg(c['date_what'], font('Bold', 44), (90, 70, 20), 820, align='left'), 140, y + 200, 'tl', alpha=p)
+    ti = timg(c['ctx1'], font('ExtraBold', 62), IVO, 880, align='left')
+    put(im, ti, 100, 800, 'tl', alpha=seg(t, .9, 1.4))
+    d.rectangle((100, 830 + ti.height, 100 + 220 * eo(seg(t, 1.6, 2.2)), 840 + ti.height), fill=GOLD)
+    put(im, timg(c['ctx2'], font('ExtraBold', 62), GOLD, 880, align='left'), 100, 890 + ti.height, 'tl', alpha=seg(t, 2.0, 2.6))
+    put(im, timg(c['ctx_src'], font('Medium', 32), SOFT, 880, align='left'), 100, 1540, 'tl', alpha=seg(t, 2.6, 3.0))
+    i_footer(im, c); return im
+
+def r_steps(t, c):
+    im = r_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['steps_title'], font('Black', 80), IVO, 900, align='left'), 100, 220, 'tl', alpha=seg(t, 0, .3))
+    x = 170; ys = [520, 860, 1200]; per = 2.6
+    for i, (tt, ss) in enumerate(c['steps']):
+        t0 = .4 + i * per
+        if i < 2:
+            q = eo(seg(t, t0 + .6, t0 + per))
+            for k in range(int(14 * q)):
+                if k % 2 == 0: d.line((x, ys[i] + 60 + k * 20, x, ys[i] + 80 + k * 20), fill=GOLD, width=6)
+        p = seg(t, t0, t0 + .5)
+        if p <= 0: continue
+        r = 56 * (back(p) if p < 1 else 1)
+        d.ellipse((x - r, ys[i] - r, x + r, ys[i] + r), fill=GOLD)
+        put(im, timg(str(i + 1), font('Black', 64), NAVY, 100), x, ys[i] - 4)
+        tti = timg(tt, font('ExtraBold', 58), IVO, 760, align='left')
+        put(im, tti, 270 + 60 * (1 - eo(p)), ys[i] - 50, 'tl', alpha=p)
+        put(im, timg(ss, font('Medium', 38), SOFT, 760, align='left'), 270, ys[i] - 40 + tti.height, 'tl', alpha=seg(t, t0 + .4, t0 + .9))
+    i_footer(im, c); return im
+
+def r_gain(t, c):
+    im = r_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['gain_title'], font('Bold', 46), GOLD, 900, align='left'), 100, 300, 'tl', alpha=seg(t, 0, .3))
+    put(im, timg(c['gain_line'], font('Black', 84), IVO, 880, align='left', lh=1.1), 100, 380, 'tl', alpha=seg(t, .1, .6))
+    for i, lab in enumerate(c['gain']):
+        p = eo(seg(t, .8 + i * .35, 1.2 + i * .35)); y = 980 + i * 150
+        if p <= 0: continue
+        d.rounded_rectangle((100, y, 100 + 880 * p, y + 110), 55, outline=GOLD, width=4)
+        if p > .6:
+            check(d, 160, y + 55, 30, seg(t, 1.2 + i * .35, 1.5 + i * .35), GOLD)
+            put(im, timg(lab, font('Bold', 50), IVO, 760, align='left'), 220, y + 26, 'tl', alpha=seg(p, .6, 1))
+    i_footer(im, c); return im
+
+def r_core(t, c):
+    c2 = dict(c); c2['bgstyle'] = 'route'; return k_core(t, c2)
+def r_cta(t, c):
+    c2 = dict(c); c2['bgstyle'] = 'route'; return k_cta(t, c2)
+
+INVESTOR_ROUTE = [(r_open, 4.4, 'open'), (r_ctx, 5.2, 'ctx'), (r_steps, 8.6, 'steps'), (r_gain, 3.8, 'gain'), (r_core, 3.4, 'core'), (r_cta, 4.6, 'cta')]
+
+# ============ INVESTOR · variant 'big' : opening (b) giant animated figure (10%), centred full-screen typography,
+# ownership bar, steps as outlined numbers with letter-by-letter reveal, geometric triangles background ============
+_bgb = {}
+def b_bg(c):
+    if 'bg' not in _bgb:
+        im = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(im)
+        for k in range(7):
+            x = -200 + k * 220; d.polygon([(x, H), (x + 360, H - 520), (x + 720, H)], outline=(22, 44, 76))
+        for k in range(5):
+            x = 80 + k * 260; d.polygon([(x, 0), (x + 200, 300), (x + 400, 0)], outline=(20, 42, 74))
+        _bgb['bg'] = im
+    im = _bgb['bg'].copy()
+    put(im, timg(c['tag'], font('SemiBold', 32), GOLD, 900), W / 2, 92)
+    return im
+
+def b_open(t, c):
+    im = b_bg(c); d = ImageDraw.Draw(im)
+    p = eo(seg(t, 0, 1.0)); v = c['big_n']
+    r = 330 + 40 * p; d.ellipse((W / 2 - r, 620 - r, W / 2 + r, 620 + r), outline=(30, 56, 94), width=6)
+    d.arc((W / 2 - r, 620 - r, W / 2 + r, 620 + r), -90, -90 + 36 * p, fill=GOLD, width=10)
+    put(im, timg(c['big_fmt'] % v, font('Black', 360), GOLD, 1000), W / 2, 620, scale=1.12 - .12 * p)
+    put(im, timg(c['big_label'], font('ExtraBold', 64), IVO, 900), W / 2, 1040)
+    d.rectangle((W / 2 - 150 * eo(seg(t, .6, 1.1)), 1110, W / 2 + 150 * eo(seg(t, .6, 1.1)), 1118), fill=GOLD)
+    put(im, timg(c['q'], font('Black', 76), IVO, 900, lh=1.12), W / 2, 1340, alpha=seg(t, 1.3, 1.9), scale=1.06 - .06 * eo(seg(t, 1.3, 1.9)))
+    i_footer(im, c); return im
+
+def b_ctx(t, c):
+    im = b_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['law'], font('Black', 70), IVO, 900), W / 2, 300, alpha=seg(t, 0, .4))
+    put(im, timg(c['law_sub'], font('SemiBold', 42), SOFT, 900), W / 2, 400, alpha=seg(t, .2, .6))
+    # ownership bar
+    y = 520; gw = W - 200; p = eo(seg(t, .5, 1.6))
+    d.rounded_rectangle((100, y, 100 + gw, y + 120), 20, fill=(36, 60, 96))
+    d.rounded_rectangle((100, y, 100 + max(40, gw * .1 * p / .1 * .1 if False else gw * .1 * p), y + 120), 20, fill=GOLD)
+    put(im, timg(c['bar_a'], font('Bold', 40), GOLD, 880, align='left'), 100, y + 145, 'tl', alpha=seg(t, 1.2, 1.6))
+    put(im, timg(c['bar_b'], font('Medium', 36), SOFT, 880, align='left'), 100, y + 205, 'tl', alpha=seg(t, 1.4, 1.8))
+    rows = c['status']
+    for i, (k, v) in enumerate(rows):
+        q = eo(seg(t, 1.9 + i * .5, 2.3 + i * .5)); yy = 900 + i * 170
+        if q <= 0: continue
+        d.rounded_rectangle((100, yy, W - 100, yy + 140), 22, fill=(20, 44, 78), outline=(52, 72, 102), width=2)
+        put(im, timg(k, font('SemiBold', 36), SOFT, 820, align='left'), 140 + 40 * (1 - q), yy + 20, 'tl', alpha=q)
+        put(im, timg(v, font('ExtraBold', 46), IVO, 820, align='left'), 140 + 40 * (1 - q), yy + 70, 'tl', alpha=q)
+    put(im, timg(c['ctx_src'], font('Medium', 32), SOFT, 880), W / 2, 1560, alpha=seg(t, 3.0, 3.4))
+    i_footer(im, c); return im
+
+def b_steps(t, c):
+    im = b_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['steps_title'], font('Black', 80), IVO, 900), W / 2, 260, alpha=seg(t, 0, .3))
+    per = 2.6
+    for i, (tt, ss) in enumerate(c['steps']):
+        t0 = .4 + i * per; y = 420 + i * 380
+        if t < t0: continue
+        num = timg('0%d' % (i + 1), font('Black', 190), (0, 0, 0, 0), 300)
+        # outlined number
+        f = font('Black', 190); dd = ImageDraw.Draw(im)
+        dd.text((100, y), '0%d' % (i + 1), font=f, fill=None, stroke_width=3, stroke_fill=GOLD) if False else None
+        lay = Image.new('RGBA', (320, 240), (0, 0, 0, 0)); ImageDraw.Draw(lay).text((0, 0), '0%d' % (i + 1), font=f, fill=NAVY, stroke_width=4, stroke_fill=GOLD)
+        put(im, lay, 90, y, 'tl', alpha=seg(t, t0, t0 + .3))
+        n = int(len(tt) * seg(t, t0 + .1, t0 + .9))
+        put(im, timg(tt[:n] if n else ' ', font('ExtraBold', 54), IVO, 640, align='left'), 400, y + 30, 'tl')
+        tti_h = timg(tt, font('ExtraBold', 54), IVO, 640, align='left').height
+        put(im, timg(ss, font('Medium', 36), SOFT, 640, align='left'), 400, y + 40 + tti_h, 'tl', alpha=seg(t, t0 + .9, t0 + 1.3))
+    i_footer(im, c); return im
+
+def b_gain(t, c):
+    im = b_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['gain_title'], font('Bold', 46), GOLD, 900), W / 2, 330, alpha=seg(t, 0, .3))
+    put(im, timg(c['gain_line'], font('Black', 82), IVO, 900, lh=1.1), W / 2, 560, alpha=seg(t, .1, .6), scale=1.08 - .08 * eo(seg(t, .1, .6)))
+    for i, lab in enumerate(c['gain']):
+        p = seg(t, .8 + i * .3, 1.2 + i * .3); y = 900 + i * 170
+        if p <= 0: continue
+        s = back(p) if p < 1 else 1
+        w = 760 * s; d.rounded_rectangle((W / 2 - w / 2, y, W / 2 + w / 2, y + 120), 60, fill=(20, 44, 78), outline=GOLD, width=3)
+        put(im, timg(lab, font('Bold', 50), IVO, 700), W / 2, y + 60, alpha=p)
+    i_footer(im, c); return im
+
+def b_core(t, c):
+    im = b_bg(c); d = ImageDraw.Draw(im)
+    f = font('Black', 88); words = c['core'].split(' '); lines = wrap(c['core'], f, 900); st = int(88 * 1.22)
+    y0 = 880 - st * len(lines) / 2; k = 0
+    for li, l in enumerate(lines):
+        ws = l.split(' '); lw = _D.textlength(l, font=f); x = (W - lw) / 2
+        for w_ in ws:
+            q = eo(seg(t, .1 + k * .12, .4 + k * .12)); k += 1
+            col = GOLD if w_.strip('.,').lower() in c.get('core_gold', []) else IVO
+            if q > 0: put(im, timg(w_, f, col, 1000), x, y0 + li * st + 20 * (1 - q), 'tl', alpha=q)
+            x += _D.textlength(w_ + ' ', font=f)
+    i_footer(im, c); return im
+
+def b_cta(t, c):
+    c2 = dict(c); c2['bgstyle'] = 'big'; return k_cta(t, c2)
+
+INVESTOR_BIG = [(b_open, 4.2, 'open'), (b_ctx, 5.4, 'ctx'), (b_steps, 8.6, 'steps'), (b_gain, 3.6, 'gain'), (b_core, 3.6, 'core'), (b_cta, 4.6, 'cta')]
+
 MODELS = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR, 'INVESTOR_DL': INVESTOR_DL,
-          'INVESTOR_Q': INVESTOR_Q, 'ALERTE_LAW': ALERTE_LAW, 'SOLUTION_SPLIT': SOLUTION_SPLIT, 'INVESTOR_DL2': INVESTOR_DL2}
+          'INVESTOR_Q': INVESTOR_Q, 'ALERTE_LAW': ALERTE_LAW, 'SOLUTION_SPLIT': SOLUTION_SPLIT, 'INVESTOR_DL2': INVESTOR_DL2,
+          'INVESTOR_ROUTE': INVESTOR_ROUTE, 'INVESTOR_BIG': INVESTOR_BIG}
 
 def build(c):
     scenes = MODELS[c['model']]
