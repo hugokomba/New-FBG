@@ -579,9 +579,263 @@ def j_core(t, c):
 INVESTOR_DL = [(j_open, 4.8, 'open'), (j_costs, 3.6, 'costs'), (j_step(0), 2.6, 'step1'), (j_step(1), 2.6, 'step2'),
                (j_step(2), 2.8, 'step3'), (j_core, 3.4, 'core'), (i_cta, 4.6, 'cta')]
 
+# ============ INVESTOR · variant 'question' : opening (a) direct question, left-aligned typography,
+# side-sliding stacked cards, dotted background ============
+_bg3 = {}
+def k_bg(c):
+    if 'bg' not in _bg3:
+        im = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(im)
+        for y in range(200, H - 220, 64):
+            for x in range(60 + (y // 64 % 2) * 32, W, 64): d.ellipse((x - 2, y - 2, x + 2, y + 2), fill=(26, 50, 84))
+        _bg3['bg'] = im
+    im = _bg3['bg'].copy()
+    put(im, timg(c['tag'], font('SemiBold', 32), GOLD, 900), W / 2, 92)
+    return im
+
+def k_open(t, c):
+    im = k_bg(c); d = ImageDraw.Draw(im)
+    q = eo(seg(t, 0, 1.2))
+    put(im, timg('?', font('Black', 900), (30, 56, 94), 700), 800, 1150, scale=.8 + .2 * q)
+    z = 1.04 - .04 * eo(seg(t, 0, .8))
+    ti = timg(c['q'], font('Black', 112), IVO, 860, align='left', lh=1.1)
+    put(im, ti, 100, 300, 'tl', scale=z)
+    d.rectangle((100, 300 + ti.height + 30, 100 + 260 * eo(seg(t, .4, 1.0)), 310 + ti.height + 30), fill=GOLD)
+    put(im, timg(c['q_sub'], font('SemiBold', 52), SOFT, 860, align='left'), 100 + 60 * (1 - eo(seg(t, 1.2, 1.7))), 360 + ti.height + 40, 'tl', alpha=seg(t, 1.2, 1.7))
+    i_footer(im, c); return im
+
+def k_gap(t, c):
+    im = k_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['gap_kicker'], font('Bold', 40), GOLD, 880, align='left'), 100, 260, 'tl', alpha=seg(t, 0, .3))
+    for i, (lab, n, den, col) in enumerate(c['bars']):
+        t0 = .3 + i * .8; p = eo(seg(t, t0, t0 + 1.0)); y = 470 + i * 330
+        if t < t0: continue
+        put(im, timg(lab, font('Bold', 46), IVO, 880, align='left'), 100, y, 'tl', alpha=seg(t, t0, t0 + .3))
+        v = max(1, int(round(n * p)))
+        put(im, timg('%d%s' % (v, ordinal(n, c['lang'])) + c['of'] + str(den), font('Black', 96), tuple(col), 900, align='left'), 100, y + 70, 'tl')
+        gw = W - 200; d.rounded_rectangle((100, y + 210, 100 + gw, y + 232), 11, fill=(36, 60, 96))
+        d.rounded_rectangle((100, y + 210, 100 + max(22, gw * n / den * p), y + 232), 11, fill=tuple(col))
+    q = seg(t, 2.4, 2.9)
+    if q > 0:
+        ti = timg(c['gap_note'], font('ExtraBold', 54), IVO, 820, align='left')
+        y0 = 1180; d.rounded_rectangle((90, y0, W - 90, y0 + ti.height + 80), 24, outline=GOLD, width=3)
+        put(im, ti, 130, y0 + 40, 'tl', alpha=q)
+    put(im, timg(c['gap_src'], font('Medium', 32), SOFT, 880, align='left'), 100, 1500, 'tl', alpha=seg(t, 2.8, 3.2))
+    i_footer(im, c); return im
+
+def k_steps(t, c):
+    im = k_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['steps_title'], font('Black', 76), IVO, 900, align='left'), 100, 250, 'tl', alpha=seg(t, 0, .3))
+    put(im, timg(c['steps_sub'], font('SemiBold', 42), GOLD, 880, align='left'), 100, 350, 'tl', alpha=seg(t, .2, .5))
+    per = 2.5
+    for i, (tt, ss) in enumerate(c['steps']):
+        t0 = .5 + i * per; p = eo(seg(t, t0, t0 + .5)); y = 520 + i * 350
+        if p <= 0: continue
+        x0 = 90 + 900 * (1 - p)
+        d.rounded_rectangle((x0, y, x0 + W - 180, y + 310), 28, fill=(20, 44, 78), outline=(52, 72, 102), width=2)
+        d.ellipse((x0 + 40, y + 40, x0 + 140, y + 140), fill=GOLD)
+        put(im, timg(str(i + 1), font('Black', 60), NAVY, 100), x0 + 90, y + 88)
+        tti = timg(tt, font('ExtraBold', 54), IVO, 700, align='left')
+        put(im, tti, x0 + 175, y + 45, 'tl')
+        put(im, timg(ss, font('Medium', 38), SOFT, 700, align='left'), x0 + 175, y + 60 + tti.height, 'tl', alpha=seg(t, t0 + .4, t0 + .8))
+    i_footer(im, c); return im
+
+def k_gain(t, c):
+    im = k_bg(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['gain_title'], font('Black', 80), IVO, 900), W / 2, 420, alpha=seg(t, 0, .3))
+    cols = [GOLD, SOFT, IVO]
+    for i, lab in enumerate(c['gain']):
+        p = seg(t, .3 + i * .4, .75 + i * .4); cx = 220 + i * 320; cy = 800
+        if p <= 0: continue
+        r = 110 * (back(p) if p < 1 else 1)
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=cols[i], width=12)
+        if i == 0: check(d, cx, cy, r * .55, seg(t, .8, 1.1), GOLD)
+        elif i == 1: d.text((cx - 22, cy - 60), '?', font=font('Black', 100), fill=SOFT)
+        else: d.line((cx - r * .45, cy, cx + r * .45, cy), fill=IVO, width=14)
+        put(im, timg(lab, font('ExtraBold', 44), IVO, 300), cx, cy + 190, alpha=p)
+    put(im, timg(c['gain_line'], font('ExtraBold', 60), IVO, 900), W / 2, 1250, alpha=seg(t, 1.6, 2.0))
+    i_footer(im, c); return im
+
+def k_core(t, c):
+    im = k_bg(c); d = ImageDraw.Draw(im)
+    f = font('Black', 90); lines = wrap(c['core'], f, 860); st = int(90 * 1.22)
+    y0 = 900 - st * len(lines) / 2
+    for li, l in enumerate(lines):
+        p = eo(seg(t, .1 + li * .3, .6 + li * .3))
+        if p <= 0: continue
+        layer = Image.new('RGBA', (W, st + 20), (0, 0, 0, 0)); ld = ImageDraw.Draw(layer); x = 100
+        for w_ in l.split(' '):
+            col = GOLD if w_.strip('.,').lower() in c.get('core_gold', []) else IVO
+            ld.text((x, 0), w_, font=f, fill=col); x += _D.textlength(w_ + ' ', font=f)
+        put(im, layer, W / 2, y0 + li * st + st / 2, scale=1.12 - .12 * p, alpha=p)
+    d.rectangle((100, 140 + y0 + st * len(lines) - 80, 100 + 200 * eo(seg(t, 1.6, 2.1)), 150 + y0 + st * len(lines) - 80), fill=GOLD)
+    i_footer(im, c); return im
+
+def k_cta(t, c):
+    im = k_bg(c); d = ImageDraw.Draw(im)
+    p = eo(seg(t, 0, .5))
+    put(im, timg(c['cta_pre'], font('Bold', 50), GOLD, 900), W / 2, 300, alpha=p)
+    put(im, timg(c['cta_main'], font('Black', 100), IVO, 920), W / 2, 470, scale=1.15 - .15 * p, alpha=p)
+    put(im, timg(c['cta_alt'], font('SemiBold', 48), SOFT, 900), W / 2, 650, alpha=seg(t, .4, .7))
+    for i, (name, role, lg) in enumerate(c['team']):
+        q = eo(seg(t, .7 + i * .35, 1.1 + i * .35)); y = 780 + i * 330; dx = (-1 if i == 0 else 1) * 200 * (1 - q)
+        d.rounded_rectangle((110 + dx, y, W - 110 + dx, y + 280), 26, fill=IVO)
+        if q > 0:
+            put(im, logo(lg, 200), 230 + dx, y + 140, alpha=q)
+            put(im, timg(name, font('ExtraBold', 52), NAVY, 560, align='left'), 360 + dx, y + 70, 'tl', alpha=q)
+            put(im, timg(role, font('SemiBold', 40), GOLD, 560, align='left'), 360 + dx, y + 170, 'tl', alpha=q)
+    put(im, timg('smartlawyer.cd · fbgroup.cd', font('Bold', 54), GOLD, 960), W / 2, 1520, alpha=seg(t, 1.5, 1.8))
+    i_footer(im, c); return im
+
+INVESTOR_Q = [(k_open, 4.0, 'open'), (k_gap, 5.0, 'gap'), (k_steps, 8.4, 'steps'), (k_gain, 3.6, 'gain'), (k_core, 3.4, 'core'), (k_cta, 4.6, 'cta')]
+
+# ============ ALERTE · variant 'law' : opening (c) highlighted legal text, document card, stairs ============
+def l_bg():
+    im = Image.new('RGBA', (W, H), NAVY + (255,)); d = ImageDraw.Draw(im)
+    d.rectangle((0, 0, 16, H), fill=RED)
+    for y in range(240, H - 220, 140): d.line((60, y, W - 60, y), fill=NAVY2, width=2)
+    return im
+
+def l_open(t, c):
+    im = l_bg(); d = ImageDraw.Draw(im)
+    put(im, timg(c['hook'], font('ExtraBold', 76), WHITE, 940), W / 2, 330)
+    x0, y0, x1 = 110, 600, W - 110
+    body = [(timg(tx, font('SemiBold', 46), NAVY, x1 - x0 - 100, align='left'), hl) for tx, hl in c['doc_lines']]
+    y1 = y0 + 150 + sum(b.height + 18 for b, _ in body) + 40
+    d.rectangle((x0 + 14, y0 + 14, x1 + 14, y1 + 14), fill=(6, 18, 36))
+    d.rectangle((x0, y0, x1, y1), fill=IVORY)
+    put(im, timg(c['doc_head'], font('Bold', 28), GREY, x1 - x0 - 100, align='left'), x0 + 50, y0 + 50, 'tl')
+    d.line((x0 + 50, y0 + 110, x1 - 50, y0 + 110), fill=LINE, width=3)
+    hl = Image.new('RGBA', (W, H), (0, 0, 0, 0)); hd = ImageDraw.Draw(hl)
+    y = y0 + 140; k = 0
+    for b, h in body:
+        if h:
+            p = eo(seg(t, .4 + k * .5, 1.0 + k * .5)); k += 1
+            if p > 0: hd.rectangle((x0 + 40, y - 4, x0 + 40 + (b.width + 20) * p, y + b.height - 6), fill=(200, 38, 38, 95))
+        y += b.height + 18
+    im.alpha_composite(hl)
+    y = y0 + 140
+    for b, _ in body: put(im, b, x0 + 50, y, 'tl'); y += b.height + 18
+    put(im, timg(c['doc_src'], font('Medium', 32), LGREY, 900), W / 2, y1 + 80, alpha=seg(t, 1.6, 2.0))
+    sub(im, c, 'open', t - 1.6); footer(im, c, True); return im
+
+def l_states(t, c):
+    im = l_bg(); d = ImageDraw.Draw(im)
+    put(im, timg(c['st_title'], font('ExtraBold', 72), WHITE, 920), W / 2, 380, alpha=seg(t, 0, .3))
+    for i, lab in enumerate(c['states']):
+        r, col = divmod(i, 2); cx = 300 + col * 480; cy = 640 + r * 240
+        p = seg(t, .3 + i * .22, .6 + i * .22)
+        if p <= 0: continue
+        s = back(p) if p < 1 else 1
+        d.rounded_rectangle((cx - 220 * s, cy - 90 * s, cx + 220 * s, cy + 90 * s), 22, fill=NAVY2, outline=RED if i == 1 else (52, 72, 102), width=4)
+        put(im, timg(lab, font('Bold', int(46 * s) or 1), WHITE, 400), cx, cy)
+    put(im, timg(c['st_note'], font('SemiBold', 44), LGREY, 900), W / 2, 1400, alpha=seg(t, 1.8, 2.2))
+    sub(im, c, 'states', t); footer(im, c, True); return im
+
+def l_stairs(t, c):
+    im = l_bg(); d = ImageDraw.Draw(im)
+    put(im, timg(c['sr_title'], font('ExtraBold', 70), WHITE, 920), W / 2, 330, alpha=seg(t, 0, .3))
+    base = 1380
+    for i, (pct, when) in enumerate(c['stairs']):
+        p = eo(seg(t, .3 + i * .6, .9 + i * .6)); cx = 230 + i * 310; hgt = [300, 460, 640][i] * p
+        col = RED if i == 1 else ((70, 95, 130) if i == 0 else WHITE)
+        d.rectangle((cx - 120, base - hgt, cx + 120, base), fill=col)
+        if p > 0:
+            put(im, timg(pct, font('Black', 92), WHITE if i != 2 else GOLD, 300), cx, base - hgt - 70, alpha=p)
+            put(im, timg(when, font('Bold', 40), RED if i == 1 else LGREY, 300), cx, base + 60, alpha=p)
+    d.line((90, base, W - 90, base), fill=LGREY, width=4)
+    put(im, timg(c['sr_src'], font('Medium', 32), LGREY, 900), W / 2, 1530, alpha=seg(t, 2.0, 2.4))
+    sub(im, c, 'stairs', t); footer(im, c, True); return im
+
+def l_excl(t, c):
+    im = l_bg(); d = ImageDraw.Draw(im)
+    p = eo(seg(t, 0, .45))
+    put(im, timg(c['ex_text'], font('ExtraBold', 76), WHITE, 880), W / 2, 700 - 40 * (1 - p), alpha=p)
+    q = seg(t, .6, 1.0)
+    if q > 0:
+        s = 1.5 - .5 * eo(q); tw = _D.textlength(c['ex_stamp'], font=font('Black', 80))
+        st = Image.new('RGBA', (int(tw + 80), 150), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
+        sd.rounded_rectangle((4, 4, st.width - 4, 146), 18, outline=GOLD, width=8); sd.text((40, 25), c['ex_stamp'], font=font('Black', 80), fill=GOLD)
+        st = st.rotate(-4, expand=True, resample=Image.BICUBIC)
+        put(im, st, W / 2, 1050, scale=s, alpha=q)
+    sub(im, c, 'excl', t); footer(im, c, True); return im
+
+def l_docs(t, c):
+    im = l_bg(); d = ImageDraw.Draw(im)
+    put(im, timg(c['dc_title'], font('ExtraBold', 70), WHITE, 900, align='left'), 110, 330, 'tl', alpha=seg(t, 0, .3))
+    for i, lab in enumerate(c['docs']):
+        t0 = .4 + i * 1.6; p = eo(seg(t, t0, t0 + .4)); y = 640 + i * 260
+        if p <= 0: continue
+        d.rounded_rectangle((110, y - 70, 250, y + 70), 18, outline=WHITE, width=6)
+        ck = seg(t, t0 + .5, t0 + .9)
+        if ck > 0: check(d, 180, y, 56, ck)
+        put(im, timg('%d · ' % (i + 1) + lab, font('Bold', 58), WHITE, 720, align='left'), 300 + 60 * (1 - p), y - 36, 'tl', alpha=p)
+    sub(im, c, 'docs', t); footer(im, c, True); return im
+
+ALERTE_LAW = [(l_open, 4.8, 'open'), (l_states, 3.4, 'states'), (l_stairs, 4.0, 'stairs'), (l_excl, 3.0, 'excl'), (l_docs, 5.6, 'docs'), (a_cta, 4.2, 'cta')]
+
+# ============ SOLUTION · variant 'split' : opening (f) before / after split screen, checklist in one card ============
+def m_bg():
+    im = Image.new('RGBA', (W, H), IVORY + (255,)); d = ImageDraw.Draw(im)
+    d.ellipse((W - 380, -260, W + 260, 380), fill=(240, 234, 220)); d.ellipse((-300, H - 640, 300, H - 40), fill=(240, 234, 220))
+    return im
+
+def m_open(t, c):
+    im = m_bg(); d = ImageDraw.Draw(im)
+    SPL = 900
+    d.rectangle((0, 120, W, SPL), fill=(232, 228, 218))
+    d.rectangle((0, SPL, W, 1660), fill=NAVY)
+    # top: paused
+    d.rounded_rectangle((90, 200, 90 + _D.textlength(c['top_chip'], font=font('Black', 36)) + 50, 262), 30, fill=GREY)
+    d.text((115, 208), c['top_chip'], font=font('Black', 36), fill=WHITE)
+    put(im, timg(c['pain1'], font('Black', 86), NAVY, 880, align='left'), 90, 320, 'tl')
+    p = eo(seg(t, .3, .9)); cx, cy = 900, 230
+    d.ellipse((cx - 60, cy - 60, cx + 60, cy + 60), outline=GREY, width=8)
+    d.rectangle((cx - 24, cy - 32, cx - 8, cy - 32 + 64 * p), fill=GREY); d.rectangle((cx + 8, cy - 32, cx + 24, cy - 32 + 64 * p), fill=GREY)
+    put(im, timg(c['top_note'], font('Medium', 40), GREY, 880, align='left'), 90, 720, 'tl', alpha=seg(t, .8, 1.2))
+    # bottom: continues
+    d.rounded_rectangle((90, SPL + 80, 90 + _D.textlength(c['bot_chip'], font=font('Black', 36)) + 50, SPL + 142), 30, fill=GOLD)
+    d.text((115, SPL + 88), c['bot_chip'], font=font('Black', 36), fill=NAVY)
+    put(im, timg(c['pain2'], font('Black', 96), WHITE, 880, align='left'), 90, SPL + 200, 'tl')
+    sy = SPL + 460 + 160 * ((t * .6) % 1)
+    d.line((90, sy, W - 90, sy), fill=GOLD, width=4)
+    put(im, timg(c['bot_note'], font('Medium', 34), LGREY, 880, align='left'), 90, 1540, 'tl', alpha=seg(t, 1.2, 1.6))
+    footer(im, c, False); return im
+
+def m_law(t, c):
+    im = m_bg(); d = ImageDraw.Draw(im)
+    put(im, timg(c['law_kicker'], font('Black', 48), GOLD, 900), W / 2, 560, alpha=seg(t, 0, .3))
+    p = eo(seg(t, .2, .7))
+    ti = timg(c['law_big'], font('Black', 96), NAVY, 900)
+    put(im, ti, W / 2, 800, scale=1.2 - .2 * p, alpha=p)
+    u = eo(seg(t, .8, 1.3)); d.rectangle((W / 2 - 300 * u, 800 + ti.height / 2 + 20, W / 2 + 300 * u, 800 + ti.height / 2 + 32), fill=GOLD)
+    put(im, timg(c['law_note'], font('Medium', 40), GREY, 900), W / 2, 1150, alpha=seg(t, 1.3, 1.7))
+    footer(im, c, False); return im
+
+def m_check(t, c):
+    im = m_bg(); d = ImageDraw.Draw(im)
+    put(im, timg(c['check_title'], font('Black', 72), NAVY, 920), W / 2, 330, alpha=seg(t, 0, .3))
+    d.rounded_rectangle((80, 470, W - 80, 1560), 34, fill=WHITE, outline=LINE, width=3)
+    per = 2.7
+    for i, (tt, ss) in enumerate(c['steps']):
+        t0 = .4 + i * per; y = 520 + i * 350; p = eo(seg(t, t0, t0 + .4))
+        if i: d.line((130, y - 10, W - 130, y - 10), fill=LINE, width=3)
+        d.rounded_rectangle((130, y + 40, 230, y + 140), 16, outline=NAVY if p > 0 else LINE, width=6)
+        ck = seg(t, t0 + 1.0, t0 + 1.4)
+        if ck > 0: check(d, 180, y + 90, 46, ck)
+        if p > 0:
+            tti = timg(tt, font('ExtraBold', 54), NAVY, 700, align='left')
+            put(im, tti, 270, y + 35 + 30 * (1 - p), 'tl', alpha=p)
+            put(im, timg(ss, font('Medium', 40), GREY, 700, align='left'), 270, y + 50 + tti.height, 'tl', alpha=seg(t, t0 + .4, t0 + .8))
+    footer(im, c, False); return im
+
+SOLUTION_SPLIT = [(m_open, 4.6, 'open'), (m_law, 3.0, 'law'), (m_check, 9.0, 'steps'), (s_team, 3.0, 'team'), (s_cta, 4.4, 'cta')]
+
+MODELS = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR, 'INVESTOR_DL': INVESTOR_DL,
+          'INVESTOR_Q': INVESTOR_Q, 'ALERTE_LAW': ALERTE_LAW, 'SOLUTION_SPLIT': SOLUTION_SPLIT}
+
 def build(c):
-    scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR, 'INVESTOR_DL': INVESTOR_DL}[c['model']]
-    fade = 4 if c['model'] == 'ALERTE' else (8 if c['model'].startswith('INVESTOR') else 10)
+    scenes = MODELS[c['model']]
+    fade = 4 if c['model'].startswith('ALERTE') else (8 if c['model'].startswith('INVESTOR') else 10)
     hold = c.get('hold', 1.0)
     total = sum(dur * hold for _, dur, _ in scenes)
     silent = c['out'][:-4] + '.silent.mp4'
@@ -595,7 +849,7 @@ def build(c):
             fr = fn(t, c).convert('RGB')
             # thin progress bar (gold) keeps the 'anticipation' rule
             dd = ImageDraw.Draw(fr); done = (sum(s[1] * hold for s in scenes[:idx]) + f / FPS) / total
-            dd.rectangle((0, 0, W, 10), fill=(40, 60, 90) if c['model'] in ('ALERTE', 'INVESTOR', 'INVESTOR_DL') else LINE); dd.rectangle((0, 0, int(W * done), 10), fill=GOLD)
+            dd.rectangle((0, 0, W, 10), fill=(40, 60, 90) if c['model'].startswith(('ALERTE', 'INVESTOR')) else LINE); dd.rectangle((0, 0, int(W * done), 10), fill=GOLD)
             if prev_last is not None and f < fade: fr = Image.blend(prev_last, fr, (f + 1) / (fade + 1))
             p.stdin.write(fr.tobytes())
             if f == n - 1: prev_last = fr
@@ -611,7 +865,7 @@ if __name__ == '__main__':
     cfg = json.load(open(sys.argv[1]))
     if len(sys.argv) > 2 and sys.argv[2] == 'frames':   # preview: python3 make_varied.py cfg.json frames
         for c in cfg:
-            scenes = {'ALERTE': ALERTE, 'SOLUTION': SOLUTION, 'PREUVE': PREUVE, 'INVESTOR': INVESTOR, 'INVESTOR_DL': INVESTOR_DL}[c['model']]
+            scenes = MODELS[c['model']]
             for fn, dur, k in scenes:
                 fn(dur * .95, c).convert('RGB').save(c['out'][:-4] + f'_{k}.png')
                 if k in ('open', 'myth'): fn(0.0, c).convert('RGB').save(c['out'][:-4] + '_open0.png')
