@@ -1,0 +1,136 @@
+[
+ {
+  "model": "ALERTE_LAW",
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "hold": 1.15,
+  "slow": 1.1,
+  "disclaimer": "General information, not legal advice",
+  "out": "/tmp/claude-0/out/SmartLawyer_CEMAC-Repatriation_EN_06-12-2026_hugo.mp4",
+  "hook": "From 1 January, half your export dollars must come home.",
+  "doc_head": "BEAC · INSTRUCTION No. 001/GR/2026 · 23/04/2026",
+  "doc_lines": [
+   [
+    "Export earnings of extractive companies (oil, gas, mining) in the CEMAC:",
+    false
+   ],
+   [
+    "repatriation rate 35% → 50% from 01/01/2027",
+    true
+   ],
+   [
+    "then 70% from 01/01/2028",
+    true
+   ]
+  ],
+  "doc_src": "Sources: BEAC, 23/04/2026 · Africtelegraph, 28/04/2026",
+  "st_title": "Six states concerned",
+  "states": [
+   "Cameroon",
+   "Congo",
+   "Gabon",
+   "Equatorial Guinea",
+   "Chad",
+   "Central African Rep."
+  ],
+  "st_note": "Extractive companies only",
+  "sr_title": "Repatriation of export earnings",
+  "stairs": [
+   [
+    "35%",
+    "Today"
+   ],
+   [
+    "50%",
+    "1 Jan 2027"
+   ],
+   [
+    "70%",
+    "1 Jan 2028"
+   ]
+  ],
+  "sr_src": "Sources: BEAC, 23/04/2026 · Africtelegraph, 28/04/2026",
+  "ex_text": "Funds set aside to rehabilitate mine sites",
+  "ex_stamp": "OUTSIDE THE RULE",
+  "dc_title": "3 documents to review now",
+  "docs": [
+   "Offtake contracts",
+   "Local bank accounts",
+   "FX loan repayments"
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "CEMAC",
+  "cta_line": "for a free 15 min call",
+  "subs": {
+   "open": "Dès le 1er janvier, la moitié de vos dollars d'export doit rentrer.",
+   "states": "Six États concernés : seulement les extractives",
+   "stairs": "35 % aujourd'hui · 50 % en 2027 · 70 % en 2028",
+   "excl": "Les fonds de réhabilitation des sites restent hors de la règle",
+   "docs": "Contrats d'enlèvement · comptes locaux · emprunts en devises",
+   "cta": "Écrivez CEMAC : appel gratuit de 15 min"
+  }
+ },
+ {
+  "model": "ALERTE_LAW",
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "hold": 1.15,
+  "slow": 1.1,
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "out": "/tmp/claude-0/out/SmartLawyer_CEMAC-Rapatriement_FR_06-12-2026_hugo.mp4",
+  "hook": "Dès le 1er janvier, la moitié de vos dollars d'export doit rentrer.",
+  "doc_head": "BEAC · INSTRUCTION N° 001/GR/2026 · 23/04/2026",
+  "doc_lines": [
+   [
+    "Recettes d'export des entreprises extractives (pétrole, gaz, mines) de la CEMAC :",
+    false
+   ],
+   [
+    "taux de rapatriement 35 % → 50 % au 01/01/2027",
+    true
+   ],
+   [
+    "puis 70 % au 01/01/2028",
+    true
+   ]
+  ],
+  "doc_src": "Sources : BEAC, 23/04/2026 · Africtelegraph, 28/04/2026",
+  "st_title": "Six États concernés",
+  "states": [
+   "Cameroun",
+   "Congo",
+   "Gabon",
+   "Guinée équatoriale",
+   "Tchad",
+   "Centrafrique"
+  ],
+  "st_note": "Seulement les entreprises extractives",
+  "sr_title": "Rapatriement des recettes d'export",
+  "stairs": [
+   [
+    "35 %",
+    "Aujourd'hui"
+   ],
+   [
+    "50 %",
+    "01/01/2027"
+   ],
+   [
+    "70 %",
+    "01/01/2028"
+   ]
+  ],
+  "sr_src": "Sources : BEAC, 23/04/2026 · Africtelegraph, 28/04/2026",
+  "ex_text": "Les fonds de réhabilitation des sites",
+  "ex_stamp": "HORS DE LA RÈGLE",
+  "dc_title": "3 documents à revoir maintenant",
+  "docs": [
+   "Contrats d'enlèvement",
+   "Comptes en banque locale",
+   "Emprunts en devises"
+  ],
+  "cta_pre": "Écrivez en commentaire",
+  "cta_kw": "CEMAC",
+  "cta_line": "pour un appel gratuit de 15 min"
+ }
+]

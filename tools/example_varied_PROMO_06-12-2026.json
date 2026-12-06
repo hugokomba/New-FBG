@@ -1,0 +1,98 @@
+[
+ {
+  "model": "SOLUTION_SPLIT",
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "hold": 1.15,
+  "slow": 1.1,
+  "disclaimer": "General information, not legal advice",
+  "out": "/tmp/claude-0/out/SmartLawyer_PROMO_VAT-Invoice_EN_06-12-2026_hugo.mp4",
+  "top_chip": "PAUSED · 07/12 → 23/01",
+  "pain1": "Tomorrow, routine inspections pause.",
+  "top_note": "Routine tax, quasi-tax and economic inspections",
+  "bot_chip": "CONTINUES",
+  "pain2": "Invoice checks don't.",
+  "bot_note": "Sources: RTNC, 03/12/2026 · Radio Okapi, 05/12/2026",
+  "law_kicker": "EXCEPTION No. 1",
+  "law_big": "Field checks on the standardised invoice",
+  "law_note": "Standardised invoice mandatory since 01/12/2025",
+  "check_title": "3 checks before Monday",
+  "steps": [
+   [
+    "Certified device or system",
+    "DEF / SFE: mandatory since 01/12/2025"
+   ],
+   [
+    "Your supplier invoices",
+    "Not standardised? You, the buyer, lose the VAT deduction"
+   ],
+   [
+    "If an agent knocks",
+    "Your team asks: who? which mission order?"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal"
+   ],
+   [
+    "First Business Group",
+    "On the ground"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "VAT",
+  "cta_line": "Free 15 min consultation",
+  "cta_price": "Fees on request"
+ },
+ {
+  "model": "SOLUTION_SPLIT",
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "hold": 1.15,
+  "slow": 1.1,
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "out": "/tmp/claude-0/out/SmartLawyer_PROMO_TVA-Facture_FR_06-12-2026_hugo.mp4",
+  "top_chip": "EN PAUSE · 07/12 → 23/01",
+  "pain1": "Demain, les contrôles de routine s'arrêtent.",
+  "top_note": "Contrôles fiscaux, parafiscaux et économiques de routine",
+  "bot_chip": "CONTINUE",
+  "pain2": "Pas celui de vos factures.",
+  "bot_note": "Sources : RTNC, 03/12/2026 · Radio Okapi, 05/12/2026",
+  "law_kicker": "EXCEPTION N° 1",
+  "law_big": "Les contrôles de terrain sur la facture normalisée",
+  "law_note": "Facture normalisée obligatoire depuis le 01/12/2025",
+  "check_title": "3 vérifications avant lundi",
+  "steps": [
+   [
+    "Dispositif certifié",
+    "DEF / SFE : obligatoire depuis le 01/12/2025"
+   ],
+   [
+    "Vos factures fournisseurs",
+    "Non normalisées ? C'est vous, l'acheteur, qui perdez la TVA déductible"
+   ],
+   [
+    "Si un agent se présente",
+    "Votre équipe demande : qui ? quel ordre de mission ?"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique) + First Business Group (terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain"
+   ]
+  ],
+  "cta_pre": "Écrivez en commentaire",
+  "cta_kw": "TVA",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande"
+ }
+]
