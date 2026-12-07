@@ -1,0 +1,110 @@
+[
+ {
+  "model": "SOLUTION_Q",
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "hold": 1.0,
+  "slow": 1.0,
+  "disclaimer": "General information, not legal advice",
+  "out": "/tmp/claude-0/out/SmartLawyer_PROMO_Company-Setup_EN_07-12-2026_hugo.mp4",
+  "forms": [
+   "SARL?",
+   "SAS?",
+   "SA?"
+  ],
+  "pain1": "Your investor said yes.",
+  "pain2": "Your company form said no.",
+  "ctx_kicker": "IN THE DRC",
+  "ctx_big": "The form you pick on day one decides who can join you later.",
+  "ctx_note": "OHADA company law applies in the DRC",
+  "steps_title": "Our 3-step check",
+  "steps": [
+   [
+    "Your plan",
+    "We match the form to your project"
+   ],
+   [
+    "Your partners",
+    "We write how partners come in and leave"
+   ],
+   [
+    "Your exit",
+    "We check it before you register"
+   ]
+  ],
+  "law_head": "OHADA UNIFORM ACT · ART. 853-4",
+  "law_big": "An SAS cannot raise money from the public.",
+  "law_note": "We read it before you sign, not after.",
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "CREATE",
+  "cta_line": "Free 15 min consultation",
+  "cta_price": "Fees on request"
+ },
+ {
+  "model": "SOLUTION_Q",
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "hold": 1.0,
+  "slow": 1.0,
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "out": "/tmp/claude-0/out/SmartLawyer_PROMO_Creation-Societe_FR_07-12-2026_hugo.mp4",
+  "forms": [
+   "SARL ?",
+   "SAS ?",
+   "SA ?"
+  ],
+  "pain1": "Votre investisseur a dit oui.",
+  "pain2": "Votre forme de société a dit non.",
+  "ctx_kicker": "EN RDC",
+  "ctx_big": "La forme choisie le premier jour décide qui pourra vous rejoindre.",
+  "ctx_note": "Le droit OHADA des sociétés s'applique en RDC",
+  "steps_title": "Notre vérification en 3 étapes",
+  "steps": [
+   [
+    "Votre projet",
+    "Nous adaptons la forme à votre projet"
+   ],
+   [
+    "Vos associés",
+    "Nous écrivons comment ils entrent et sortent"
+   ],
+   [
+    "Votre sortie",
+    "Nous la vérifions avant l'immatriculation"
+   ]
+  ],
+  "law_head": "ACTE UNIFORME OHADA · ART. 853-4",
+  "law_big": "Une SAS ne peut pas faire appel public à l'épargne.",
+  "law_note": "Nous le lisons avant que vous signiez, pas après.",
+  "team_title": "Smart Lawyer (juridique) + First Business Group (sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "CRÉER",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande"
+ }
+]

@@ -1,0 +1,183 @@
+[
+ {
+  "model": "ALERTE_COUNT",
+  "hold": 1.0,
+  "slow": 1.0,
+  "count_from": 31,
+  "count_to": 25,
+  "count_pre": "D-",
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "out": "/tmp/claude-0/out/SmartLawyer_Local-Content-Audit_EN_07-12-2026_hugo.mp4",
+  "kicker": "DRC · LOCAL CONTENT · SUBCONTRACTING",
+  "count_unit": "DAYS",
+  "date": "01/01/2027",
+  "hook": "In 25 days, your DRC subcontractors get audited every year.",
+  "ctx_lines": [
+   [
+    "A new local-content law takes effect on 1 January 2027.",
+    [
+     255,
+     255,
+     255
+    ],
+    62
+   ],
+   [
+    "From 2027, the regulator ARSP audits large companies every year.",
+    [
+     201,
+     162,
+     39
+    ],
+    74
+   ]
+  ],
+  "ctx_src": "Sources: Reuters via Kitco, 30/09/2026 · Sikafinance, 29/09/2026",
+  "figs_title": "What was declared in 2025",
+  "figs": [
+   [
+    "$",
+    3.7,
+    1,
+    " BN",
+    "of subcontracts declared"
+   ],
+   [
+    "",
+    167,
+    0,
+    "",
+    "large companies declared them"
+   ],
+   [
+    "",
+    83,
+    0,
+    "%",
+    "went to majority Congolese-owned firms"
+   ]
+  ],
+  "figs_note": "Mining rules with compliance plans of up to 3 years: in preparation",
+  "checks_title": "3 checks to run now",
+  "checks": [
+   [
+    "ARSP certificates",
+    "Every subcontractor, its certificate, its scope"
+   ],
+   [
+    "Ownership",
+    "Who owns each provider, where it is based"
+   ],
+   [
+    "Exit clauses",
+    "So a non-compliant contract ends cleanly"
+   ]
+  ],
+  "unk_kicker": "NOT PUBLISHED YET",
+  "unk": [
+   "Sector rules",
+   "Sanctions"
+  ],
+  "unk_line": "We track them for you.",
+  "cta_pre": "Comment",
+  "cta_kw": "AUDIT",
+  "cta_line": "for a free 15 min call",
+  "subs": {
+   "open": "Dans 25 jours, vos sous-traitants en RDC seront audités chaque année.",
+   "ctx": "Nouvelle loi au 1er janvier 2027 · audits annuels de l'ARSP dès 2027",
+   "figs": "3,7 Mds USD · 167 entreprises · 83 % à des sociétés congolaises",
+   "checks": "Attestations ARSP · actionnariat · clauses de sortie",
+   "unk": "Règles sectorielles et sanctions pas encore publiées : nous les suivons",
+   "cta": "Écrivez AUDIT : appel gratuit de 15 min"
+  }
+ },
+ {
+  "model": "ALERTE_COUNT",
+  "hold": 1.0,
+  "slow": 1.0,
+  "count_from": 31,
+  "count_to": 25,
+  "count_pre": "J-",
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "out": "/tmp/claude-0/out/SmartLawyer_Contenu-Local-Audit_FR_07-12-2026_hugo.mp4",
+  "kicker": "RDC · CONTENU LOCAL · SOUS-TRAITANCE",
+  "count_unit": "JOURS",
+  "date": "01/01/2027",
+  "hook": "Dans 25 jours, vos sous-traitants en RDC seront audités chaque année.",
+  "ctx_lines": [
+   [
+    "Une nouvelle loi sur le contenu local entre en vigueur le 1er janvier 2027.",
+    [
+     255,
+     255,
+     255
+    ],
+    58
+   ],
+   [
+    "Dès 2027, l'ARSP audite chaque année les grandes entreprises.",
+    [
+     201,
+     162,
+     39
+    ],
+    72
+   ]
+  ],
+  "ctx_src": "Sources : Reuters via Kitco, 30/09/2026 · Sikafinance, 29/09/2026",
+  "figs_title": "Ce qui a été déclaré en 2025",
+  "figs": [
+   [
+    "",
+    3.7,
+    1,
+    " Mds USD",
+    "de contrats de sous-traitance"
+   ],
+   [
+    "",
+    167,
+    0,
+    "",
+    "grandes entreprises déclarantes"
+   ],
+   [
+    "",
+    83,
+    0,
+    " %",
+    "à des sociétés majoritairement congolaises"
+   ]
+  ],
+  "figs_note": "Règles minières et plans de mise en conformité jusqu'à 3 ans : en préparation",
+  "checks_title": "3 vérifications à faire maintenant",
+  "checks": [
+   [
+    "Attestations ARSP",
+    "Chaque sous-traitant, son attestation, sa mission"
+   ],
+   [
+    "Actionnariat",
+    "Qui détient chaque prestataire, où est son siège"
+   ],
+   [
+    "Clauses de sortie",
+    "Pour qu'un contrat non conforme se termine proprement"
+   ]
+  ],
+  "unk_kicker": "PAS ENCORE PUBLIÉ",
+  "unk": [
+   "Règles sectorielles",
+   "Sanctions"
+  ],
+  "unk_line": "Nous les suivons pour vous.",
+  "cta_pre": "Écrivez",
+  "cta_kw": "AUDIT",
+  "cta_line": "pour un appel gratuit de 15 min",
+  "subs": {}
+ }
+]
