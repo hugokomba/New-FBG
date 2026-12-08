@@ -1,0 +1,112 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_SCENE",
+  "hold": 1.05,
+  "slow": 1.0,
+  "scene_time": "Monday, 9 a.m.",
+  "scene_what": "Launch day for your payment app.",
+  "phone_btn": "PAY",
+  "pain1": "Your app is ready.",
+  "pain2": "Your licence isn’t.",
+  "tiles": [
+   "PAYMENT?",
+   "E-MONEY?",
+   "TRANSFER?"
+  ],
+  "tiles_line": "In the DRC, the Central Bank licenses each activity separately.",
+  "steps_title": "How we secure it",
+  "steps": [
+   [
+    "Your exact activity",
+    "What your app really does with money, in writing"
+   ],
+   [
+    "The right BCC category",
+    "Matched to that activity before anything is filed"
+   ],
+   [
+    "A complete file",
+    "Built in full and followed with the Central Bank"
+   ]
+  ],
+  "warn_head": "ONE MISTAKE TO AVOID",
+  "warn_big": "Wrong category = start again",
+  "warn_note": "So the category is settled first.",
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "BCC",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0175612-47cb-59f5-8fa4-ac9c50e6dc86/scratchpad/cfg/SmartLawyer_PROMO_Payment-Licence_EN_08-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_SCENE",
+  "hold": 1.05,
+  "slow": 1.0,
+  "scene_time": "Lundi, 9 h",
+  "scene_what": "Jour du lancement de votre appli de paiement.",
+  "phone_btn": "PAYER",
+  "pain1": "Votre application est prête.",
+  "pain2": "Votre agrément, non.",
+  "tiles": [
+   "PAIEMENT ?",
+   "MONNAIE ÉLECTRONIQUE ?",
+   "TRANSFERT ?"
+  ],
+  "tiles_line": "En RDC, la Banque centrale agrée chaque activité séparément.",
+  "steps_title": "Comment nous sécurisons",
+  "steps": [
+   [
+    "Votre activité exacte",
+    "Ce que votre appli fait vraiment avec l’argent, par écrit"
+   ],
+   [
+    "La bonne catégorie BCC",
+    "Rattachée à cette activité avant tout dépôt"
+   ],
+   [
+    "Un dossier complet",
+    "Monté en entier et suivi auprès de la Banque centrale"
+   ]
+  ],
+  "warn_head": "UNE ERREUR À ÉVITER",
+  "warn_big": "Mauvaise catégorie = tout recommencer",
+  "warn_note": "La catégorie se règle donc en premier.",
+  "team_title": "Smart Lawyer (juridique) + First Business Group (sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "BCC",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0175612-47cb-59f5-8fa4-ac9c50e6dc86/scratchpad/cfg/SmartLawyer_PROMO_Agrement-Paiement_FR_08-12-2026_hugo.mp4"
+ }
+]

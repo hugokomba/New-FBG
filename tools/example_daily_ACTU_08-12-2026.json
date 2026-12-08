@@ -1,0 +1,108 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_MYTH",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "DRC · SUBCONTRACTING · ARSP",
+  "myth_chip": "MYTH",
+  "myth": "A non-compliant subcontractor is only the subcontractor’s problem.",
+  "real_chip": "REALITY",
+  "reality": "The regulator ordered the client to end 21 contracts.",
+  "dec_ref": "ARSP DECISION 41/ARSP/DG/2026",
+  "dec_date": "04/12/2026",
+  "big": "21",
+  "big_label": "SUBCONTRACTORS RULED INELIGIBLE",
+  "big_note": "At a major copper-cobalt miner in Lualaba. Supplier lists 2023 to 2025 reviewed.",
+  "dec_src": "Sources: ARSP, decision 41/ARSP/DG/2026 · Actualite.cd, 05/12/2026 · 7sur7.cd, 06/12/2026",
+  "order_title": "The order",
+  "order": [
+   "End the contracts",
+   "Award nothing new until they regularise",
+   "Remove them from the supplier list",
+   "File a corrective plan within 30 days of notification"
+  ],
+  "order_src": "Sources: ARSP, decision 41/ARSP/DG/2026 · Actualite.cd, 05/12/2026 · 7sur7.cd, 06/12/2026",
+  "checks_title": "3 checks before you sign",
+  "checks": [
+   [
+    "ARSP eligibility, today",
+    "On the day you sign, not last year"
+   ],
+   [
+    "Who owns it",
+    "Its shareholders and where it is registered"
+   ],
+   [
+    "A clean exit clause",
+    "The contract ends cleanly, the work goes on"
+   ]
+  ],
+  "unk_kicker": "STILL OPEN",
+  "unk": "Notification date: not published",
+  "unk_line": "Your contract should already plan the exit.",
+  "cta_pre": "Comment",
+  "cta_kw": "ARSP",
+  "cta_line": "and get the 3-point checklist",
+  "subs": {
+   "open": "Mythe : un sous-traitant non conforme ne concerne que lui. Réalité : le régulateur a ordonné au client de rompre 21 contrats.",
+   "dec": "Décision ARSP du 04/12/2026 : 21 sous-traitants jugés non éligibles chez un grand minier du Lualaba.",
+   "order": "Résilier, ne plus rien attribuer, retirer du fichier, plan correctif dans les 30 jours suivant la notification.",
+   "checks": "3 vérifications avant de signer : éligibilité ARSP le jour J, actionnariat, clause de sortie nette.",
+   "unk": "Date de notification non publiée : votre contrat doit déjà prévoir la sortie.",
+   "cta": "Commentez ARSP pour recevoir la checklist en 3 points."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0175612-47cb-59f5-8fa4-ac9c50e6dc86/scratchpad/cfg/SmartLawyer_ARSP-Contractors_EN_08-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_MYTH",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "RDC · SOUS-TRAITANCE · ARSP",
+  "myth_chip": "MYTHE",
+  "myth": "Un sous-traitant non conforme, c’est le problème du sous-traitant.",
+  "real_chip": "RÉALITÉ",
+  "reality": "Le régulateur a ordonné au client de rompre 21 contrats.",
+  "dec_ref": "DÉCISION ARSP N° 41/ARSP/DG/2026",
+  "dec_date": "04/12/2026",
+  "big": "21",
+  "big_label": "SOUS-TRAITANTS JUGÉS NON ÉLIGIBLES",
+  "big_note": "Chez un grand minier du cuivre et du cobalt, au Lualaba. Listes de fournisseurs 2023 à 2025 contrôlées.",
+  "dec_src": "Sources : ARSP, décision n° 41/ARSP/DG/2026 · Actualite.cd, 05/12/2026 · 7sur7.cd, 06/12/2026",
+  "order_title": "L’ordre",
+  "order": [
+   "Résilier les contrats",
+   "Ne plus rien attribuer jusqu’à régularisation",
+   "Les retirer du fichier des fournisseurs",
+   "Plan correctif dans les 30 jours suivant la notification"
+  ],
+  "order_src": "Sources : ARSP, décision n° 41/ARSP/DG/2026 · Actualite.cd, 05/12/2026 · 7sur7.cd, 06/12/2026",
+  "checks_title": "3 vérifications avant de signer",
+  "checks": [
+   [
+    "Éligibilité ARSP, aujourd’hui",
+    "Le jour de la signature, pas l’an dernier"
+   ],
+   [
+    "Qui le détient",
+    "Ses actionnaires et son lieu d’immatriculation"
+   ],
+   [
+    "Une clause de sortie nette",
+    "Le contrat prend fin proprement, le travail continue"
+   ]
+  ],
+  "unk_kicker": "ENCORE INCONNU",
+  "unk": "Date de notification : non publiée",
+  "unk_line": "Votre contrat doit déjà prévoir la sortie.",
+  "cta_pre": "Commentez",
+  "cta_kw": "ARSP",
+  "cta_line": "et recevez la checklist en 3 points",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0175612-47cb-59f5-8fa4-ac9c50e6dc86/scratchpad/cfg/SmartLawyer_ARSP-Sous-Traitants_FR_08-12-2026_hugo.mp4"
+ }
+]
