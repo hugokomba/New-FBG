@@ -1,0 +1,386 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "DRC–ANGOLA · LOBITO",
+  "top_chip": "KOLWEZI · DRC",
+  "top": "OHADA law. Concentrate exports banned since 29/06/2026.",
+  "top_note": "Copper and cobalt concentrates.",
+  "bot_chip": "LOBITO · ANGOLA",
+  "bot": "Not an OHADA state: its own law.",
+  "bot_note": "Kolwezi to Lobito: who checks the rules on both sides?",
+  "date": "29 Jun 2026",
+  "date_what": "The DRC bans copper and cobalt concentrate exports",
+  "ctx1": "What leaves one side must fit the other.",
+  "ctx2": "One corridor. Two legal systems. One file.",
+  "ctx_src": "Sources: TimesLive/Reuters · Ecomatin · OHADA.com · Wikipedia",
+  "steps_title": "HOW WE WORK",
+  "steps": [
+   [
+    "DRC side: what may leave",
+    "In Kinshasa, what your product may legally export"
+   ],
+   [
+    "Angola side: a local correspondent",
+    "In Luanda: entity, permits and contracts"
+   ],
+   [
+    "One file, one sequence",
+    "Nothing waits at the border for a missing paper"
+   ]
+  ],
+  "gain_line": "One team. Two countries. No gap.",
+  "gain": [
+   "Full visibility",
+   "Informed decisions",
+   "No surprise later"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "split_open",
+    4.8
+   ],
+   [
+    "ctx_card",
+    5.0
+   ],
+   [
+    "step1",
+    2.6
+   ],
+   [
+    "step2",
+    2.6
+   ],
+   [
+    "step3",
+    2.8
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_zoom",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0175612-47cb-59f5-8fa4-ac9c50e6dc86/scratchpad/out/SmartLawyer_INVEST_Lobito-Corridor_EN_12-12-2026_v2_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "myth_chip": "MYTHE",
+  "real_chip": "RÉALITÉ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "RDC–ANGOLA · LOBITO",
+  "top_chip": "KOLWEZI · RDC",
+  "top": "Droit OHADA. Export des concentrés interdit depuis le 29/06/2026.",
+  "top_note": "Concentrés de cuivre et de cobalt.",
+  "bot_chip": "LOBITO · ANGOLA",
+  "bot": "Hors OHADA : son propre droit.",
+  "bot_note": "De Kolwezi à Lobito : qui vérifie les règles des deux côtés ?",
+  "date": "29 juin 2026",
+  "date_what": "La RDC interdit l’export des concentrés de cuivre et de cobalt",
+  "ctx1": "Ce qui part d’un côté doit être conforme de l’autre.",
+  "ctx2": "Un corridor. Deux systèmes juridiques. Un seul dossier.",
+  "ctx_src": "Sources : TimesLive/Reuters · Ecomatin · OHADA.com · Wikipédia",
+  "steps_title": "NOTRE MÉTHODE",
+  "steps": [
+   [
+    "Côté RDC : ce qui peut sortir",
+    "À Kinshasa, ce que votre produit peut légalement exporter"
+   ],
+   [
+    "Côté Angola : un correspondant local",
+    "À Luanda : société, permis et contrats"
+   ],
+   [
+    "Un dossier, une séquence",
+    "Rien n’attend à la frontière faute d’un papier"
+   ]
+  ],
+  "gain_line": "Une équipe. Deux pays. Aucun trou.",
+  "gain": [
+   "Une visibilité complète",
+   "Des décisions éclairées",
+   "Aucune surprise ensuite"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "split_open",
+    4.8
+   ],
+   [
+    "ctx_card",
+    5.0
+   ],
+   [
+    "step1",
+    2.6
+   ],
+   [
+    "step2",
+    2.6
+   ],
+   [
+    "step3",
+    2.8
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_zoom",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.2,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0175612-47cb-59f5-8fa4-ac9c50e6dc86/scratchpad/out/SmartLawyer_INVEST_Corridor-Lobito_FR_12-12-2026_v2_hugo.mp4"
+ },
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "ANGOLA · STRUCTURE",
+  "big_txt": "17",
+  "big_label": "OHADA STATES",
+  "q": "Angola is not one. Your DRC structure won’t copy-paste.",
+  "cost_title": "Two legal systems",
+  "costs": [
+   "OHADA: 17 states, incl. the DRC and Congo",
+   "Angola: its own company law",
+   "Angola: its own investment law"
+  ],
+  "cost_src": "Sources: OHADA.com · Wikipedia · PwC Angola · UNCTAD",
+  "steps_title": "How we work",
+  "steps_sub": "With a local correspondent in Luanda",
+  "steps": [
+   [
+    "What your DRC entity does",
+    "Its role, written down"
+   ],
+   [
+    "The Angolan equivalent",
+    "Form and registrations that do the same job"
+   ],
+   [
+    "One group chart",
+    "A structure that holds in both countries"
+   ]
+  ],
+  "gain": [
+   "No rework",
+   "Questions settled early",
+   "No surprise"
+  ],
+  "gain_line": "You enter Angola on Angolan terms.",
+  "bg": "dots",
+  "scenes": [
+   [
+    "big_open",
+    4.2
+   ],
+   [
+    "ctx_list",
+    4.4
+   ],
+   [
+    "steps_cards",
+    8.4
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_lines",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.22,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0175612-47cb-59f5-8fa4-ac9c50e6dc86/scratchpad/out/SmartLawyer_INVEST_Angola-Not-OHADA_EN_12-12-2026_v2_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "myth_chip": "MYTHE",
+  "real_chip": "RÉALITÉ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "ANGOLA · STRUCTURE",
+  "big_txt": "17",
+  "big_label": "ÉTATS OHADA",
+  "q": "L’Angola n’en fait pas partie. Votre structure RDC ne se copie pas.",
+  "cost_title": "Deux droits distincts",
+  "costs": [
+   "OHADA : 17 États, dont la RDC et le Congo",
+   "Angola : son propre droit des sociétés",
+   "Angola : son propre droit de l’investissement"
+  ],
+  "cost_src": "Sources : OHADA.com · Wikipédia · PwC Angola · CNUCED",
+  "steps_title": "Notre méthode",
+  "steps_sub": "Avec un correspondant local à Luanda",
+  "steps": [
+   [
+    "Le rôle de votre société RDC",
+    "Ce qu’elle fait, écrit noir sur blanc"
+   ],
+   [
+    "L’équivalent angolais",
+    "La forme et les enregistrements qui jouent le même rôle"
+   ],
+   [
+    "Un organigramme de groupe",
+    "Une structure valable dans les deux pays"
+   ]
+  ],
+  "gain": [
+   "Aucune reprise",
+   "Questions réglées tôt",
+   "Aucune surprise"
+  ],
+  "gain_line": "Vous entrez en Angola selon le droit angolais.",
+  "bg": "dots",
+  "scenes": [
+   [
+    "big_open",
+    4.2
+   ],
+   [
+    "ctx_list",
+    4.4
+   ],
+   [
+    "steps_cards",
+    8.4
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_lines",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.22,
+  "slow": 1.15,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0175612-47cb-59f5-8fa4-ac9c50e6dc86/scratchpad/out/SmartLawyer_INVEST_Angola-Hors-OHADA_FR_12-12-2026_v2_hugo.mp4"
+ }
+]
