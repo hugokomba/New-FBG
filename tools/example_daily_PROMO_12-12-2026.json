@@ -1,0 +1,112 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_SPLIT",
+  "hold": 1.05,
+  "slow": 1.0,
+  "top_label": "THE INVESTOR ASKED FOR",
+  "pain1": "Your licences.",
+  "asked": [
+   "Registration",
+   "Licences",
+   "Contracts"
+  ],
+  "bot_label": "YOU SENT",
+  "pain2": "A logo.",
+  "scan_title": "Due diligence starts with your file.",
+  "scan_note": "Before investing, a serious investor checks it line by line.",
+  "steps_title": "What we check first",
+  "tab": "CHECK",
+  "steps": [
+   [
+    "Company registered",
+    "Your RCCM registration is clean"
+   ],
+   [
+    "Sector authorisation",
+    "ARPTC, if your activity needs it"
+   ],
+   [
+    "Contracts and IP in order",
+    "Contracts, brand and code belong to the company"
+   ]
+  ],
+  "ready": "Ready\nbefore they ask.",
+  "ready_note": "We prepare the file, and we mark what remains open.",
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "DIGITAL",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/6cb374d9-2393-5358-8f22-4c5c6b4e8ee5/scratchpad/out/SmartLawyer_PROMO_Digital-Due-Diligence_EN_12-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_SPLIT",
+  "hold": 1.05,
+  "slow": 1.0,
+  "top_label": "L’INVESTISSEUR A DEMANDÉ",
+  "pain1": "Vos autorisations.",
+  "asked": [
+   "Immatriculation",
+   "Autorisations",
+   "Contrats"
+  ],
+  "bot_label": "VOUS AVEZ ENVOYÉ",
+  "pain2": "Un logo.",
+  "scan_title": "La due diligence commence par votre dossier.",
+  "scan_note": "Avant d’investir, un investisseur sérieux le vérifie ligne par ligne.",
+  "steps_title": "Ce que nous vérifions d’abord",
+  "tab": "POINT",
+  "steps": [
+   [
+    "Société immatriculée",
+    "Votre immatriculation au RCCM est propre"
+   ],
+   [
+    "Autorisation sectorielle",
+    "ARPTC, si votre activité l’exige"
+   ],
+   [
+    "Contrats et propriété intellectuelle",
+    "Contrats, marque et code appartiennent à la société"
+   ]
+  ],
+  "ready": "Prêt avant\nqu’ils demandent.",
+  "ready_note": "Nous préparons le dossier et indiquons ce qui reste ouvert.",
+  "team_title": "Smart Lawyer (juridique) + First Business Group (sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "DIGITAL",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/6cb374d9-2393-5358-8f22-4c5c6b4e8ee5/scratchpad/out/SmartLawyer_PROMO_Numerique-Due-Diligence_FR_12-12-2026_hugo.mp4"
+ }
+]
