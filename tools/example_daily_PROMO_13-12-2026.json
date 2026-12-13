@@ -1,0 +1,108 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_COUNT",
+  "hold": 1.05,
+  "slow": 1.0,
+  "top": "10/12/2026 · 213 SUBCONTRACTORS",
+  "count": "30",
+  "count_label": "DAYS FROM NOTIFICATION",
+  "pain1": "213 subcontractors cut in one decision.",
+  "pain2": "Is yours next?",
+  "rule_kicker": "ARSP · THE REGULATOR",
+  "rule_big": "30 days for a corrective plan",
+  "rule_text": "Given to the mine, counted from notification.",
+  "src": "Sources: Actualite.cd, 11/12/2026 · The Rio Times, 12/12/2026",
+  "steps_title": "Before the audit",
+  "tab": "STEP",
+  "steps": [
+   [
+    "List your subcontracts",
+    "Every contract on site, in one register"
+   ],
+   [
+    "Proof of eligibility",
+    "For each contractor: capital, head office, registration"
+   ],
+   [
+    "Fix before the audit",
+    "Gaps corrected before the regulator asks"
+   ]
+  ],
+  "stamp": "NO FILE =\nNO CONTRACT",
+  "stamp_note": "What depends on a pending exemption, we mark as open.",
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Market access · on site\nGovernment relations",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "ARSP",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0d1eb4e-e63b-5292-9832-3177087699c4/scratchpad/o2/SmartLawyer_PROMO_ARSP-Eligibility_EN_13-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_COUNT",
+  "hold": 1.05,
+  "slow": 1.0,
+  "top": "10/12/2026 · 213 SOUS-TRAITANTS",
+  "count": "30",
+  "count_label": "JOURS APRÈS NOTIFICATION",
+  "pain1": "213 sous-traitants écartés en une décision.",
+  "pain2": "Le vôtre est-il le prochain ?",
+  "rule_kicker": "ARSP · LE RÉGULATEUR",
+  "rule_big": "30 jours pour un plan correctif",
+  "rule_text": "Donnés à la mine, à compter de la notification.",
+  "src": "Sources : Actualite.cd, 11/12/2026 · The Rio Times, 12/12/2026",
+  "steps_title": "Avant l’audit",
+  "tab": "ÉTAPE",
+  "steps": [
+   [
+    "Lister vos sous-traitances",
+    "Chaque contrat du site, dans un registre"
+   ],
+   [
+    "Prouver l’éligibilité",
+    "Pour chaque prestataire : capital, siège, enregistrement"
+   ],
+   [
+    "Corriger avant l’audit",
+    "Les écarts corrigés avant que le régulateur ne demande"
+   ]
+  ],
+  "stamp": "PAS DE DOSSIER =\nPAS DE CONTRAT",
+  "stamp_note": "Ce qui dépend d’une dérogation en cours, nous le marquons comme ouvert.",
+  "team_title": "Smart Lawyer (juridique) + First Business Group (sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Accès au marché · terrain\nRelations gouvernementales",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "ARSP",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/a0d1eb4e-e63b-5292-9832-3177087699c4/scratchpad/o2/SmartLawyer_PROMO_ARSP-Eligibilite_FR_13-12-2026_hugo.mp4"
+ }
+]
