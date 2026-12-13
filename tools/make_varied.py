@@ -16,9 +16,18 @@ IVORY = (247, 244, 236); NAVY = (11, 31, 58); GOLD = (201, 162, 39); GREEN = (30
 RED = (200, 38, 38); GREY = (120, 128, 140); LGREY = (150, 160, 180); LINE = (225, 219, 204); WHITE = (255, 255, 255)
 RIVER = (206, 214, 226); NAVY2 = (22, 46, 80)
 
+# Chinese (WeChat) renders, Hugo 13/12/2026 21:02: VIDEO_LANG=ZH python3 make_xxx.py config_zh.json
+# -> every font becomes Noto Sans CJK SC (same weight family) and text wraps character by character.
+ZH = os.environ.get('VIDEO_LANG', '').upper() == 'ZH'
+FCJK = '/usr/share/fonts/opentype/noto/NotoSansCJK-{}.ttc'
+_CJK_W = {'Thin': 'Light', 'ExtraLight': 'Light', 'Light': 'Light', 'Regular': 'Regular', 'Medium': 'Medium',
+          'SemiBold': 'Medium', 'Bold': 'Bold', 'ExtraBold': 'Bold', 'Black': 'Black'}
+
 _fc = {}
 def font(w, s):
-    if (w, s) not in _fc: _fc[(w, s)] = ImageFont.truetype(FD + f'Inter-{w}.otf', s)
+    if (w, s) not in _fc:
+        if ZH: _fc[(w, s)] = ImageFont.truetype(FCJK.format(_CJK_W.get(w, 'Regular')), int(s * .92), index=2)  # index 2 = SC
+        else: _fc[(w, s)] = ImageFont.truetype(FD + f'Inter-{w}.otf', s)
     return _fc[(w, s)]
 
 def clamp(x, a=0., b=1.): return max(a, min(b, x))
@@ -28,7 +37,29 @@ def back(x, s=1.7):
     x -= 1; return x * x * ((s + 1) * x + s) + 1
 _D = ImageDraw.Draw(Image.new('L', (1, 1)))
 
+_NO_START = set('，。、；：？！）》」』%,.;:?!)')
+def _zh_tokens(para):
+    """Chinese has no spaces: break between characters, keep Latin words and numbers whole,
+    never start a line with closing punctuation."""
+    import re
+    toks = re.findall(r'[A-Za-z0-9][A-Za-z0-9/.\-+%]*|\s+|.', para)
+    out = []
+    for tk in toks:
+        if out and tk in _NO_START: out[-1] += tk
+        else: out.append(tk)
+    return out
+
 def wrap(text, f, maxw):
+    if ZH:
+        out = []
+        for para in text.split('\n'):
+            cur = ''
+            for tk in _zh_tokens(para):
+                if cur and _D.textlength(cur + tk, font=f) > maxw:
+                    out.append(cur.rstrip()); cur = tk.lstrip()
+                else: cur += tk
+            out.append(cur)
+        return out
     out = []
     for para in text.split('\n'):
         cur = ''
