@@ -1,0 +1,90 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "市场准入 · 实地执行\n政府关系",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "刚果（金） · 我们的方法",
+  "myth": "在刚果（金）求快，就是跳过步骤。",
+  "reality": "速度来自正确的顺序。",
+  "myth_src": "想快速进入刚果（金）？这是我们首先要确保的。",
+  "cost_title": "分包监管机构ARSP · 第41号决定 · 04/12/2026",
+  "costs": [
+   "一家大型矿企被责令终止与21家不合格分包商的合同",
+   "最后损失的时间，代价更高……",
+   "……远超开始时多花的时间"
+  ],
+  "cost_src": "来源：ARSP，2026年12月4日 · Actualite.cd，2026年12月5日",
+  "steps_title": "我们首先确保什么",
+  "steps": [
+   [
+    "签约主体",
+    "OHADA公司形式、注册登记、股权持有人"
+   ],
+   [
+    "事先列明每一项审批",
+    "每一项许可证及其签发机关"
+   ],
+   [
+    "逐一核查每家分包商",
+    "签订首份合同前核查ARSP资格"
+   ]
+  ],
+  "gain_line": "全面掌握情况，首次检查不出意外。",
+  "gain": [
+   "全面掌握",
+   "明智决策",
+   "不出意外"
+  ],
+  "bg": "grad",
+  "scenes": [
+   [
+    "myth_open",
+    4.6
+   ],
+   [
+    "ctx_cards",
+    4.4
+   ],
+   [
+    "steps_outline",
+    8.6
+   ],
+   [
+    "gain_center",
+    3.8
+   ],
+   [
+    "core_zoom",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.98,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/6be4bc1c-ee81-569a-8727-d00a99e2fa1f/scratchpad/out/SmartLawyer_INVEST_What-We-Secure-First_ZH_15-12-2026_hugo.mp4"
+ }
+]
