@@ -1,0 +1,91 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "市场准入 · 实地执行\n政府关系",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "刚果（金） · 我们的方法",
+  "pins": [
+   "华盛顿",
+   "金沙萨"
+  ],
+  "q": "何时联系刚果（金）律师？",
+  "q_sub": "签约之前，而不是之后。",
+  "tgt_kicker": "举例",
+  "tgt_big": "29/06/2026",
+  "tgt_text": "刚果（金）禁止出口铜、钴精矿。",
+  "tgt_note": "豁免存在，但豁免标准尚未公布。",
+  "tgt_src": "来源：路透社（经TimesLive），2026年8月6日 · Ecomatin，2026年8月7日",
+  "steps_title": "我们的工作方法",
+  "steps": [
+   [
+    "梳理每一项许可",
+    "您的项目所依赖的每一项审批"
+   ],
+   [
+    "每条规则核查两次",
+    "对照官方文本和两个有日期的来源"
+   ],
+   [
+    "跟踪尚未公布的内容",
+    "书面列出，持续跟进"
+   ]
+  ],
+  "gain_line": "掌握全貌，再做决定。",
+  "gain": [
+   "全面掌握",
+   "明智决策",
+   "日后不出意外"
+  ],
+  "bg": "dots",
+  "scenes": [
+   [
+    "map_open",
+    4.4
+   ],
+   [
+    "ctx_big",
+    4.6
+   ],
+   [
+    "steps_frise",
+    8.6
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_fade",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.98,
+  "slow": 1.0,
+  "out": "/tmp/out/SmartLawyer_INVEST_Before-Not-After_ZH_14-12-2026_hugo.mp4"
+ }
+]
