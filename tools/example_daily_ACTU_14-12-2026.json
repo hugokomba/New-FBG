@@ -1,0 +1,139 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_Q",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "CONGO-BRAZZAVILLE · MINING",
+  "q": "Moving a permit to your own parent? In Congo, that takes a decree.",
+  "eq": [
+   [
+    "PERMIT",
+    "w"
+   ],
+   [
+    "→",
+    "o"
+   ],
+   [
+    "PARENT",
+    "w"
+   ],
+   [
+    "=",
+    "o"
+   ],
+   [
+    "DECREE",
+    "r"
+   ]
+  ],
+  "date": "09/12/2026",
+  "council_kicker": "COUNCIL OF MINISTERS",
+  "council_date": "09/12/2026",
+  "council_line": "Three mining decisions. Read them together.",
+  "src": "Sources: SGG, 09/12/2026 · Ecomatin, 10-11/12/2026 · Sikafinance, 11/12/2026",
+  "check_chip": "CHECK",
+  "decisions": [
+   [
+    "Intragroup transfer = decree",
+    "Two potash permits (246 km² and 103 km²) moved from a local subsidiary to its own parent, by decree.",
+    "Choose your holding structure at signature, not later."
+   ],
+   [
+    "No work → permit withdrawn",
+    "A phosphate permit: draft withdrawal decree after prolonged inactivity and a formal notice of 21/07/2026 left unanswered.",
+    "Document your work programme. Answer every notice in writing."
+   ],
+   [
+    "New state mining company",
+    "SNMC: an OHADA public limited company that may operate alone or in partnership.",
+    "Know who may sit across the table."
+   ]
+  ],
+  "still_kicker": "STILL OPEN",
+  "still": [
+   "Signature and publication of the decrees in the Official Journal",
+   "Legal remedies announced by the holder of the withdrawn permit"
+  ],
+  "cta_pre": "Before you sign or restructure, comment",
+  "cta_kw": "CONGO",
+  "cta_line": "for a free 15-min call",
+  "subs": {
+   "open": "Transférer un permis à votre propre maison mère ? Au Congo, il faut un décret.",
+   "council": "Conseil des ministres du 09/12/2026 : trois décisions minières, à lire ensemble.",
+   "dec1": "Deux permis de potasse transférés d’une filiale à sa maison mère, par décret. Choisissez la structure à la signature.",
+   "dec2": "Projet de décret retirant un permis de phosphate après inactivité et mise en demeure sans réponse. Répondez par écrit.",
+   "dec3": "SNMC : société anonyme OHADA qui pourra exploiter seule ou en partenariat.",
+   "still": "Encore ouvert : signature et publication au Journal officiel ; recours annoncés.",
+   "cta": "Commentez CONGO pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/6be4bc1c-ee81-569a-8727-d00a99e2fa1f/scratchpad/out2/SmartLawyer_Brazzaville-Mining-Decisions_EN_14-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_Q",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "CONGO-BRAZZAVILLE · MINES",
+  "q": "Transférer un permis à votre propre maison mère ? Au Congo, il faut un décret.",
+  "eq": [
+   [
+    "PERMIS",
+    "w"
+   ],
+   [
+    "→",
+    "o"
+   ],
+   [
+    "MAISON MÈRE",
+    "w"
+   ],
+   [
+    "=",
+    "o"
+   ],
+   [
+    "DÉCRET",
+    "r"
+   ]
+  ],
+  "date": "09/12/2026",
+  "council_kicker": "CONSEIL DES MINISTRES",
+  "council_date": "09/12/2026",
+  "council_line": "Trois décisions minières. À lire ensemble.",
+  "src": "Sources : SGG, 09/12/2026 · Ecomatin, 10-11/12/2026 · Sikafinance, 11/12/2026",
+  "check_chip": "À VÉRIFIER",
+  "decisions": [
+   [
+    "Transfert intragroupe = décret",
+    "Deux permis de potasse (246 km² et 103 km²) transférés d’une filiale locale à sa propre maison mère, par décret.",
+    "Choisissez votre structure de détention à la signature, pas après."
+   ],
+   [
+    "Pas de travaux → permis retiré",
+    "Un permis de phosphate : projet de décret de retrait après une longue inactivité et une mise en demeure du 21/07/2026 restée sans effet.",
+    "Documentez vos travaux. Répondez par écrit à chaque mise en demeure."
+   ],
+   [
+    "Nouvelle société minière d’État",
+    "SNMC : société anonyme OHADA qui pourra exploiter seule ou en partenariat.",
+    "Sachez qui peut être en face de vous."
+   ]
+  ],
+  "still_kicker": "ENCORE OUVERT",
+  "still": [
+   "Signature et publication des décrets au Journal officiel",
+   "Recours annoncés par le titulaire du permis retiré"
+  ],
+  "cta_pre": "Avant de signer ou de restructurer, commentez",
+  "cta_kw": "CONGO",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/6be4bc1c-ee81-569a-8727-d00a99e2fa1f/scratchpad/out2/SmartLawyer_Brazzaville-Decisions-Minieres_FR_14-12-2026_hugo.mp4"
+ }
+]

@@ -3,7 +3,7 @@ python3 day_15-12-2026_invest.py OUTDIR  -> writes example_invest_15-12-2026.jso
 then: python3 make_invest.py example_invest_15-12-2026.json ; VIDEO_LANG=ZH python3 make_invest.py example_invest_15-12-2026_ZH.json"""
 import json, os, sys, re
 OUT = sys.argv[1] if len(sys.argv) > 1 else '/tmp/out'
-NB = ' '
+NB = '\xa0'
 TEAM_EN = [['Smart Lawyer', 'Legal', 'sl_logo.png'], ['First Business Group', 'Market access · on site\nGovernment relations', 'fbg_logo.png']]
 COMMON = {
  'EN': dict(lang='EN', music='music_intro1.wav', disclaimer='General information, not legal advice',

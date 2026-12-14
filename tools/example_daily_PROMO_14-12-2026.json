@@ -1,0 +1,154 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_LAW",
+  "hold": 1.05,
+  "slow": 1.0,
+  "pain": "Your microfinance file can fail on page one: the category.",
+  "doc_head": "DRC · LAW 11/020 OF 15/09/2011 · SUMMARY",
+  "doc_lines": [
+   [
+    "Micro-credit companies:",
+    true
+   ],
+   [
+    "lend, without taking public savings.",
+    false
+   ],
+   [
+    "Microfinance companies:",
+    true
+   ],
+   [
+    "take savings and lend.",
+    false
+   ]
+  ],
+  "wrong": "Wrong category?",
+  "src": "Law 11/020 as cited by: Memoire Online, 02/2019 · ULPGL Goma, 08/2021",
+  "cmp_title": "Two different licences",
+  "cmp": [
+   [
+    "Credit only",
+    "Lends. No public savings."
+   ],
+   [
+    "Credit + savings",
+    "Takes savings and lends."
+   ]
+  ],
+  "cmp_note": "Your activity decides your category.",
+  "steps_title": "Three steps, in order",
+  "tab": "STEP",
+  "steps": [
+   [
+    "The right category",
+    "Lend only, lend and take savings, or a cooperative"
+   ],
+   [
+    "A file the Central Bank can trust",
+    "Shareholders, managers, governance, credit policy"
+   ],
+   [
+    "Anti-money laundering first",
+    "Procedures and reporting ready before the first loan"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Market access · on site\nGovernment relations",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "MICRO",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/6be4bc1c-ee81-569a-8727-d00a99e2fa1f/scratchpad/out2/SmartLawyer_PROMO_Microfinance-Licence_EN_14-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_LAW",
+  "hold": 1.05,
+  "slow": 1.0,
+  "pain": "Votre dossier de microfinance peut échouer dès la page 1 : la catégorie.",
+  "doc_head": "RDC · LOI 11/020 DU 15/09/2011 · RÉSUMÉ",
+  "doc_lines": [
+   [
+    "Entreprises de microcrédit :",
+    true
+   ],
+   [
+    "elles prêtent, sans collecter l’épargne du public.",
+    false
+   ],
+   [
+    "Sociétés de microfinance :",
+    true
+   ],
+   [
+    "elles collectent l’épargne et prêtent.",
+    false
+   ]
+  ],
+  "wrong": "Mauvaise catégorie ?",
+  "src": "Loi 11/020 citée par : Memoire Online, 02/2019 · ULPGL Goma, 08/2021",
+  "cmp_title": "Deux statuts différents",
+  "cmp": [
+   [
+    "Crédit seul",
+    "Prête. Pas d’épargne du public."
+   ],
+   [
+    "Crédit + épargne",
+    "Collecte l’épargne et prête."
+   ]
+  ],
+  "cmp_note": "Votre activité décide de votre catégorie.",
+  "steps_title": "Trois étapes, dans l’ordre",
+  "tab": "ÉTAPE",
+  "steps": [
+   [
+    "La bonne catégorie",
+    "Prêter seulement, prêter et collecter, ou une coopérative"
+   ],
+   [
+    "Un dossier crédible pour la BCC",
+    "Actionnaires, dirigeants, gouvernance, politique de crédit"
+   ],
+   [
+    "L’anti-blanchiment d’abord",
+    "Procédures et reporting prêts avant le premier crédit"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique) + First Business Group (sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Accès au marché · terrain\nRelations gouvernementales",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "MICRO",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/6be4bc1c-ee81-569a-8727-d00a99e2fa1f/scratchpad/out2/SmartLawyer_PROMO_Microfinance-Agrement_FR_14-12-2026_hugo.mp4"
+ }
+]
