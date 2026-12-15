@@ -1,0 +1,131 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_NEQ",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "CONGO-BRAZZAVILLE + DRC · MINING",
+  "myth_chip": "MYTH",
+  "myth": "“10% to the State” is the same rule in both Congos.",
+  "real_chip": "REALITY",
+  "reality": "Same figure. Two codes, two mechanisms.",
+  "neq": [
+   "10 %",
+   "10 %"
+  ],
+  "cmp_title": "Two Congos, two mining codes",
+  "left": {
+   "head": "BRAZZAVILLE",
+   "ref": "Law 1-2026 of 18/04/2026 · art. 9",
+   "rows": [
+    "10% free, from the grant of the title",
+    "The State may buy up to 25% more, paid"
+   ]
+  },
+  "right": {
+   "head": "KINSHASA",
+   "ref": "Mining Code revised in 2018",
+   "rows": [
+    "10% free and non-dilutable",
+    "+5% at each renewal",
+    "10% held by Congolese nationals"
+   ]
+  },
+  "cmp_src": "Sources: Official Journal of Congo, 20/04/2026 · Fieldfisher, 11/08/2026 · Norton Rose Fulbright, 02/2018 · Herbert Smith Freehills, 04/2018 · S&P Global, 22/07/2026",
+  "cq_title": "One shareholders’ agreement per country",
+  "cq": [
+   "Who funds the State’s share",
+   "Who is diluted",
+   "How you exit"
+  ],
+  "checks_title": "What we check first",
+  "checks": [
+   [
+    "Which code governs each title",
+    "Brazzaville or Kinshasa, title by title"
+   ],
+   [
+    "The State’s stake",
+    "Today, and at the next renewal"
+   ],
+   [
+    "Your shareholders’ agreement",
+    "Does it price that stake?"
+   ]
+  ],
+  "cta_pre": "Which Congo is your next title in? Comment",
+  "cta_kw": "CODE",
+  "cta_line": "for a free 15-min call",
+  "subs": {
+   "open": "Mythe : « 10 % pour l’État », même règle dans les deux Congo. Réalité : même chiffre, deux codes, deux mécaniques.",
+   "cmp": "Brazzaville : 10 % gratuits dès l’octroi, jusqu’à 25 % de plus payants. Kinshasa : 10 % non diluables, +5 % par renouvellement, 10 % de Congolais.",
+   "cq": "Un pacte d’actionnaires par pays : qui finance la part de l’État, qui est dilué, comment on sort.",
+   "checks": "Nous vérifions : quel code régit chaque titre, la part de l’État, et si votre pacte la chiffre.",
+   "cta": "Commentez CODE pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/bdb604e2-b212-5e41-8056-015a3162d2ad/scratchpad/out/SmartLawyer_Two-Congos-Mining-Codes_EN_15-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_NEQ",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "CONGO-BRAZZAVILLE + RDC · MINES",
+  "myth_chip": "MYTHE",
+  "myth": "« 10 % pour l’État », c’est la même règle dans les deux Congo.",
+  "real_chip": "RÉALITÉ",
+  "reality": "Même chiffre. Deux codes, deux mécaniques.",
+  "neq": [
+   "10 %",
+   "10 %"
+  ],
+  "cmp_title": "Deux Congo, deux codes miniers",
+  "left": {
+   "head": "BRAZZAVILLE",
+   "ref": "Loi 1-2026 du 18/04/2026 · art. 9",
+   "rows": [
+    "10 % gratuits dès l’octroi du titre",
+    "L’État peut acquérir jusqu’à 25 % de plus, payants"
+   ]
+  },
+  "right": {
+   "head": "KINSHASA",
+   "ref": "Code minier révisé en 2018",
+   "rows": [
+    "10 % gratuits et non diluables",
+    "+5 % à chaque renouvellement",
+    "10 % détenus par des Congolais"
+   ]
+  },
+  "cmp_src": "Sources : JO du Congo, 20/04/2026 · Fieldfisher, 11/08/2026 · Norton Rose Fulbright, 02/2018 · Herbert Smith Freehills, 04/2018 · S&P Global, 22/07/2026",
+  "cq_title": "Un pacte d’actionnaires par pays",
+  "cq": [
+   "Qui finance la part de l’État",
+   "Qui est dilué",
+   "Comment on sort"
+  ],
+  "checks_title": "Ce que nous vérifions d’abord",
+  "checks": [
+   [
+    "Quel code régit chaque titre",
+    "Brazzaville ou Kinshasa, titre par titre"
+   ],
+   [
+    "La part de l’État",
+    "Aujourd’hui, et au prochain renouvellement"
+   ],
+   [
+    "Votre pacte d’actionnaires",
+    "La chiffre-t-il ?"
+   ]
+  ],
+  "cta_pre": "Dans quel Congo est votre prochain titre ? Commentez",
+  "cta_kw": "CODE",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/bdb604e2-b212-5e41-8056-015a3162d2ad/scratchpad/out/SmartLawyer_Deux-Congo-Codes-Miniers_FR_15-12-2026_hugo.mp4"
+ }
+]

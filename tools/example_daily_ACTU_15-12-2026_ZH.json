@@ -1,0 +1,63 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_NEQ",
+  "hold": 1.0,
+  "slow": 1.0,
+  "kicker": "刚果（布） + 刚果（金） · 矿业",
+  "myth_chip": "误区",
+  "myth": "“国家占10%”在两个刚果是同一条规则。",
+  "real_chip": "事实",
+  "reality": "数字相同，两部法典，两种机制。",
+  "neq": [
+   "10%",
+   "10%"
+  ],
+  "cmp_title": "两个刚果，两部矿业法",
+  "left": {
+   "head": "布拉柴维尔",
+   "ref": "2026年4月18日第1-2026号法律 · 第9条",
+   "rows": [
+    "授予矿权时即获10%免费股份",
+    "国家可再有偿取得最多25%"
+   ]
+  },
+  "right": {
+   "head": "金沙萨",
+   "ref": "2018年修订的《矿业法》",
+   "rows": [
+    "10%免费且不可稀释",
+    "每次续期增加5%",
+    "10%由刚果国民持有"
+   ]
+  },
+  "cmp_src": "来源：刚果（布）《官方公报》，2026年4月20日 · Fieldfisher，2026年8月11日 · Norton Rose Fulbright，2018年2月 · Herbert Smith Freehills，2018年4月 · S&P Global，2026年7月22日",
+  "cq_title": "每个国家一份股东协议",
+  "cq": [
+   "谁为国家股份出资",
+   "谁被稀释",
+   "如何退出"
+  ],
+  "checks_title": "我们首先核查什么",
+  "checks": [
+   [
+    "每个矿权适用哪部法典",
+    "布拉柴维尔还是金沙萨，逐一核查"
+   ],
+   [
+    "国家所占股份",
+    "现在及下次续期时"
+   ],
+   [
+    "您的股东协议",
+    "是否已对该股份作价？"
+   ]
+  ],
+  "cta_pre": "您的下一个矿权在哪个刚果？请评论",
+  "cta_kw": "CODE",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/bdb604e2-b212-5e41-8056-015a3162d2ad/scratchpad/out/SmartLawyer_Two-Congos-Mining-Codes_ZH_15-12-2026_hugo.mp4"
+ }
+]

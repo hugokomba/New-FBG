@@ -1,0 +1,104 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_DOC",
+  "hold": 1.08,
+  "slow": 1.0,
+  "scene_time": "Monday, 8 a.m.",
+  "scene_what": "Your mining client calls.",
+  "doc_title": "SUBCONTRACT",
+  "stamp": "ENDED",
+  "pain1": "The work was perfect.",
+  "pain2": "The contract ends anyway.",
+  "big_ref": "ARSP · 10/12/2026",
+  "big": "213",
+  "big_label": "subcontractors of one mine found not eligible",
+  "big_src": "Sources: Actualite.cd, 11/12/2026 · The Rio Times, 12/12/2026",
+  "steps_title": "3 checks before you sign with a mine",
+  "steps": [
+   [
+    "Capital + head office",
+    "Read against article 6 of the subcontracting law"
+   ],
+   [
+    "Not eligible?",
+    "A compliant Congolese company, or a written exemption"
+   ],
+   [
+    "Your ARSP file",
+    "Ready with your mining client, before the contract"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "ARSP",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/bdb604e2-b212-5e41-8056-015a3162d2ad/scratchpad/out/SmartLawyer_PROMO_ARSP-Before-You-Sign_EN_15-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_DOC",
+  "hold": 1.08,
+  "slow": 1.0,
+  "scene_time": "Lundi, 8 h",
+  "scene_what": "Votre client minier vous appelle.",
+  "doc_title": "CONTRAT DE SOUS-TRAITANCE",
+  "stamp": "ROMPU",
+  "pain1": "Le travail était parfait.",
+  "pain2": "Le contrat s’arrête quand même.",
+  "big_ref": "ARSP · 10/12/2026",
+  "big": "213",
+  "big_label": "sous-traitants d’une seule mine jugés non éligibles",
+  "big_src": "Sources : Actualite.cd, 11/12/2026 · The Rio Times, 12/12/2026",
+  "steps_title": "3 vérifications avant de signer avec une mine",
+  "steps": [
+   [
+    "Capital + siège",
+    "Lus face à l’article 6 de la loi sur la sous-traitance"
+   ],
+   [
+    "Non éligible ?",
+    "Une société de droit congolais conforme, ou une dérogation écrite"
+   ],
+   [
+    "Votre dossier ARSP",
+    "Prêt avec votre client minier, avant le contrat"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique) + First Business Group (terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "ARSP",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/bdb604e2-b212-5e41-8056-015a3162d2ad/scratchpad/out/SmartLawyer_PROMO_ARSP-Avant-De-Signer_FR_15-12-2026_hugo.mp4"
+ }
+]
