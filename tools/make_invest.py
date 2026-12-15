@@ -152,7 +152,23 @@ def ctx_cards(t, c):
     if c.get('cost_src'): put(im, timg(c['cost_src'], font('Medium', 32), SOFT, 900), W / 2, 1500, alpha=seg(t, 2.0, 2.4))
     return im
 
-S = {'q_open': mv.k_open, 'myth_open': o_myth, 'scene_open': o_scene, 'split_open': o_split, 'map_open': o_map,
+# ---------- five numbered questions (16/12/2026) ----------
+def q5_list(t, c):
+    im = BG(c); d = ImageDraw.Draw(im)
+    put(im, timg(c['q5_title'], font('Black', 70), IVO, 900), W / 2, 330, alpha=seg(t, 0, .3))
+    d.rectangle((W / 2 - 70, 400, W / 2 + 70, 408), fill=GOLD)
+    for i, txt in enumerate(c['q5']):
+        p = eo(seg(t, .3 + i * .45, .75 + i * .45)); y = 500 + i * 205
+        d.rounded_rectangle((90 + 60 * (1 - p), y, W - 90 + 60 * (1 - p), y + 170), 24, fill=CARD, outline=EDGE, width=2)
+        if p > 0:
+            d.ellipse((120 + 60 * (1 - p), y + 35, 220 + 60 * (1 - p), y + 135), fill=GOLD)
+            put(im, timg(str(i + 1), font('Black', 58), NAVY, 100), 170 + 60 * (1 - p), y + 85)
+            ti = timg(txt, font('ExtraBold', 48), IVO, 700, align='left')
+            put(im, ti, 255 + 60 * (1 - p), y + 85 - ti.height / 2, 'tl', alpha=p)
+    if c.get('q5_src'): put(im, timg(c['q5_src'], font('Medium', 32), SOFT, 900), W / 2, 1560, alpha=seg(t, 2.6, 3.0))
+    foot(im, c); return im
+
+S = {'q5_list': q5_list, 'q_open': mv.k_open, 'myth_open': o_myth, 'scene_open': o_scene, 'split_open': o_split, 'map_open': o_map,
      'law_open': o_law, 'dl_open': mv.j_open, 'big_open': o_big,
      'ctx_card': mv.r_ctx, 'ctx_big': mv.i_target, 'ctx_list': mv.j_costs, 'ctx_cards': ctx_cards,
      'steps_cards': mv.k_steps, 'steps_list': mv.i_steps, 'steps_frise': mv.r_steps, 'steps_outline': mv.b_steps,

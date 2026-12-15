@@ -493,9 +493,9 @@ def i_steps(t, c):
 
 def i_core(t, c):
     im = i_bg(c); d = ImageDraw.Draw(im)
-    words = c['core'].split(' '); n = len(words)
-    k = int(math.ceil(n * seg(t, .1, 1.9)))
     f = font('Black', 92); lines = wrap(c['core'], f, 860); st = int(92 * 1.2)
+    n = sum(len(l.split(' ')) for l in lines)  # per line token count (CJK lines have no spaces)
+    k = int(math.ceil(n * seg(t, .1, 1.9)))
     y0 = 960 - st * len(lines) / 2; shown = 0
     for li, l in enumerate(lines):
         ws = l.split(' '); x = 110

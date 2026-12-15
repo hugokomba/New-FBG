@@ -1,0 +1,101 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "市场准入 · 实地执行\n政府关系",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "刚果（金） · 合规",
+  "big_txt": "10",
+  "big_label": "法国《萨潘第二法》实施十周年",
+  "arc_deg": 360,
+  "q": "您的合规团队会问起您在刚果（金）的顾问。准备好了吗？",
+  "date": "09/12/2016",
+  "date_what": "《萨潘第二法》第17条",
+  "ctx1": "大型企业必须评估其中介机构的腐败风险。",
+  "ctx2": "您在金沙萨的顾问就是其中之一。",
+  "ctx_src": "来源：AFA指南，2026年9月 · AMF，2017年2月17日",
+  "q5_title": "要问的五个问题",
+  "q5": [
+   "委托是否有书面合同？",
+   "费用是固定还是分阶段？",
+   "是否会有任何款项给公职人员？",
+   "每个事实是否经过两次核实？",
+   "还有哪些不确定之处？"
+  ],
+  "steps_title": "我们的书面回答",
+  "steps": [
+   [
+    "委托与费用均有书面约定",
+    "书面委托，固定或分阶段收费"
+   ],
+   [
+    "不向任何公职人员支付",
+    "绝不付款或送礼。First Business Group在此基础上与各机构合作"
+   ],
+   [
+    "每个事实两个来源",
+    "每个未决问题均以书面说明"
+   ]
+  ],
+  "gain_line": "首次会面前，备好审计师能看懂的档案。",
+  "gain": [
+   "全面掌握",
+   "明智决策",
+   "审计无意外"
+  ],
+  "bg": "dots",
+  "scenes": [
+   [
+    "big_open",
+    4.4
+   ],
+   [
+    "ctx_card",
+    4.8
+   ],
+   [
+    "q5_list",
+    6.0
+   ],
+   [
+    "steps_list",
+    8.0
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.84,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/bdb604e2-b212-5e41-8056-015a3162d2ad/scratchpad/out/SmartLawyer_INVEST_Five-Questions-Adviser_ZH_16-12-2026_hugo.mp4"
+ }
+]
