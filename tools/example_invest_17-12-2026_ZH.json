@@ -1,0 +1,95 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "市场准入 · 实地执行\n政府关系",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "刚果（金） · 我们的方法",
+  "q": "还有谁会知道您在刚果（金）的投资项目？",
+  "q_sub": "从第一次通话起，您的项目只属于您。",
+  "date": "10/12/2026",
+  "date_what": "刚果（金）一家监管机构就一座矿山的供应商作出的决定",
+  "ctx1": "两天后，它已成为国际新闻。",
+  "ctx2": "在刚果（金），信息传播很快。",
+  "ctx_src": "来源：Actualite.cd，2026年12月11日 · The Rio Times，2026年12月12日",
+  "steps_title": "我们的工作方法",
+  "steps": [
+   [
+    "利益冲突审查与保密协议",
+    "在阅读任何文件之前完成"
+   ],
+   [
+    "仅限必要人员的团队",
+    "法律由Smart Lawyer负责，实地由First Business Group负责"
+   ],
+   [
+    "您第一个从我们这里得知",
+    "任何问题都附带方案，在提交任何文件之前告知"
+   ]
+  ],
+  "gain_line": "由您决定\n公开什么、何时公开。",
+  "gain": [
+   "全面掌握",
+   "明智决策",
+   "媒体上无意外"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "q_open",
+    4.2
+   ],
+   [
+    "ctx_card",
+    5.0
+   ],
+   [
+    "step1",
+    3.0
+   ],
+   [
+    "step2",
+    3.2
+   ],
+   [
+    "step3",
+    3.2
+   ],
+   [
+    "gain_center",
+    3.8
+   ],
+   [
+    "core_lines",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.84,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e084a7c4-7166-5689-9cfd-4bd2cba1334b/scratchpad/wk/SmartLawyer_INVEST_Your-Deal-Stays-Yours_ZH_17-12-2026_hugo.mp4"
+ }
+]
