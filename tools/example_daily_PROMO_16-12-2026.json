@@ -1,0 +1,130 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_SPLIT",
+  "hold": 1.08,
+  "slow": 1.0,
+  "before_chip": "BEFORE",
+  "before": "The labour inspector is at reception.",
+  "before_note": "Your expat’s file is at head office.",
+  "after_chip": "AFTER",
+  "after": "The file is on site.",
+  "after_note": "Three papers, ready to show.",
+  "law_title": "No appointment.\nNo notice.",
+  "law_points": [
+   [
+    "09/10/2025",
+    "Order No. 075: prior authorisation"
+   ],
+   [
+    "04/2026",
+    "No-notice inspections, every province"
+   ],
+   [
+    "Today",
+    "Ready on site?"
+   ]
+  ],
+  "law_line": "Employing a foreigner without prior authorisation is an offence.",
+  "law_src": "Sources: Ecofin, 15/04/2026 · actualite.cd, 12/04/2026",
+  "steps_title": "3 papers per expat, on site",
+  "steps": [
+   [
+    "Prior authorisation",
+    "For the job actually held"
+   ],
+   [
+    "The expat’s file",
+    "Contract, work card, residence papers that match the job"
+   ],
+   [
+    "Local-hiring policy",
+    "In writing"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "VISA",
+  "cta_line": "Free 15 min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e084a7c4-7166-5689-9cfd-4bd2cba1334b/scratchpad/fr/SmartLawyer_PROMO_No-Notice-Inspection_EN_16-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_SPLIT",
+  "hold": 1.08,
+  "slow": 1.0,
+  "before_chip": "AVANT",
+  "before": "L’inspecteur du travail est à l’accueil.",
+  "before_note": "Le dossier de votre expatrié est au siège.",
+  "after_chip": "APRÈS",
+  "after": "Le dossier est sur site.",
+  "after_note": "Trois papiers, prêts à montrer.",
+  "law_title": "Pas de rendez-vous.\nPas de préavis.",
+  "law_points": [
+   [
+    "09/10/2025",
+    "Arrêté n° 075 : autorisation préalable"
+   ],
+   [
+    "04/2026",
+    "Contrôles sans préavis, toutes provinces"
+   ],
+   [
+    "Aujourd’hui",
+    "Prêt sur site ?"
+   ]
+  ],
+  "law_line": "Employer un étranger sans autorisation préalable est une infraction.",
+  "law_src": "Sources : Ecofin, 15/04/2026 · actualite.cd, 12/04/2026",
+  "steps_title": "3 papiers par expatrié,\nsur site",
+  "steps": [
+   [
+    "Autorisation préalable",
+    "Pour le poste réellement occupé"
+   ],
+   [
+    "Le dossier de l’expatrié",
+    "Contrat, carte de travail, papiers de séjour conformes au poste"
+   ],
+   [
+    "Politique d’emploi local",
+    "Par écrit"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group (terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "VISA",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e084a7c4-7166-5689-9cfd-4bd2cba1334b/scratchpad/fr/SmartLawyer_PROMO_Controle-Sans-Preavis_FR_16-12-2026_hugo.mp4"
+ }
+]

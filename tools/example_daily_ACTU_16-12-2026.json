@@ -1,0 +1,118 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_ROUTE",
+  "hold": 1.15,
+  "slow": 1.0,
+  "kicker": "DRC · HAUT-KATANGA · CUSTOMS",
+  "headline": "45 exporters held at customs",
+  "pin_a": "Copper & cobalt mines",
+  "pin_b": "Customs",
+  "big": "45",
+  "big_label": "copper and cobalt exporters held",
+  "date_chip": "NOTICE OF 10/12/2026",
+  "notice_head": "HAUT-KATANGA CUSTOMS · NOTICE OF 10/12/2026",
+  "notice_rows": [
+   [
+    "Exports of 45 copper and cobalt companies: held",
+    false
+   ],
+   [
+    "Reason given: “fuel use”",
+    true
+   ],
+   [
+    "Until each company files documents with the province",
+    false
+   ],
+   [
+    "No further detail given",
+    true
+   ]
+  ],
+  "stamp": "HELD",
+  "notice_src": "Sources: Reuters via Mining.com.au, 15/12/2026 · News.az, 15/12/2026",
+  "kut_title": "Known · Unknown · To do",
+  "kut": [
+   [
+    "KNOWN",
+    "The goods stay until the documents are filed"
+   ],
+   [
+    "UNKNOWN",
+    "The legal basis, and the end date"
+   ],
+   [
+    "TO DO",
+    "Exporters: fuel records ready. Buyers: reread delivery and force majeure clauses, notify in writing"
+   ]
+  ],
+  "cta_pre": "Is a shipment waiting? Comment",
+  "cta_kw": "EXPORT",
+  "cta_line": "for a free 15 min call",
+  "subs": {
+   "open": "45 exportateurs de cuivre et de cobalt retenus en douane : avis du 10/12/2026.",
+   "notice": "Douane du Haut-Katanga : exportations retenues pour « usage du carburant », jusqu’aux justificatifs. Sans autre détail.",
+   "kut": "Sûr : la marchandise attend les justificatifs. Inconnu : la base légale et la date de fin. À faire : dossier carburant prêt ; acheteurs, relisez vos clauses.",
+   "cta": "Une cargaison attend ? Commentez EXPORT pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e084a7c4-7166-5689-9cfd-4bd2cba1334b/scratchpad/fr/SmartLawyer_45-Exporters-Held_EN_16-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_ROUTE",
+  "hold": 1.15,
+  "slow": 1.0,
+  "kicker": "RDC · HAUT-KATANGA · DOUANE",
+  "headline": "45 exportateurs retenus en douane",
+  "pin_a": "Mines de cuivre et de cobalt",
+  "pin_b": "Douane",
+  "big": "45",
+  "big_label": "exportateurs de cuivre et de cobalt retenus",
+  "date_chip": "AVIS DU 10/12/2026",
+  "notice_head": "DOUANE DU HAUT-KATANGA · AVIS DU 10/12/2026",
+  "notice_rows": [
+   [
+    "Exportations de 45 sociétés de cuivre et de cobalt : retenues",
+    false
+   ],
+   [
+    "Motif : « usage du carburant »",
+    true
+   ],
+   [
+    "Jusqu’à la remise de justificatifs à la province",
+    false
+   ],
+   [
+    "Aucun autre détail",
+    true
+   ]
+  ],
+  "stamp": "RETENU",
+  "notice_src": "Sources : Reuters via Mining.com.au, 15/12/2026 · News.az, 15/12/2026",
+  "kut_title": "Sûr · Inconnu · À faire",
+  "kut": [
+   [
+    "SÛR",
+    "La marchandise reste jusqu’aux justificatifs"
+   ],
+   [
+    "INCONNU",
+    "La base légale, et la date de fin"
+   ],
+   [
+    "À FAIRE",
+    "Exportateurs : dossier carburant prêt. Acheteurs : relisez vos clauses de livraison et de force majeure, notifiez par écrit"
+   ]
+  ],
+  "cta_pre": "Une cargaison attend ? Commentez",
+  "cta_kw": "EXPORT",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e084a7c4-7166-5689-9cfd-4bd2cba1334b/scratchpad/fr/SmartLawyer_45-Exportateurs-Retenus_FR_16-12-2026_hugo.mp4"
+ }
+]

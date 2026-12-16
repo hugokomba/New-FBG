@@ -1,0 +1,57 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_ROUTE",
+  "hold": 1.05,
+  "slow": 1.0,
+  "kicker": "刚果（金） · 上加丹加省 · 海关",
+  "headline": "45家出口商的货物被海关扣留",
+  "pin_a": "铜钴矿山",
+  "pin_b": "海关",
+  "big": "45",
+  "big_label": "家铜钴出口企业的货物被扣留",
+  "date_chip": "2026年12月10日通知",
+  "notice_head": "上加丹加省海关\n2026年12月10日通知",
+  "notice_rows": [
+   [
+    "45家铜钴企业的出口货物：被扣留",
+    false
+   ],
+   [
+    "给出的理由：“燃料使用”",
+    true
+   ],
+   [
+    "直至每家企业向省级主管部门提交证明文件",
+    false
+   ],
+   [
+    "未提供其他细节",
+    true
+   ]
+  ],
+  "stamp": "扣留",
+  "notice_src": "来源：Reuters（经Mining.com.au），2026年12月15日 · News.az，2026年12月15日",
+  "kut_title": "已知 · 未知 · 应做",
+  "kut": [
+   [
+    "已知",
+    "提交证明文件之前，货物留在海关"
+   ],
+   [
+    "未知",
+    "法律依据及结束日期"
+   ],
+   [
+    "应做",
+    "出口商：备好燃料采购与使用记录。买方：重读交付与不可抗力条款，并以书面形式通知"
+   ]
+  ],
+  "cta_pre": "您有货物在等待放行吗？请评论",
+  "cta_kw": "EXPORT",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e084a7c4-7166-5689-9cfd-4bd2cba1334b/scratchpad/fr/SmartLawyer_45-Exporters-Held_ZH_16-12-2026_hugo.mp4"
+ }
+]

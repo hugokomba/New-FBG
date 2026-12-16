@@ -1,0 +1,140 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "PREUVE_BIG",
+  "hold": 1.3,
+  "slow": 1.15,
+  "kicker": "CONGO-BRAZZAVILLE · OIL & MINING",
+  "hook": "Exporting from Brazzaville in January? Read this first.",
+  "from_to": [
+   35,
+   50
+  ],
+  "big_label": "of extractive export earnings to bring home",
+  "big_sub": "From 1 January 2027 · BEAC",
+  "bars_title": "BEAC Instruction 001/GR/2026",
+  "bars": [
+   [
+    "Today",
+    35,
+    ""
+   ],
+   [
+    "From 1 January 2027",
+    50,
+    ""
+   ],
+   [
+    "From 1 January 2028",
+    70,
+    ""
+   ]
+  ],
+  "bars_src": "Rehabilitation funds excluded · Sources: BEAC, 23/04/2026 · Africtelegraph, 28/04/2026",
+  "steps_title": "Our order, before the first 2027 cargo",
+  "steps": [
+   [
+    "Map every flow",
+    "Each export flow, and the account it lands in"
+   ],
+   [
+    "Read the contracts",
+    "Loans, offtake and prepayments, against the new rate"
+   ],
+   [
+    "Plan local treasury",
+    "With a licensed bank; document what is excluded, like rehabilitation funds"
+   ]
+  ],
+  "steps_note": "We know the roadblocks before you hit them, and we clear them.",
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_kw": "CALL",
+  "cta_line": "Book a free 15 min call",
+  "cta_price": "",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e084a7c4-7166-5689-9cfd-4bd2cba1334b/scratchpad/fr/SmartLawyer_PREUVE_BEAC-50-Percent_EN_16-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "PREUVE_BIG",
+  "hold": 1.3,
+  "slow": 1.15,
+  "kicker": "CONGO-BRAZZAVILLE · PÉTROLE ET MINES",
+  "hook": "Vous exportez depuis Brazzaville en janvier ? Lisez d’abord ceci.",
+  "from_to": [
+   35,
+   50
+  ],
+  "big_label": "des recettes d’export extractives à rapatrier",
+  "big_sub": "À partir du 1er janvier 2027 · BEAC",
+  "bars_title": "Instruction BEAC 001/GR/2026",
+  "bars": [
+   [
+    "Aujourd’hui",
+    35,
+    ""
+   ],
+   [
+    "À partir du 1er janvier 2027",
+    50,
+    ""
+   ],
+   [
+    "À partir du 1er janvier 2028",
+    70,
+    ""
+   ]
+  ],
+  "bars_src": "Fonds de réhabilitation exclus · Sources : BEAC, 23/04/2026 · Africtelegraph, 28/04/2026",
+  "steps_title": "Notre ordre, avant la première cargaison de 2027",
+  "steps": [
+   [
+    "Cartographier chaque flux",
+    "Chaque flux d’export, et le compte où il arrive"
+   ],
+   [
+    "Relire les contrats",
+    "Prêts, enlèvement et préfinancements, face au nouveau taux"
+   ],
+   [
+    "Organiser la trésorerie locale",
+    "Avec une banque agréée ; documenter ce qui est exclu, comme les fonds de réhabilitation"
+   ]
+  ],
+  "steps_note": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group (terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_kw": "APPEL",
+  "cta_line": "Appel gratuit de 15 min",
+  "cta_price": "",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e084a7c4-7166-5689-9cfd-4bd2cba1334b/scratchpad/fr/SmartLawyer_PREUVE_BEAC-50-Pourcent_FR_16-12-2026_hugo.mp4"
+ }
+]
