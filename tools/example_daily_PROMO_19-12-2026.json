@@ -1,0 +1,130 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_SPLIT",
+  "hold": 1.08,
+  "slow": 1.0,
+  "before_chip": "BEFORE",
+  "before": "Your brand is protected in Brazzaville.",
+  "before_note": "You open in Kinshasa. A local copies the name.",
+  "after_chip": "AFTER",
+  "after": "Searched and filed on both sides.",
+  "after_note": "OAPI for Brazzaville, a separate DRC filing.",
+  "law_title": "Two Congos.\nTwo systems.",
+  "law_points": [
+   [
+    "OAPI",
+    "17 member states, one regional filing"
+   ],
+   [
+    "Brazzaville",
+    "A member: protected through OAPI"
+   ],
+   [
+    "Kinshasa",
+    "Not a member: file separately"
+   ]
+  ],
+  "law_line": "A mark protected in Brazzaville is not protected in Kinshasa.",
+  "law_src": "Sources: World Trademark Review · Inventa",
+  "steps_title": "Our order for your brand",
+  "steps": [
+   [
+    "Search both registers",
+    "OAPI and the DRC, before you print"
+   ],
+   [
+    "File with OAPI",
+    "One filing for Brazzaville and the other members"
+   ],
+   [
+    "File in the DRC",
+    "A separate national filing"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "OAPI",
+  "cta_line": "Free 15 min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/newfbg/media/SmartLawyer_PROMO_Brand-Two-Congos_EN_19-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_SPLIT",
+  "hold": 1.08,
+  "slow": 1.0,
+  "before_chip": "AVANT",
+  "before": "Votre marque est protégée à Brazzaville.",
+  "before_note": "Vous ouvrez à Kinshasa. Quelqu’un copie le nom.",
+  "after_chip": "APRÈS",
+  "after": "Recherchée et déposée des deux côtés.",
+  "after_note": "OAPI pour Brazzaville, un dépôt séparé en RDC.",
+  "law_title": "Deux Congo.\nDeux systèmes.",
+  "law_points": [
+   [
+    "OAPI",
+    "17 États membres, un seul dépôt régional"
+   ],
+   [
+    "Brazzaville",
+    "Membre : protégée via l’OAPI"
+   ],
+   [
+    "Kinshasa",
+    "Non membre : dépôt séparé"
+   ]
+  ],
+  "law_line": "Une marque protégée à Brazzaville ne l’est pas à Kinshasa.",
+  "law_src": "Sources : World Trademark Review · Inventa",
+  "steps_title": "Notre ordre pour votre marque",
+  "steps": [
+   [
+    "Chercher dans les deux registres",
+    "OAPI et RDC, avant d’imprimer"
+   ],
+   [
+    "Déposer à l’OAPI",
+    "Un dépôt pour Brazzaville et les autres membres"
+   ],
+   [
+    "Déposer en RDC",
+    "Un dépôt national séparé"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group (terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "OAPI",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/newfbg/media/SmartLawyer_PROMO_Marque-Deux-Congo_FR_19-12-2026_hugo.mp4"
+ }
+]

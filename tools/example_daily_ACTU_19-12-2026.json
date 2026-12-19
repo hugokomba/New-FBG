@@ -1,0 +1,74 @@
+[
+ {
+  "badge": "DRC · ARSP · SUBCONTRACTING",
+  "hook": "A copper mine told to scrap its tender",
+  "sub_hook": "Une mine de cuivre sommée d’annuler son appel d’offres",
+  "context": "Letter of 16/12/2026: the subcontracting regulator (ARSP) ordered Kamoa Copper to cancel its open-pit mining tender, citing suspected circumvention of Congolese-ownership rules.",
+  "sub_context": "Lettre du 16/12/2026 : l’ARSP a ordonné à Kamoa Copper d’annuler son appel d’offres pour l’exploitation à ciel ouvert, sur des soupçons de contournement des règles de capital congolais.",
+  "check_title": "Bidding on a mining contract?",
+  "steps": [
+   {
+    "t": "Who really owns you",
+    "s": "Congolese capital and real control, on paper and in practice"
+   },
+   {
+    "t": "Your file, ready",
+    "s": "Shareholders, managers, head office in the DRC"
+   },
+   {
+    "t": "Your contract",
+    "s": "What happens if a tender is cancelled"
+   }
+  ],
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal · ARSP eligibility"
+   ],
+   [
+    "First Business Group",
+    "On the ground · contractor file"
+   ]
+  ],
+  "cta_kw": "Comment ARSP",
+  "cta_line": "Free 15 min consultation",
+  "cta_price": "Sources: Reuters/CNBC Africa · La Prospérité, 18/12/2026",
+  "disclaimer": "General information, not legal advice",
+  "out": "/tmp/newfbg/media/SmartLawyer_ARSP-Tender-Cancelled_EN_19-12-2026_hugo.mp4"
+ },
+ {
+  "badge": "RDC · ARSP · SOUS-TRAITANCE",
+  "hook": "Une mine de cuivre sommée d’annuler son appel d’offres",
+  "context": "Lettre du 16/12/2026 : l’ARSP a ordonné à Kamoa Copper d’annuler son appel d’offres pour l’exploitation à ciel ouvert, sur des soupçons de contournement des règles de capital congolais.",
+  "check_title": "Vous soumissionnez dans les mines ?",
+  "steps": [
+   {
+    "t": "Qui vous détient vraiment",
+    "s": "Capital congolais et contrôle réel, sur le papier et dans les faits"
+   },
+   {
+    "t": "Votre dossier, prêt",
+    "s": "Associés, dirigeants, siège social en RDC"
+   },
+   {
+    "t": "Votre contrat",
+    "s": "Ce qui se passe si l’appel d’offres est annulé"
+   }
+  ],
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique · éligibilité ARSP"
+   ],
+   [
+    "First Business Group",
+    "Terrain · dossier du prestataire"
+   ]
+  ],
+  "cta_kw": "Commentez ARSP",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Sources : Reuters/CNBC Africa · La Prospérité, 18/12/2026",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "out": "/tmp/newfbg/media/SmartLawyer_ARSP-Appel-Offres-Annule_FR_19-12-2026_hugo.mp4"
+ }
+]
