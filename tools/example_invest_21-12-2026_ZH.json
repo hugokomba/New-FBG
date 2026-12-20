@@ -1,0 +1,88 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "刚果（金） · 关键矿产 · 美国准入",
+  "myth": "《华盛顿协议》让您在刚果（金）直接获得许可证。",
+  "reality": "它提供的是优先准入，刚果（金）法律仍然适用。",
+  "myth_src": "美国企业进入刚果（金）之前需要了解的事项",
+  "tgt_kicker": "美国–刚果（金）战略伙伴关系协定",
+  "tgt_big": "04/12/2025",
+  "tgt_text": "已签署：美国企业可优先获得一批指定的刚果（金）资产。",
+  "tgt_note": "刚果（金）法律仍然适用：您的实体、刚果方持股、分包。",
+  "tgt_src": "来源：国际能源署（IEA）政策数据库 · The Rio Times，2026年11月7日",
+  "steps_title": "我们核查的事项",
+  "steps": [
+   [
+    "资产：清单与登记",
+    "是否在指定清单上？矿权是否已在矿业地籍处登记且有效？"
+   ],
+   [
+    "仍然适用的本地规则",
+    "本地实体、《矿业法》规定的刚果方持股、仅限刚果资本占多数的企业承接分包"
+   ],
+   [
+    "每一步都有记录",
+    "与政府部门的每次往来均存档：在您做出承诺之前，FCPA合规档案已完整"
+   ]
+  ],
+  "gain_line": "您依据一张清晰的地图做决定。",
+  "gain": [
+   "协议给予您的",
+   "刚果（金）法律要求的",
+   "尚未明确的"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "myth_open",
+    4.6
+   ],
+   [
+    "ctx_big",
+    4.8
+   ],
+   [
+    "steps_frise",
+    8.8
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.97,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/932dbcb8-8ae6-576b-b30c-a1a94902df49/scratchpad/out/wechat/SmartLawyer_INVEST_Washington-Accords-Map_ZH_21-12-2026_hugo.mp4"
+ }
+]
