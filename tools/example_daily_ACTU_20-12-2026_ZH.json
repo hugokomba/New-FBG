@@ -1,0 +1,60 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_CLOCK",
+  "hold": 1.05,
+  "slow": 1.0,
+  "kicker": "安哥拉 · 刚果（金） · 增值税发票",
+  "headline": "安哥拉：自2027年1月1日起实时开具发票",
+  "cal_head": "安哥拉",
+  "count_from": 40,
+  "count_to": 12,
+  "cal_unit": "天后生效",
+  "date_chip": "01/01/2027",
+  "open_note": "金沙萨已于5月实施，罗安达将于1月1日实施。",
+  "ctry_title": "安哥拉，自2027年1月1日起",
+  "ctry_rows": [
+   "适用增值税一般制度或简易制度的所有企业",
+   "须通过安哥拉税务总局（AGT）认证或提供的软件开具发票",
+   "每张发票实时传送"
+  ],
+  "ctry_src": "来源：Mercado，2026年12月8日 · AllAfrica，2026年12月4日",
+  "twin_title": "两个国家，同一逻辑",
+  "twin": [
+   [
+    "15/05/2026",
+    "刚果（金） · 金沙萨",
+    "仅凭标准化发票方可抵扣增值税"
+   ],
+   [
+    "01/01/2027",
+    "安哥拉 · 罗安达",
+    "一般制度和简易制度：实时电子发票"
+   ]
+  ],
+  "twin_line": "游离于税务系统之外的发票，已无法再保护您。",
+  "twin_src": "来源：mediacongo.net · ACP · Mercado · AllAfrica",
+  "tiles_title": "12月31日之前，在两个国家核查",
+  "tiles": [
+   [
+    "您的软件",
+    "已认证，开具合规发票"
+   ],
+   [
+    "您的发票序列",
+    "已在系统中设置"
+   ],
+   [
+    "供应商的发票",
+    "税务上是否有效，而不仅是会计上有效？"
+   ]
+  ],
+  "tiles_note": "Smart Lawyer：金沙萨，以及与当地合作律师在罗安达 · First Business Group：实地执行",
+  "cta_pre": "在两国都有业务？请评论",
+  "cta_kw": "INVOICE",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/932dbcb8-8ae6-576b-b30c-a1a94902df49/scratchpad/out/wechat/SmartLawyer_Angola-E-Invoice_ZH_20-12-2026_hugo.mp4"
+ }
+]

@@ -1,0 +1,125 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_CLOCK",
+  "hold": 1.15,
+  "slow": 1.0,
+  "kicker": "ANGOLA · DRC · VAT INVOICES",
+  "headline": "Angola: real-time invoices from 01/01/2027",
+  "cal_head": "ANGOLA",
+  "count_from": 40,
+  "count_to": 12,
+  "cal_unit": "days left",
+  "date_chip": "01/01/2027",
+  "open_note": "Kinshasa did it in May. Luanda does it on 1 January.",
+  "ctry_title": "Angola, from 01/01/2027",
+  "ctry_rows": [
+   "Every company under the general or simplified VAT regime",
+   "Invoices through software validated or supplied by the AGT, the tax authority",
+   "Each invoice sent in real time"
+  ],
+  "ctry_src": "Sources: Mercado, 08/12/2026 · AllAfrica, 04/12/2026",
+  "twin_title": "Same logic, two countries",
+  "twin": [
+   [
+    "15/05/2026",
+    "DRC · Kinshasa",
+    "VAT deductible only on a standardised invoice"
+   ],
+   [
+    "01/01/2027",
+    "Angola · Luanda",
+    "Real-time e-invoicing, general and simplified VAT regimes"
+   ]
+  ],
+  "twin_line": "An invoice outside the tax system no longer protects you.",
+  "twin_src": "Sources: mediacongo.net · ACP · Mercado · AllAfrica",
+  "tiles_title": "Before 31/12, check in both countries",
+  "tiles": [
+   [
+    "Your software",
+    "Validated, issuing compliant invoices"
+   ],
+   [
+    "Your invoice series",
+    "Set up in the system"
+   ],
+   [
+    "Your suppliers’ invoices",
+    "Valid for tax, not only for accounting?"
+   ]
+  ],
+  "tiles_note": "Smart Lawyer: Kinshasa, and Luanda with a local correspondent · First Business Group: on the ground",
+  "cta_pre": "A group in both countries? Comment",
+  "cta_kw": "INVOICE",
+  "cta_line": "for a free 15 min call",
+  "subs": {
+   "open": "Angola : factures en temps réel au 01/01/2027. Dans 12 jours. Kinshasa l’a fait en mai.",
+   "country": "Toute entreprise au régime général ou simplifié de TVA ; logiciel validé ou fourni par l’AGT ; chaque facture envoyée en temps réel.",
+   "twin": "RDC, 15/05/2026 : TVA déductible sur facture normalisée seulement. Une facture hors du système fiscal ne vous protège plus.",
+   "tiles": "Avant le 31/12, dans les deux pays : votre logiciel, vos séries de factures, les factures de vos fournisseurs.",
+   "cta": "Un groupe dans les deux pays ? Commentez FACTURE pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/932dbcb8-8ae6-576b-b30c-a1a94902df49/scratchpad/out/SmartLawyer_Angola-E-Invoice_EN_20-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_CLOCK",
+  "hold": 1.15,
+  "slow": 1.0,
+  "kicker": "ANGOLA · RDC · FACTURES ET TVA",
+  "headline": "Angola : factures en temps réel au 01/01/2027",
+  "cal_head": "ANGOLA",
+  "count_from": 40,
+  "count_to": 12,
+  "cal_unit": "jours restants",
+  "date_chip": "01/01/2027",
+  "open_note": "Kinshasa l’a fait en mai. Luanda le fait le 1er janvier.",
+  "ctry_title": "Angola, au 01/01/2027",
+  "ctry_rows": [
+   "Toute entreprise au régime général ou simplifié de TVA",
+   "Factures par un logiciel validé ou fourni par l’AGT, l’administration fiscale",
+   "Chaque facture envoyée en temps réel"
+  ],
+  "ctry_src": "Sources : Mercado, 08/12/2026 · AllAfrica, 04/12/2026",
+  "twin_title": "Même logique, deux pays",
+  "twin": [
+   [
+    "15/05/2026",
+    "RDC · Kinshasa",
+    "TVA déductible sur facture normalisée seulement"
+   ],
+   [
+    "01/01/2027",
+    "Angola · Luanda",
+    "Facture électronique en temps réel, régimes général et simplifié"
+   ]
+  ],
+  "twin_line": "Une facture hors du système fiscal ne vous protège plus.",
+  "twin_src": "Sources : mediacongo.net · ACP · Mercado · AllAfrica",
+  "tiles_title": "Avant le 31/12, vérifiez dans les deux pays",
+  "tiles": [
+   [
+    "Votre logiciel",
+    "Validé, et qui émet des factures conformes"
+   ],
+   [
+    "Vos séries de factures",
+    "Paramétrées dans le système"
+   ],
+   [
+    "Factures fournisseurs",
+    "Valables pour le fisc, pas seulement en comptabilité ?"
+   ]
+  ],
+  "tiles_note": "Smart Lawyer : Kinshasa, et Luanda avec un correspondant local · First Business Group : terrain",
+  "cta_pre": "Un groupe dans les deux pays ? Commentez",
+  "cta_kw": "FACTURE",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/932dbcb8-8ae6-576b-b30c-a1a94902df49/scratchpad/out/SmartLawyer_Angola-Facture-Electronique_FR_20-12-2026_hugo.mp4"
+ }
+]

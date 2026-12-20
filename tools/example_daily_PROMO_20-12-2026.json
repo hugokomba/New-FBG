@@ -1,0 +1,114 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_DATE",
+  "hold": 1.08,
+  "slow": 1.0,
+  "hook": "Closing 2026: how many supplier invoices are worthless for VAT?",
+  "big_date": "15/05/2026",
+  "big_label": "DRC: no standardised invoice,\nno VAT deduction",
+  "big_src": "Sources: mediacongo.net · ACP, 12/05/2026",
+  "inv_title": "Same purchase, two invoices",
+  "inv_a": [
+   "Plain invoice",
+   "Deduction refused"
+  ],
+  "inv_b": [
+   "Standardised invoice",
+   "VAT deductible"
+  ],
+  "inv_line": "The audit pause does not stop field checks on standardised invoices.",
+  "inv_src": "Sources: RTNC, 03/12/2026 · Radio Okapi, 05/12/2026",
+  "steps_title": "Before closing: 3 steps",
+  "steps": [
+   [
+    "Sort your 2026 invoices",
+    "Which supplier invoices are standardised"
+   ],
+   [
+    "Request compliant ones",
+    "Issued through an approved system or device"
+   ],
+   [
+    "Check your own invoicing",
+    "Your clients run the same test"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "VAT",
+  "cta_line": "Free 15 min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/932dbcb8-8ae6-576b-b30c-a1a94902df49/scratchpad/out/SmartLawyer_PROMO_VAT-Closing_EN_20-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_DATE",
+  "hold": 1.08,
+  "slow": 1.0,
+  "hook": "Clôture 2026 : combien de vos factures fournisseurs ne valent rien pour la TVA ?",
+  "big_date": "15/05/2026",
+  "big_label": "RDC : pas de facture normalisée,\npas de déduction de TVA",
+  "big_src": "Sources : mediacongo.net · ACP, 12/05/2026",
+  "inv_title": "Même achat, deux factures",
+  "inv_a": [
+   "Facture simple",
+   "Déduction refusée"
+  ],
+  "inv_b": [
+   "Facture normalisée",
+   "TVA déductible"
+  ],
+  "inv_line": "La trêve des contrôles n’arrête pas les contrôles de terrain sur la facture normalisée.",
+  "inv_src": "Sources : RTNC, 03/12/2026 · Radio Okapi, 05/12/2026",
+  "steps_title": "Avant la clôture : 3 étapes",
+  "steps": [
+   [
+    "Triez vos factures 2026",
+    "Quelles factures fournisseurs sont normalisées"
+   ],
+   [
+    "Demandez des factures conformes",
+    "Émises par un système ou un dispositif agréé"
+   ],
+   [
+    "Vérifiez votre propre facturation",
+    "Vos clients font le même test"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group (terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "TVA",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/932dbcb8-8ae6-576b-b30c-a1a94902df49/scratchpad/out/SmartLawyer_PROMO_TVA-Cloture_FR_20-12-2026_hugo.mp4"
+ }
+]
