@@ -141,7 +141,7 @@ def o_big(t, c):
     p = eo(seg(t, 0, 1.0))
     r = 330 + 40 * p; d.ellipse((W / 2 - r, 620 - r, W / 2 + r, 620 + r), outline=(30, 56, 94), width=6)
     d.arc((W / 2 - r, 620 - r, W / 2 + r, 620 + r), -90, -90 + c.get('arc_deg', 360) * p, fill=GOLD, width=10)
-    put(im, timg(c['big_txt'], font('Black', 360), GOLD, 1000), W / 2, 620, scale=1.12 - .12 * p)
+    put(im, timg(c['big_txt'], font('Black', c.get('big_size', 360)), GOLD, 1000), W / 2, 620, scale=1.12 - .12 * p)
     put(im, timg(c['big_label'], font('ExtraBold', 60), IVO, 900), W / 2, 1040)
     d.rectangle((W / 2 - 150 * eo(seg(t, .6, 1.1)), 1110, W / 2 + 150 * eo(seg(t, .6, 1.1)), 1118), fill=GOLD)
     put(im, timg(c['q'], font('Black', 74), IVO, 920, lh=1.12), W / 2, 1330, alpha=seg(t, 1.3, 1.9), scale=1.06 - .06 * eo(seg(t, 1.3, 1.9)))
