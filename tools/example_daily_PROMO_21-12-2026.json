@@ -1,0 +1,130 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_MYTH",
+  "hold": 1.08,
+  "slow": 1.0,
+  "myth_lbl": "MYTH",
+  "real_lbl": "REALITY",
+  "myth": "A branch is a permanent way into Kinshasa.",
+  "reality": "Under OHADA law, a foreign company’s branch must be transferred into a local company within 2 years.",
+  "real_src": "OHADA Uniform Act on commercial companies, art. 120",
+  "clock_kicker": "DRC · CONGO-BRAZZAVILLE · OHADA",
+  "clock_title": "The clock of a branch",
+  "clk": [
+   [
+    "0",
+    "Branch created"
+   ],
+   [
+    "2 years",
+    "Transfer into a local company"
+   ],
+   [
+    "4 years",
+    "Maximum, with the waiver"
+   ]
+  ],
+  "clock_line": "A waiver from the Minister of Commerce adds 2 years, once.",
+  "clock_src": "Sources: Deloitte Société d’Avocats, 05/02/2025 · Legavox, 10/12/2013",
+  "steps_title": "Before the deadline: 3 steps",
+  "steps": [
+   [
+    "Note the date",
+    "Registration: the 2 years run from the branch’s creation"
+   ],
+   [
+    "Subsidiary or waiver",
+    "Choose before the deadline, not after"
+   ],
+   [
+    "Prepare the transfer",
+    "Assets, contracts and staff, with the tax cost assessed first"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "CREATE",
+  "cta_line": "Free 15 min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/out/SmartLawyer_PROMO_Branch-Two-Years_EN_21-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_MYTH",
+  "hold": 1.08,
+  "slow": 1.0,
+  "myth_lbl": "IDÉE REÇUE",
+  "real_lbl": "RÉALITÉ",
+  "myth": "Une succursale, c’est une entrée permanente à Kinshasa.",
+  "reality": "En droit OHADA, la succursale d’une société étrangère doit être apportée à une société locale dans les 2 ans.",
+  "real_src": "Acte uniforme OHADA sur les sociétés commerciales, art. 120",
+  "clock_kicker": "RDC · CONGO-BRAZZAVILLE · OHADA",
+  "clock_title": "L’horloge d’une succursale",
+  "clk": [
+   [
+    "0",
+    "Création de la succursale"
+   ],
+   [
+    "2 ans",
+    "Apport à une société locale"
+   ],
+   [
+    "4 ans",
+    "Maximum, avec la dispense"
+   ]
+  ],
+  "clock_line": "Une dispense du ministre du Commerce ajoute 2 ans, une seule fois.",
+  "clock_src": "Sources : Deloitte Société d’Avocats, 05/02/2025 · Legavox, 10/12/2013",
+  "steps_title": "Avant l’échéance : 3 étapes",
+  "steps": [
+   [
+    "Notez la date",
+    "Immatriculation : les 2 ans courent dès la création"
+   ],
+   [
+    "Filiale ou dispense",
+    "Choisissez avant l’échéance, pas après"
+   ],
+   [
+    "Préparez l’apport",
+    "Actifs, contrats et salariés, en chiffrant d’abord le coût fiscal"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group (terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "CRÉER",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/out/SmartLawyer_PROMO_Succursale-Deux-Ans_FR_21-12-2026_hugo.mp4"
+ }
+]

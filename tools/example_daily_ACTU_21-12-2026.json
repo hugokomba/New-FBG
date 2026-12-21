@@ -1,0 +1,141 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_Q",
+  "hold": 1.15,
+  "slow": 1.0,
+  "kicker": "DRC · ENERGY · 105TH COUNCIL OF MINISTERS",
+  "q": "60 days to make DRC power attractive. What do you do meanwhile?",
+  "eq": [
+   [
+    "18/12/2026",
+    "w"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "60 DAYS",
+    "r"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "AN INCENTIVE PACKAGE",
+    "g"
+   ]
+  ],
+  "date": "NOT ADOPTED YET",
+  "council_kicker": "On 18 December, the President gave the government",
+  "council_date": "60 DAYS",
+  "council_line": "to propose incentives for power investors",
+  "src": "Sources: actualite.cd · Bénin Web TV, 20/12/2026",
+  "check_chip": "WHAT WE DO",
+  "decisions": [
+   [
+    "Build on the law in force",
+    "Since Law 14/011 of 17/06/2014, SNEL no longer holds a monopoly: private producers can invest.",
+    "Smart Lawyer checks which title your project needs, and from whom."
+   ],
+   [
+    "Document your project now",
+    "The Chamber of Mines, the FEC energy commission, SNEL and the regulator are to be consulted.",
+    "First Business Group follows the consultation on the ground."
+   ],
+   [
+    "Run two models, not one",
+    "On the list: tax and customs incentives, contract security, predictable tariffs, power–mining partnerships.",
+    "Model with and without incentives. Never bank on an unpublished text."
+   ]
+  ],
+  "still_kicker": "STILL OPEN",
+  "still": [
+   "Which incentives will be adopted",
+   "When the text will be published",
+   "How they will apply"
+  ],
+  "cta_pre": "A power or mining project? Comment",
+  "cta_kw": "ENERGY",
+  "cta_line": "for a free 15 min call",
+  "subs": {
+   "open": "60 jours pour rendre l’électricité attractive en RDC. Que faire d’ici là ? Rien n’est encore adopté.",
+   "council": "Le 18 décembre, le président a donné 60 jours au gouvernement pour proposer des incitations aux investisseurs de l’électricité.",
+   "dec1": "Partir de la loi en vigueur : depuis la loi 14/011 de 2014, la SNEL n’a plus le monopole.",
+   "dec2": "Documenter votre projet maintenant : Chambre des mines, FEC, SNEL et régulateur seront consultés.",
+   "dec3": "Deux modèles : avec et sans incitations. Jamais sur un texte non publié.",
+   "still": "Encore ouvert : quelles incitations, quand, comment elles s’appliqueront.",
+   "cta": "Un projet électrique ou minier ? Commentez ÉNERGIE pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/out/SmartLawyer_Power-60-Days_EN_21-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_Q",
+  "hold": 1.15,
+  "slow": 1.0,
+  "kicker": "RDC · ÉNERGIE · 105e CONSEIL DES MINISTRES",
+  "q": "60 jours pour rendre l’électricité attractive. Que faire d’ici là ?",
+  "eq": [
+   [
+    "18/12/2026",
+    "w"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "60 JOURS",
+    "r"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "UN PAQUET D’INCITATIONS",
+    "g"
+   ]
+  ],
+  "date": "PAS ENCORE ADOPTÉ",
+  "council_kicker": "Le 18 décembre, le président a donné au gouvernement",
+  "council_date": "60 JOURS",
+  "council_line": "pour proposer des incitations aux investisseurs de l’électricité",
+  "src": "Sources : actualite.cd · Bénin Web TV, 20/12/2026",
+  "check_chip": "CE QUE NOUS FAISONS",
+  "decisions": [
+   [
+    "Partir de la loi en vigueur",
+    "Depuis la loi n° 14/011 du 17/06/2014, la SNEL n’a plus le monopole : le privé peut investir.",
+    "Smart Lawyer vérifie quel titre exige votre projet, et auprès de qui."
+   ],
+   [
+    "Documenter votre projet maintenant",
+    "Chambre des mines, commission énergie de la FEC, SNEL et régulateur seront consultés.",
+    "First Business Group suit la concertation sur le terrain."
+   ],
+   [
+    "Deux modèles, pas un",
+    "Au programme : fiscalité, douane, sécurité des contrats, tarifs prévisibles, partenariats électricité–mines.",
+    "Calculer avec et sans incitations. Jamais sur un texte non publié."
+   ]
+  ],
+  "still_kicker": "ENCORE OUVERT",
+  "still": [
+   "Quelles incitations seront adoptées",
+   "Quand le texte sera publié",
+   "Comment chaque mesure s’appliquera"
+  ],
+  "cta_pre": "Un projet électrique ou minier ? Commentez",
+  "cta_kw": "ÉNERGIE",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/out/SmartLawyer_Electricite-60-Jours_FR_21-12-2026_hugo.mp4"
+ }
+]

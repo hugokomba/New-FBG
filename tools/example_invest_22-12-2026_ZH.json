@@ -1,0 +1,88 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "刚果（金） · 市场准入 · 我们的方法",
+  "big_txt": "30/10",
+  "arc_deg": 360,
+  "big_size": 270,
+  "big_label": "阿联酋–刚果（金）CEPA生效",
+  "q": "在刚果（金）快速决策，从您登机之前就开始。",
+  "date": "30/10/2026",
+  "date_what": "阿联酋–刚果（金）贸易协定（CEPA）：已生效",
+  "ctx1": "它降低关税。",
+  "ctx2": "它不会替您设立当地实体，也不会替您取得许可。",
+  "ctx_src": "来源：Khaleej Times · Gulf Today，2026年10月30日",
+  "steps_title": "我们的方法",
+  "steps": [
+   [
+    "谁来决定，按什么顺序",
+    "每个主管部门、每个步骤，以及进入下一步之前必须备齐的材料"
+   ],
+   [
+    "抵达之前备齐文件",
+    "文件已认证并翻译，签字人已确定，在您抵达之前完成"
+   ],
+   [
+    "每周一份进度说明",
+    "Smart Lawyer负责法律文件，First Business Group实地跟进每个窗口：已完成、进行中、不确定"
+   ]
+  ],
+  "gain_line": "我们跟踪时间，但从不承诺时间。",
+  "gain": [
+   "已知的流程",
+   "明智的决策",
+   "中途没有意外"
+  ],
+  "bg": "dots",
+  "scenes": [
+   [
+    "big_open",
+    4.4
+   ],
+   [
+    "ctx_card",
+    5.0
+   ],
+   [
+    "steps_outline",
+    8.8
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_fade",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.97,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/out/wechat/SmartLawyer_INVEST_Speed-You-Can-Check_ZH_22-12-2026_hugo.mp4"
+ }
+]

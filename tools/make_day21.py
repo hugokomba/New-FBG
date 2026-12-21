@@ -25,8 +25,11 @@ def y_clock(t, c):
     q = eo(seg(t, 1.6, 2.6))                                          # +2 years, dashed gold
     if q > 0:
         xx = xm
-        while xx < xm + (x1 - xm) * q:
-            d.rounded_rectangle((xx + 6, y - 18, min(xx + 46, xm + (x1 - xm) * q), y + 18), 10, fill=GOLD); xx += 56
+        end = xm + (x1 - xm) * q
+        while xx + 6 < end:
+            e2 = min(xx + 46, end)
+            if e2 - (xx + 6) >= 4: d.rounded_rectangle((xx + 6, y - 18, e2, y + 18), min(10, (e2 - xx - 6) / 2), fill=GOLD)
+            xx += 56
     for i, (x, top, bot, col, t0) in enumerate([(x0, c['clk'][0][0], c['clk'][0][1], NAVY, .2),
                                                  (xm, c['clk'][1][0], c['clk'][1][1], NAVY, 1.3),
                                                  (x1, c['clk'][2][0], c['clk'][2][1], RED, 2.5)]):
