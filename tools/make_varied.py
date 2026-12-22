@@ -546,7 +546,7 @@ def j_open(t, c):
     im = j_bg(c); d = ImageDraw.Draw(im)
     put(im, timg(c['dl_kicker'], font('Bold', 46), IVO, 920), W / 2, 330)
     z = 1.0 + .05 * math.sin(min(t, 3) * 2.2) * (1 - seg(t, 2.5, 3))
-    put(im, timg(c['dl_big'], font('Black', 340), GOLD, 1000), W / 2, 600, scale=z)
+    put(im, timg(c['dl_big'], font('Black', c.get('dl_size', 340)), GOLD, 1000), W / 2, 600, scale=z)
     put(im, timg(c['dl_unit'], font('Black', 80), GOLD, 900), W / 2, 820)
     put(im, timg(c['dl_text'], font('ExtraBold', 58), IVO, 900), W / 2, 1000, alpha=seg(t, .3, .7))
     # timeline 30 Jul -> +180 days, with today marker

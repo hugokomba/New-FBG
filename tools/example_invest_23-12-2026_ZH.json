@@ -1,0 +1,97 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "刚果（布） · 石油 · 本地成分",
+  "top_chip": "常见做法",
+  "top": "最低价中标。",
+  "top_note": "多数投标团队都从价格开始。",
+  "bot_chip": "刚果（布）《碳氢化合物法》",
+  "bot": "本地成分优先。",
+  "bot_note": "想承接石油项目？先看本地成分，而不是价格。",
+  "tgt_kicker": "2016年10月12日第28-2016号法律",
+  "tgt_big": "+10%",
+  "tgt_text": "刚果本地供应商享有优先权，即使其报价高出最多10%",
+  "tgt_note": "刚果籍员工同样享有优先。",
+  "tgt_src": "来源：联合国贸发会议，2017年5月 · 法国财政部，2021年4月29日",
+  "steps_title": "我们的方法",
+  "steps": [
+   [
+    "谁承担哪项义务",
+    "作业者、承包商、分包商还是供应商"
+   ],
+   [
+    "可以举证的本地成分计划",
+    "刚果员工招聘与培训、本地供应商、本国合作伙伴"
+   ],
+   [
+    "每次投标前重读法规",
+    "向主管部委核实现行实施文本：哪些已确定，哪些尚未确定"
+   ]
+  ],
+  "gain_line": "投标经得起本地成分审查。",
+  "gain": [
+   "义务一目了然",
+   "计划有据可查",
+   "中标后无意外"
+  ],
+  "bg": "tri",
+  "scenes": [
+   [
+    "split_open",
+    4.4
+   ],
+   [
+    "ctx_big",
+    4.6
+   ],
+   [
+    "step1",
+    2.9
+   ],
+   [
+    "step2",
+    2.9
+   ],
+   [
+    "step3",
+    3.1
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_zoom",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.97,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/44ba82cd-b5d8-5c98-8ba2-ae08f31e9095/scratchpad/out/wechat/SmartLawyer_INVEST_Congo-Oil-Local-Content_ZH_23-12-2026_hugo.mp4"
+ }
+]

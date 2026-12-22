@@ -32,7 +32,7 @@ def b_open(t, c):
     d.ellipse((cx - r, cy - r, cx + r, cy + r), outline=(40, 62, 96), width=10)
     p = eo(seg(t, 0, 1.4))
     d.arc((cx - r, cy - r, cx + r, cy + r), -90, -90 + 360 * p, fill=RED, width=14)
-    put(im, timg(c['big'], font('Black', 300), WHITE, 1000), cx, cy - 20, scale=1.08 - .08 * eo(seg(t, 0, .6)))   # frame 1
+    put(im, timg(c['big'], font('Black', c.get('big_size', 300)), WHITE, 1000), cx, cy - 20, scale=1.08 - .08 * eo(seg(t, 0, .6)))   # frame 1
     put(im, timg(c['big_label'], font('ExtraBold', 44), GOLD, 560), cx, cy + 170)
     put(im, timg(c['head1'], font('Black', 74), WHITE, 940, lh=1.1), W / 2, 1150, alpha=seg(t, .5, 1.0))
     h = eo(seg(t, 1.8, 2.3))
