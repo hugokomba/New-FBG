@@ -1,0 +1,154 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_LAW",
+  "hold": 1.08,
+  "slow": 1.0,
+  "pain": "April 2027: your clients pay cashless. Is your payment app licensed?",
+  "doc_head": "DRC · BCC · SUMMARY",
+  "doc_lines": [
+   [
+    "From 09/04/2027:",
+    true
+   ],
+   [
+    "no cash FX payments for goods and services.",
+    false
+   ],
+   [
+    "Still allowed:",
+    true
+   ],
+   [
+    "transfer, card, terminal, mobile money.",
+    false
+   ]
+  ],
+  "wrong": "The right licence?",
+  "src": "Sources: actualite.cd, 29/11/2026 · Capmad, 16/11/2026",
+  "cmp_title": "Where dollar payments go",
+  "cmp": [
+   [
+    "Cash dollars",
+    "Ends on 09/04/2027"
+   ],
+   [
+    "Card · mobile money",
+    "Stays allowed"
+   ]
+  ],
+  "cmp_note": "Your activity decides your BCC category.",
+  "steps_title": "Three steps, in order",
+  "tab": "STEP",
+  "steps": [
+   [
+    "Your exact activity",
+    "What your solution really does with money, in writing"
+   ],
+   [
+    "The right BCC category",
+    "Matched to that activity before anything is filed"
+   ],
+   [
+    "A complete file",
+    "Built in full and followed with the Central Bank"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "BCC",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/44ba82cd-b5d8-5c98-8ba2-ae08f31e9095/scratchpad/out/SmartLawyer_PROMO_Payment-Licence-2027_EN_22-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_LAW",
+  "hold": 1.08,
+  "slow": 1.0,
+  "pain": "Avril 2027 : vos clients paieront sans cash. Votre solution est-elle agréée ?",
+  "doc_head": "RDC · BCC · RÉSUMÉ",
+  "doc_lines": [
+   [
+    "Dès le 09/04/2027 :",
+    true
+   ],
+   [
+    "plus de paiement en espèces en devises (biens, services).",
+    false
+   ],
+   [
+    "Reste permis :",
+    true
+   ],
+   [
+    "virement, carte, terminal, mobile money.",
+    false
+   ]
+  ],
+  "wrong": "Le bon agrément ?",
+  "src": "Sources : actualite.cd, 29/11/2026 · Capmad, 16/11/2026",
+  "cmp_title": "Où vont les paiements en dollars",
+  "cmp": [
+   [
+    "Dollars cash",
+    "Fin le 09/04/2027"
+   ],
+   [
+    "Carte · mobile money",
+    "Reste permis"
+   ]
+  ],
+  "cmp_note": "Votre activité décide de votre catégorie BCC.",
+  "steps_title": "Trois étapes, dans l’ordre",
+  "tab": "ÉTAPE",
+  "steps": [
+   [
+    "Votre activité exacte",
+    "Ce que votre solution fait réellement avec l’argent, par écrit"
+   ],
+   [
+    "La bonne catégorie BCC",
+    "Rattachée à cette activité avant tout dépôt"
+   ],
+   [
+    "Un dossier complet",
+    "Monté en entier et suivi auprès de la Banque centrale"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique) + First Business Group (sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "BCC",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/44ba82cd-b5d8-5c98-8ba2-ae08f31e9095/scratchpad/out/SmartLawyer_PROMO_Agrement-Paiement-2027_FR_22-12-2026_hugo.mp4"
+ }
+]

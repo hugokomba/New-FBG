@@ -1,0 +1,52 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_BIG",
+  "hold": 1.05,
+  "slow": 1.0,
+  "kicker": "刚果（金） · 银行 · 刚果中央银行",
+  "big": "09/04",
+  "big_size": 220,
+  "big_label": "2027",
+  "head1": "自2027年4月9日起，美元现金将不能再用于购物付款。",
+  "head2": "您的工资发放准备好了吗？",
+  "dec_kicker": "刚果中央银行 · 货币政策委员会",
+  "dec_date": "09/04/2027",
+  "dec_what": "商品和服务不再用外币现金支付。",
+  "dec_note": "外币钞票进口：仅限刚果中央银行。",
+  "src": "来源：actualite.cd，2026年11月29日 · Capmad，2026年11月16日",
+  "rule_kicker": "仍然允许",
+  "rule_words": [
+   "刚果法郎现金",
+   "美元转账、刷卡、移动支付",
+   "美元账户"
+  ],
+  "rule_note": "只有外币现金支付被取消。",
+  "clock_title": "刚果中央银行实施文本",
+  "clock_mid": "尚未公布",
+  "clock_start": "日期未知",
+  "clock_end": "09/04/2027",
+  "clock_note": "门槛和处罚：尚未公布。",
+  "checks_title": "我们按顺序核查",
+  "checks": [
+   [
+    "每一笔美元现金支付",
+    "工资、房租、供应商、现场现金"
+   ],
+   [
+    "合同中的支付方式",
+    "转账、刷卡或移动支付，写入合同"
+   ],
+   [
+    "刚果中央银行文本",
+    "持续跟进，直至门槛和处罚公布"
+   ]
+  ],
+  "cta_pre": "请评论",
+  "cta_kw": "CASH",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/44ba82cd-b5d8-5c98-8ba2-ae08f31e9095/scratchpad/out/wechat/SmartLawyer_Cash-Dollars-End_ZH_22-12-2026_hugo.mp4"
+ }
+]

@@ -1,0 +1,110 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_BIG",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "DRC · BANKING · CENTRAL BANK OF CONGO",
+  "big": "09/04",
+  "big_size": 220,
+  "big_label": "2027",
+  "head1": "From 9 April 2027, cash dollars won’t pay for your purchases.",
+  "head2": "Is your payroll ready?",
+  "dec_kicker": "BCC · MONETARY POLICY COMMITTEE",
+  "dec_date": "09/04/2027",
+  "dec_what": "No more cash payments in foreign currency for goods and services.",
+  "dec_note": "Importing foreign banknotes: reserved to the BCC.",
+  "src": "Sources: actualite.cd, 29/11/2026 · Capmad, 16/11/2026",
+  "rule_kicker": "WHAT STAYS ALLOWED",
+  "rule_words": [
+   "Cash in francs",
+   "Dollars by transfer, card, mobile money",
+   "Dollar accounts"
+  ],
+  "rule_note": "Only cash payments in foreign currency end.",
+  "clock_title": "The BCC implementing text",
+  "clock_mid": "NOT PUBLISHED",
+  "clock_start": "Date unknown",
+  "clock_end": "09/04/2027",
+  "clock_note": "Thresholds and penalties: not published yet.",
+  "checks_title": "What we check, in order",
+  "checks": [
+   [
+    "Every cash-dollar payment",
+    "Payroll, rent, suppliers, field cash"
+   ],
+   [
+    "Payment method in contracts",
+    "Transfer, card or mobile money, in writing"
+   ],
+   [
+    "The BCC text",
+    "Followed until thresholds and penalties are out"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "CASH",
+  "cta_line": "for a free 15-min call",
+  "subs": {
+   "open": "Dès le 9 avril 2027, le dollar cash ne paiera plus vos achats. Votre paie est-elle prête ?",
+   "decision": "Plus de paiement en espèces en devises pour les biens et services. Importation de billets : réservée à la BCC.",
+   "rule": "Reste permis : le cash en francs, les dollars par virement, carte, mobile money, et vos comptes en dollars.",
+   "clock": "Le texte d’application de la BCC : seuils et sanctions pas encore publiés.",
+   "checks": "Dans l’ordre : chaque paiement en dollars cash, le moyen de paiement dans les contrats, le texte de la BCC.",
+   "cta": "Commentez CASH pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/44ba82cd-b5d8-5c98-8ba2-ae08f31e9095/scratchpad/out/SmartLawyer_Cash-Dollars-End_EN_22-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_BIG",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "RDC · BANQUE · BANQUE CENTRALE DU CONGO",
+  "big": "09/04",
+  "big_size": 220,
+  "big_label": "2027",
+  "head1": "Dès le 9 avril 2027, le dollar cash ne paiera plus vos achats.",
+  "head2": "Votre paie est-elle prête ?",
+  "dec_kicker": "BCC · COMITÉ DE POLITIQUE MONÉTAIRE",
+  "dec_date": "09/04/2027",
+  "dec_what": "Plus de paiement en espèces en devises pour les biens et services.",
+  "dec_note": "Importation de billets étrangers : réservée à la BCC.",
+  "src": "Sources : actualite.cd, 29/11/2026 · Capmad, 16/11/2026",
+  "rule_kicker": "CE QUI RESTE PERMIS",
+  "rule_words": [
+   "Cash en francs",
+   "Dollars par virement, carte, mobile money",
+   "Comptes en USD"
+  ],
+  "rule_note": "Seul le paiement en espèces en devises s’arrête.",
+  "clock_title": "Le texte d’application de la BCC",
+  "clock_mid": "PAS PUBLIÉ",
+  "clock_start": "Date inconnue",
+  "clock_end": "09/04/2027",
+  "clock_note": "Seuils et sanctions : pas encore publiés.",
+  "checks_title": "Ce que nous vérifions, dans l’ordre",
+  "checks": [
+   [
+    "Chaque paiement en dollars cash",
+    "Paie, loyers, fournisseurs, caisse terrain"
+   ],
+   [
+    "Le paiement au contrat",
+    "Virement, carte ou mobile money, par écrit"
+   ],
+   [
+    "Le texte de la BCC",
+    "Suivi jusqu’à la publication des seuils et sanctions"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "CASH",
+  "cta_line": "pour un appel gratuit de 15 min",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/44ba82cd-b5d8-5c98-8ba2-ae08f31e9095/scratchpad/out/SmartLawyer_Fin-Cash-Devises_FR_22-12-2026_hugo.mp4"
+ }
+]
