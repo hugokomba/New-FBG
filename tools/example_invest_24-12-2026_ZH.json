@@ -1,0 +1,87 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "tag": "刚果（金） · 铜钴 · 出口",
+  "q": "如果一项规定在公布之前就扣住了您的货物，怎么办？",
+  "q_sub": "本月在上加丹加省就发生了。",
+  "date": "10/12/2026",
+  "date_what": "上加丹加省海关通知",
+  "ctx1": "45家铜钴企业的出口因燃料使用问题被扣留。未说明具体细节。",
+  "ctx2": "截至2026年12月22日，至少8家已获放行。",
+  "ctx_src": "来源：MiningMX、IndexBox，2026年12月22日",
+  "steps_title": "我们的方法",
+  "steps": [
+   [
+    "书面取得该措施",
+    "哪个部门、哪一天、什么文号"
+   ],
+   [
+    "提前备好所针对的材料",
+    "此例：燃料采购与燃料消耗逐项核对"
+   ],
+   [
+    "重读受影响的合同",
+    "包销、延误罚金、不可抗力条款"
+   ]
+  ],
+  "gain_line": "在下一批货物发运之前，您就清楚该措施、其范围和您的风险敞口。",
+  "gain": [
+   "措施有书面依据",
+   "材料已备齐",
+   "风险敞口清楚"
+  ],
+  "bg": "dots",
+  "scenes": [
+   [
+    "q_open",
+    4.2
+   ],
+   [
+    "ctx_card",
+    5.4
+   ],
+   [
+    "steps_list",
+    8.6
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.92,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e640bfcf-9b15-5e4e-a76d-5cbcde184376/scratchpad/out/wechat/SmartLawyer_INVEST_No-Published-Text_ZH_24-12-2026_hugo.mp4"
+ }
+]
