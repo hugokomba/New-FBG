@@ -1,0 +1,118 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_ROUTE",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "DRC · MINING · SUBCONTRACTING",
+  "headline": "One decision, 22 subcontracts to end",
+  "pin_a": "Regulator (ARSP)",
+  "pin_b": "MMG Kinsevere mine",
+  "big": "22",
+  "big_label": "subcontractors found ineligible",
+  "date_chip": "21/12/2026",
+  "notice_head": "ARSP · DECISION No. 044/ARSP/DG/2026",
+  "notice_rows": [
+   [
+    "No new contracts, no renewals, no extensions",
+    false
+   ],
+   [
+    "Current contracts: terminated",
+    true
+   ],
+   [
+    "Removed from the supplier file until they regularise",
+    false
+   ],
+   [
+    "Corrective plan: 30 days from notification",
+    true
+   ]
+  ],
+  "stamp": "ENDED",
+  "notice_src": "Sources: ARSP, 21/12/2026 · actualite.cd, 22/12/2026",
+  "kut_title": "Known · Unknown · To do",
+  "kut": [
+   [
+    "KNOWN",
+    "30 days for a corrective plan, then a follow-up inspection"
+   ],
+   [
+    "UNKNOWN",
+    "The legal article relied on, and any penalty"
+   ],
+   [
+    "TO DO",
+    "Mines: check each subcontractor’s ARSP status. Suppliers: file up to date"
+   ]
+  ],
+  "cta_pre": "Mine or supplier? Comment",
+  "cta_kw": "ARSP",
+  "cta_line": "for a free 15 min call",
+  "subs": {
+   "open": "Une décision, 22 contrats de sous-traitance à rompre : décision de l’ARSP du 21/12/2026.",
+   "notice": "Plus de nouveau contrat ni de renouvellement, contrats en cours résiliés, plan correctif sous 30 jours.",
+   "kut": "Sûr : 30 jours, puis une inspection. Inconnu : l’article et les sanctions. À faire : vérifier chaque sous-traitant.",
+   "cta": "Mine ou fournisseur ? Commentez ARSP pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e640bfcf-9b15-5e4e-a76d-5cbcde184376/scratchpad/out/SmartLawyer_ARSP-22-Subcontracts_EN_23-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_ROUTE",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "RDC · MINES · SOUS-TRAITANCE",
+  "headline": "Une décision, 22 sous-traitants écartés",
+  "pin_a": "Régulateur (ARSP)",
+  "pin_b": "Mine MMG Kinsevere",
+  "big": "22",
+  "big_label": "sous-traitants jugés non éligibles",
+  "date_chip": "21/12/2026",
+  "notice_head": "ARSP · DÉCISION N° 044/ARSP/DG/2026",
+  "notice_rows": [
+   [
+    "Plus de nouveau contrat, ni renouvellement, ni prorogation",
+    false
+   ],
+   [
+    "Contrats en cours : résiliés",
+    true
+   ],
+   [
+    "Retirés du fichier jusqu’à leur régularisation",
+    false
+   ],
+   [
+    "Plan correctif : 30 jours après notification",
+    true
+   ]
+  ],
+  "stamp": "RÉSILIÉ",
+  "notice_src": "Sources : ARSP, 21/12/2026 · actualite.cd, 22/12/2026",
+  "kut_title": "Sûr · Inconnu · À faire",
+  "kut": [
+   [
+    "SÛR",
+    "30 jours pour un plan correctif, puis une inspection de suivi"
+   ],
+   [
+    "INCONNU",
+    "L’article de loi visé, et d’éventuelles sanctions"
+   ],
+   [
+    "À FAIRE",
+    "Mines : vérifier le statut ARSP de chaque sous-traitant. Fournisseurs : dossier à jour"
+   ]
+  ],
+  "cta_pre": "Mine ou fournisseur ? Commentez",
+  "cta_kw": "ARSP",
+  "cta_line": "pour un appel gratuit de 15 min",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e640bfcf-9b15-5e4e-a76d-5cbcde184376/scratchpad/out/SmartLawyer_ARSP-22-Sous-Traitants_FR_23-12-2026_hugo.mp4"
+ }
+]

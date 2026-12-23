@@ -1,0 +1,202 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHO READS YOUR FILE",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "FIRST REFLEX",
+  "real_chip": "FIRST QUESTION",
+  "tag": "DRC · INVESTMENT CODE · ILLUSTRATIVE SCENARIO",
+  "myth": "“Let’s get ANAPI approval.”",
+  "reality": "Which law applies to the project?",
+  "myth_src": "Illustrative scenario: a foreign infrastructure or energy group arrives in Kinshasa.",
+  "tgt_kicker": "LAW 004/2002 · ARTICLE 3",
+  "tgt_big": "5",
+  "tgt_text": "sectors outside the 2002 Investment Code: mining, hydrocarbons, banking, insurance, trade",
+  "tgt_note": "They have their own laws. A copy of the file still goes to ANAPI.",
+  "tgt_src": "Sources: Leganet, Law 004/2002 · Aceris Law",
+  "steps_title": "Our method, in order",
+  "steps": [
+   [
+    "Which law governs the project",
+    "Established before anything is filed"
+   ],
+   [
+    "If the Code applies: the ANAPI file",
+    "One-stop shop, prepared before capital is committed"
+   ],
+   [
+    "After approval: obligations followed",
+    "Arts. 34 and 36: if approval is withdrawn, exempted taxes fall due, with penalties"
+   ]
+  ],
+  "cost_title": "WHAT REMAINS OPEN",
+  "costs": [
+   "A revision of the Code was launched in November 2025",
+   "No revised text published, as far as we have found",
+   "We work from the text in force"
+  ],
+  "cost_src": "Sources: AllAfrica, 14/11/2025 · Orishas Finance, 18/11/2025",
+  "gain_line": "Hugo Komba has served on the State side.",
+  "gain": [
+   "Smart Lawyer · legal",
+   "FBG · on the ground",
+   "No privileged access"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "myth_open",
+    4.8
+   ],
+   [
+    "ctx_big",
+    5.2
+   ],
+   [
+    "steps_frise",
+    9.0
+   ],
+   [
+    "ctx_cards",
+    4.6
+   ],
+   [
+    "gain_center",
+    4.4
+   ],
+   [
+    "core_zoom",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.1,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e640bfcf-9b15-5e4e-a76d-5cbcde184376/scratchpad/out/SmartLawyer_PREUVE_Investment-Code-Which-Law_EN_23-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "QUI LIT VOTRE DOSSIER",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "PREMIER RÉFLEXE",
+  "real_chip": "PREMIÈRE QUESTION",
+  "tag": "RDC · ANAPI · SCÉNARIO ILLUSTRATIF",
+  "myth": "« Demandons l’agrément ANAPI. »",
+  "reality": "Quelle loi s’applique au projet ?",
+  "myth_src": "Scénario illustratif : un groupe étranger d’infrastructures ou d’énergie arrive à Kinshasa.",
+  "tgt_kicker": "LOI 004/2002 · ARTICLE 3",
+  "tgt_big": "5",
+  "tgt_text": "secteurs hors du Code de 2002 : mines, hydrocarbures, banques, assurances, commerce",
+  "tgt_note": "Ils ont leurs propres lois. Une copie du dossier va quand même à l’ANAPI.",
+  "tgt_src": "Sources : Leganet, loi 004/2002 · Aceris Law",
+  "steps_title": "Notre méthode, dans l’ordre",
+  "steps": [
+   [
+    "Quelle loi régit le projet",
+    "Établi avant tout dépôt"
+   ],
+   [
+    "Si le Code s’applique : le dossier ANAPI",
+    "Guichet unique, préparé avant d’engager le capital"
+   ],
+   [
+    "Après l’agrément : obligations suivies",
+    "Art. 34 et 36 : en cas de retrait, les impôts exonérés deviennent exigibles, avec pénalités"
+   ]
+  ],
+  "cost_title": "CE QUI RESTE INCERTAIN",
+  "costs": [
+   "Une révision du Code a été lancée en novembre 2025",
+   "Aucun texte révisé publié, à notre connaissance",
+   "Nous travaillons sur le texte en vigueur"
+  ],
+  "cost_src": "Sources : AllAfrica, 14/11/2025 · Orishas Finance, 18/11/2025",
+  "gain_line": "Hugo Komba a servi du côté de l’État.",
+  "gain": [
+   "Smart Lawyer · juridique",
+   "FBG · terrain",
+   "Aucun accès privilégié"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "myth_open",
+    4.8
+   ],
+   [
+    "ctx_big",
+    5.2
+   ],
+   [
+    "steps_frise",
+    9.0
+   ],
+   [
+    "ctx_cards",
+    4.6
+   ],
+   [
+    "gain_center",
+    4.4
+   ],
+   [
+    "core_zoom",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.1,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e640bfcf-9b15-5e4e-a76d-5cbcde184376/scratchpad/out/SmartLawyer_PREUVE_Investment-Code-Which-Law_FR_23-12-2026_hugo.mp4"
+ }
+]

@@ -1,0 +1,57 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_ROUTE",
+  "hold": 0.95,
+  "slow": 1.0,
+  "kicker": "刚果（金） · 矿业 · 分包",
+  "headline": "一项决定，22份分包合同须终止",
+  "pin_a": "分包监管机构ARSP",
+  "pin_b": "Kinsevere矿",
+  "big": "22",
+  "big_label": "家分包商被认定不合格",
+  "date_chip": "21/12/2026",
+  "notice_head": "分包监管机构ARSP · 第044/ARSP/DG/2026号决定",
+  "notice_rows": [
+   [
+    "不得新签、续签或延长合同",
+    false
+   ],
+   [
+    "现有合同：终止",
+    true
+   ],
+   [
+    "在其合规之前从供应商名录中移除",
+    false
+   ],
+   [
+    "整改计划：自通知起30天内",
+    true
+   ]
+  ],
+  "stamp": "终止",
+  "notice_src": "来源：ARSP，2026年12月21日 · actualite.cd，2026年12月22日",
+  "kut_title": "已知 · 未知 · 应做",
+  "kut": [
+   [
+    "已知",
+    "30天内提交整改计划，随后进行跟踪检查"
+   ],
+   [
+    "未知",
+    "所依据的法律条款，以及可能的处罚"
+   ],
+   [
+    "应做",
+    "矿企：核查每家分包商的ARSP资格。供应商：及时更新资格材料"
+   ]
+  ],
+  "cta_pre": "矿企或供应商？请评论",
+  "cta_kw": "ARSP",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e640bfcf-9b15-5e4e-a76d-5cbcde184376/scratchpad/out/wechat/SmartLawyer_ARSP-22-Subcontracts_ZH_23-12-2026_hugo.mp4"
+ }
+]

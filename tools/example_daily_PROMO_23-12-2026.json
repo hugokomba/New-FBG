@@ -1,0 +1,112 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_SIGN",
+  "hold": 1.06,
+  "slow": 1.0,
+  "scene_time": "Monday, 8 a.m.",
+  "scene_what": "Your new sign goes up in Kinshasa.",
+  "sign_name": "YOUR NAME",
+  "pain1": "Your name is on the sign.",
+  "pain2": "Is it yours?",
+  "tiles": [
+   "SIGN",
+   "TRUCK",
+   "APP"
+  ],
+  "tiles_line": "The name is everywhere. The question: is it filed?",
+  "steps_title": "Three steps, in order",
+  "steps": [
+   [
+    "Search before you print",
+    "The name checked before anything is printed"
+   ],
+   [
+    "File in the DRC",
+    "Plus OAPI if you also sell in Brazzaville"
+   ],
+   [
+    "Watch and renew",
+    "Copies watched, renewal followed"
+   ]
+  ],
+  "warn_head": "WHERE KINSHASA AND BRAZZAVILLE DIFFER",
+  "warn_big": "The DRC is not in OAPI",
+  "warn_note": "Congo-Brazzaville is: one filing does not cover both banks.",
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "BRAND",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e640bfcf-9b15-5e4e-a76d-5cbcde184376/scratchpad/out/SmartLawyer_PROMO_Trademark-Sign_EN_23-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_SIGN",
+  "hold": 1.06,
+  "slow": 1.0,
+  "scene_time": "Lundi, 8 h",
+  "scene_what": "Votre nouvelle enseigne s’installe à Kinshasa.",
+  "sign_name": "VOTRE NOM",
+  "pain1": "Votre nom est sur l’enseigne.",
+  "pain2": "Est-il à vous ?",
+  "tiles": [
+   "ENSEIGNE",
+   "CAMION",
+   "APPLI"
+  ],
+  "tiles_line": "Le nom est partout. La question : est-il déposé ?",
+  "steps_title": "Trois étapes, dans l’ordre",
+  "steps": [
+   [
+    "Recherche d’abord",
+    "Le nom vérifié avant toute impression"
+   ],
+   [
+    "Dépôt en RDC",
+    "Et à l’OAPI si vous vendez aussi à Brazzaville"
+   ],
+   [
+    "Surveiller, renouveler",
+    "Copies surveillées, renouvellement suivi"
+   ]
+  ],
+  "warn_head": "LÀ OÙ KINSHASA ET BRAZZAVILLE DIFFÈRENT",
+  "warn_big": "La RDC n’est pas membre de l’OAPI",
+  "warn_note": "Le Congo-Brazzaville l’est : un seul dépôt ne couvre pas les deux rives.",
+  "team_title": "Smart Lawyer (juridique) + First Business Group (sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "MARQUE",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/e640bfcf-9b15-5e4e-a76d-5cbcde184376/scratchpad/out/SmartLawyer_PROMO_Marque-Enseigne_FR_23-12-2026_hugo.mp4"
+ }
+]
