@@ -130,10 +130,10 @@ def o_law(t, c):
 def o_map(t, c):
     im = BG(c); d = ImageDraw.Draw(im); mv.c_lab[:] = c['pins']
     mv.r_map(d, t, oy=0, a0=0., a1=1.4)
-    ti = timg(c['q'], font('Black', 100), IVO, 900, align='left', lh=1.08)
+    ti = timg(c['q'], font('Black', c.get('q_size', 100)), IVO, 900, align='left', lh=1.08)
     p = eo(seg(t, 0, .7))
-    put(im, ti, 90 + 80 * (1 - p), 1150, 'tl')
-    put(im, timg(c['q_sub'], font('SemiBold', 48), GOLD, 900, align='left'), 90, 1180 + ti.height, 'tl', alpha=seg(t, 1.4, 1.9))
+    put(im, ti, 90 + 80 * (1 - p), c.get('q_y', 1150), 'tl')
+    put(im, timg(c['q_sub'], font('SemiBold', 48), GOLD, 900, align='left'), 90, c.get('q_y', 1150) + 30 + ti.height, 'tl', alpha=seg(t, 1.4, 1.9))
     foot(im, c); return im
 
 def o_big(t, c):

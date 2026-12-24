@@ -1,0 +1,93 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "tag": "刚果（金） · 我们的方法 · 董事会决策",
+  "pins": [
+   "迪拜 · 多哈",
+   "金沙萨"
+  ],
+  "q_size": 84,
+  "q_y": 1110,
+  "q": "您的董事会周一开会。您的刚果（金）项目材料准备好了吗？",
+  "q_sub": "快速决策，始于一页清晰的说明。",
+  "tgt_kicker": "金沙萨 · 法律草案",
+  "tgt_big": "23/12/2026",
+  "tgt_text": "一项关于调解与仲裁的法律草案已获审定。",
+  "tgt_note": "尚无编号，也无时间表。董事会必须清楚哪些已经生效、哪些仍是草案。",
+  "tgt_src": "来源：actualite.cd，2026年12月23日 · Mediacongo，2026年12月22日",
+  "steps_title": "我们的方法",
+  "steps": [
+   [
+    "列出每项审批及签发部门",
+    "在董事会开会之前完成"
+   ],
+   [
+    "每个事实：两个来源，或标为待定",
+    "待定事项注明复核日期"
+   ],
+   [
+    "为董事会准备一页说明",
+    "已生效 · 草案 · 待定"
+   ]
+  ],
+  "gain_line": "您的董事会在投票之前就看清风险，而不是在投票之后。",
+  "gain": [
+   "风险可见",
+   "投票有据",
+   "没有意外"
+  ],
+  "bg": "tri",
+  "scenes": [
+   [
+    "map_open",
+    4.4
+   ],
+   [
+    "ctx_big",
+    5.0
+   ],
+   [
+    "steps_outline",
+    8.6
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_lines",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.92,
+  "slow": 1.0,
+  "out": "/tmp/v24/wechat/SmartLawyer_INVEST_Board-Ready-One-Page_ZH_25-12-2026_hugo.mp4"
+ }
+]
