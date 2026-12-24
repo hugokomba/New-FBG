@@ -1,0 +1,79 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_SPLIT",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "DRC · ARBITRATION & MEDIATION",
+  "top_chip": "DRAFT · 23/12/2026",
+  "top": "Kinshasa is drafting a mediation law.",
+  "top_note": "Validated by a Justice Ministry workshop. Not yet a law.",
+  "bot_chip": "IN FORCE · 15/03/2018",
+  "bot": "Your contracts are already covered.",
+  "bot_note": "OHADA acts on arbitration and mediation apply in the DRC.",
+  "fx_kicker": "BIBWA · 21–23/12/2026",
+  "fx_title": "What the draft plans",
+  "facts": [
+   "A national body, created by decree",
+   "Centres opened on declaration",
+   "Next: the Government, then Parliament"
+  ],
+  "fx_src": "Sources: actualite.cd, 23/12/2026 · Mediacongo, 22/12/2026",
+  "ex_text": "No number. No calendar.",
+  "ex_stamp": "NOT YET A LAW",
+  "dc_title": "Three points",
+  "docs": [
+   "OHADA: in force since 15/03/2018",
+   "Signed agreement: can be made enforceable",
+   "Re-read your dispute clause"
+  ],
+  "cta_pre": "Signed contracts in the DRC? Comment",
+  "cta_kw": "CLAUSE",
+  "cta_line": "for a free 15-min call",
+  "subs": {
+   "open": "Kinshasa écrit une loi sur la médiation. Vos contrats sont déjà couverts : les actes OHADA s’appliquent depuis 2018.",
+   "facts": "Un organe national, des centres sur déclaration ; ensuite le Gouvernement, puis le Parlement.",
+   "excl": "Ni numéro, ni calendrier : pas encore une loi.",
+   "docs": "OHADA en vigueur depuis le 15/03/2018 ; un accord de médiation signé peut être rendu exécutoire ; relisez votre clause.",
+   "cta": "Commentez CLAUSE pour un appel gratuit de 15 minutes."
+  },
+  "out": "/tmp/v24/SmartLawyer_Mediation-Draft-Law_EN_24-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_SPLIT",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "RDC · ARBITRAGE ET MÉDIATION",
+  "top_chip": "AVANT-PROJET · 23/12/2026",
+  "top": "Kinshasa écrit une loi sur la médiation.",
+  "top_note": "Validé par un atelier du ministère de la Justice. Pas encore une loi.",
+  "bot_chip": "EN VIGUEUR · 15/03/2018",
+  "bot": "Vos contrats sont déjà couverts.",
+  "bot_note": "Les actes OHADA sur l’arbitrage et la médiation s’appliquent en RDC.",
+  "fx_kicker": "BIBWA · 21–23/12/2026",
+  "fx_title": "Ce que prévoit le texte",
+  "facts": [
+   "Un organe national, créé par décret",
+   "Des centres ouverts sur déclaration",
+   "Ensuite : le Gouvernement, puis le Parlement"
+  ],
+  "fx_src": "Sources : actualite.cd, 23/12/2026 · Mediacongo, 22/12/2026",
+  "ex_text": "Ni numéro. Ni calendrier.",
+  "ex_stamp": "PAS ENCORE UNE LOI",
+  "dc_title": "Trois points",
+  "docs": [
+   "OHADA : en vigueur depuis le 15/03/2018",
+   "Accord signé : peut être rendu exécutoire",
+   "Relisez votre clause de litige"
+  ],
+  "cta_pre": "Contrats signés en RDC ? Commentez",
+  "cta_kw": "CLAUSE",
+  "cta_line": "pour un appel gratuit de 15 min",
+  "out": "/tmp/v24/SmartLawyer_Avant-Projet-Mediation_FR_24-12-2026_hugo.mp4"
+ }
+]

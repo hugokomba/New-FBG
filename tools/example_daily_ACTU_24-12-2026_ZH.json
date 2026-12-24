@@ -1,0 +1,37 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_SPLIT",
+  "hold": 0.95,
+  "slow": 1.0,
+  "kicker": "刚果（金） · 仲裁与调解",
+  "top_chip": "草案 · 23/12/2026",
+  "top": "金沙萨正在起草调解法。",
+  "top_note": "已由司法部研讨会审定，尚未成为法律。",
+  "bot_chip": "已生效 · 15/03/2018",
+  "bot": "您的合同已经受到保护。",
+  "bot_note": "OHADA仲裁与调解统一法已在刚果（金）适用。",
+  "fx_kicker": "比布瓦 · 2026年12月21日至23日",
+  "fx_title": "草案的主要内容",
+  "facts": [
+   "设立一个国家机构，由法令创建",
+   "调解中心经申报即可设立",
+   "下一步：政府通过后提交议会"
+  ],
+  "fx_src": "来源：actualite.cd，2026年12月23日 · Mediacongo，2026年12月22日",
+  "ex_text": "尚无编号，也无时间表。",
+  "ex_stamp": "尚未成为法律",
+  "dc_title": "三个要点",
+  "docs": [
+   "OHADA：自2018年3月15日起生效",
+   "签署的调解协议可以申请强制执行",
+   "重读您合同中的争议解决条款"
+  ],
+  "cta_pre": "在刚果（金）已签合同？请评论",
+  "cta_kw": "CLAUSE",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/v24/wechat/SmartLawyer_Mediation-Draft-Law_ZH_24-12-2026_hugo.mp4"
+ }
+]

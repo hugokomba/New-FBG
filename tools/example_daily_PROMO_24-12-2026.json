@@ -1,0 +1,125 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_ASK",
+  "hold": 1.06,
+  "slow": 1.0,
+  "q": "Selling to Dubai without a contract?",
+  "chat": [
+   [
+    "Price OK. Ship next week?",
+    false
+   ],
+   [
+    "Deal.",
+    true
+   ]
+  ],
+  "tag": "No contract",
+  "q_sub": "Check three things first.",
+  "law_kicker": "UAE–DRC CEPA",
+  "law_big": "In force since 30/10/2026",
+  "law_note": "Duties removed on most product lines",
+  "fig_big": "$3.5 bn",
+  "fig_label": "non-oil trade, 2025",
+  "fig_note": "Your buyer will ask for papers.",
+  "fig_src": "Sources: Khaleej Times · Gulf Today, 30/10/2026",
+  "check_title": "Before the first shipment",
+  "steps": [
+   [
+    "Your company in order",
+    "Trade register (RCCM) and tax number in Kinshasa"
+   ],
+   [
+    "Your product checked",
+    "Its exact line in the agreement"
+   ],
+   [
+    "A written contract",
+    "Price, delivery, payment by bank"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal) + First Business Group (on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "DUBAI",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/v24/SmartLawyer_PROMO_Dubai-Exporter_EN_24-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_ASK",
+  "hold": 1.06,
+  "slow": 1.0,
+  "q": "Vous vendez à Dubaï sans contrat ?",
+  "chat": [
+   [
+    "Prix OK. On expédie la semaine prochaine ?",
+    false
+   ],
+   [
+    "D’accord.",
+    true
+   ]
+  ],
+  "tag": "Aucun contrat",
+  "q_sub": "Vérifiez d’abord trois choses.",
+  "law_kicker": "CEPA ÉMIRATS–RDC",
+  "law_big": "En vigueur depuis le 30/10/2026",
+  "law_note": "Droits supprimés sur la plupart des lignes de produits",
+  "fig_big": "3,5 Md$",
+  "fig_size": 128,
+  "fig_label": "d’échanges hors pétrole en 2025",
+  "fig_note": "Votre acheteur vous demandera des papiers.",
+  "fig_src": "Sources : Khaleej Times · Gulf Today, 30/10/2026",
+  "check_title": "Avant la première expédition",
+  "steps": [
+   [
+    "Votre société en règle",
+    "RCCM et numéro d’impôt à Kinshasa"
+   ],
+   [
+    "Votre produit vérifié",
+    "Sa ligne exacte dans l’accord"
+   ],
+   [
+    "Un contrat écrit",
+    "Prix, livraison, paiement par banque"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique) + First Business Group (sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "DUBAI",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/v24/SmartLawyer_PROMO_Dubai-Exportateur_FR_24-12-2026_hugo.mp4"
+ }
+]
