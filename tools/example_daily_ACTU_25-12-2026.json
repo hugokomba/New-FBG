@@ -1,0 +1,129 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_LEASE",
+  "hold": 1.08,
+  "slow": 1.0,
+  "hook": "Your rented home was hit by the rains? Here is the law.",
+  "doc_head": "LAW No. 15/025 OF 31/12/2015 · SUMMARY",
+  "doc_lines": [
+   [
+    "The lease ends if the home is lost, or made uninhabitable by force majeure.",
+    true
+   ],
+   [
+    "Major repairs are the landlord’s.",
+    true
+   ],
+   [
+    "The deposit is returned at the end of the lease.",
+    true
+   ]
+  ],
+  "doc_src": "Law No. 15/025 of 31/12/2015, art. 11, 13, 18, 19 and 28",
+  "toll_pre": "First, our thoughts are with the families.",
+  "toll_big": "115 dead\n12 missing",
+  "toll_note": "Provisional toll, 24/12/2026, after the rains of 21 to 24 December",
+  "toll_src": "Sources: actualite.cd, 24/12/2026 · Mediacongo, 24/12/2026",
+  "pt_kicker": "WHAT THE LAW SAYS",
+  "points": [
+   [
+    "1",
+    "ART. 28",
+    "Home lost or uninhabitable: the lease ends.",
+    "Force majeure that made the home uninhabitable ends the lease."
+   ],
+   [
+    "2",
+    "ART. 11 & 13",
+    "Major repairs: the landlord.",
+    "Damage from wear or construction defects is not yours to repair. Inform the landlord."
+   ],
+   [
+    "3",
+    "ART. 18 & 19",
+    "Deposit: 3 months’ rent at most.",
+    "Returned when the lease ends, minus what you owe."
+   ]
+  ],
+  "dc_title": "Today",
+  "docs": [
+   "Dated photos",
+   "A written message to your landlord",
+   "Every rent receipt kept"
+  ],
+  "end_line": "Share this with a tenant you know.",
+  "end_note": "The law does not provide for a rent suspension.",
+  "subs": {
+   "open": "Votre maison louée a été touchée par les pluies ? Voici la loi n° 15/025 du 31/12/2015.",
+   "toll": "D’abord, nos pensées vont aux familles. Bilan provisoire au 24/12 : 115 morts, 12 disparus.",
+   "pt1": "Maison perdue ou rendue inhabitable par force majeure : le bail prend fin (art. 28).",
+   "pt2": "Grosses réparations : le bailleur. Usure et malfaçons ne sont pas à votre charge. Prévenez le bailleur.",
+   "pt3": "Garantie : trois mois de loyer au plus, rendue à la fin du bail, moins ce que vous devez.",
+   "docs": "Aujourd’hui : photos datées, un écrit au bailleur, tous vos reçus de loyer.",
+   "end": "Partagez à un proche locataire. La loi ne prévoit pas de suspension du loyer."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/13c6e77c-df82-5db9-b79d-c2ba9eaa3aeb/scratchpad/out/SmartLawyer_Rented-Home-Rains_EN_25-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_LEASE",
+  "hold": 1.08,
+  "slow": 1.0,
+  "hook": "Votre maison louée a été touchée par les pluies ? Voici la loi.",
+  "doc_head": "LOI N° 15/025 DU 31/12/2015 · RÉSUMÉ",
+  "doc_lines": [
+   [
+    "Le bail prend fin si la maison est perdue, ou rendue inhabitable par force majeure.",
+    true
+   ],
+   [
+    "Les grosses réparations sont à la charge du bailleur.",
+    true
+   ],
+   [
+    "La garantie est rendue à la fin du bail.",
+    true
+   ]
+  ],
+  "doc_src": "Loi n° 15/025 du 31/12/2015, art. 11, 13, 18, 19 et 28",
+  "toll_pre": "D’abord, nos pensées vont aux familles.",
+  "toll_big": "115 morts\n12 disparus",
+  "toll_note": "Bilan provisoire du 24/12/2026, après les pluies du 21 au 24 décembre",
+  "toll_src": "Sources : actualite.cd, 24/12/2026 · Mediacongo, 24/12/2026",
+  "pt_kicker": "CE QUE DIT LA LOI",
+  "points": [
+   [
+    "1",
+    "ART. 28",
+    "Maison perdue ou inhabitable : le bail prend fin.",
+    "La force majeure qui a rendu la maison inhabitable met fin au bail."
+   ],
+   [
+    "2",
+    "ART. 11 ET 13",
+    "Grosses réparations : le bailleur.",
+    "Les dégâts dus à l’usure ou aux malfaçons ne sont pas à votre charge. Prévenez le bailleur."
+   ],
+   [
+    "3",
+    "ART. 18 ET 19",
+    "Garantie : 3 mois de loyer au plus.",
+    "Rendue à la fin du bail, moins ce que vous devez."
+   ]
+  ],
+  "dc_title": "Aujourd’hui",
+  "docs": [
+   "Des photos datées",
+   "Un écrit au bailleur",
+   "Chaque reçu de loyer gardé"
+  ],
+  "end_line": "Partagez à un proche locataire.",
+  "end_note": "La loi ne prévoit pas de suspension du loyer.",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/13c6e77c-df82-5db9-b79d-c2ba9eaa3aeb/scratchpad/out/SmartLawyer_Maison-Louee-Pluies_FR_25-12-2026_hugo.mp4"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_PAPERS",
+  "hold": 1.06,
+  "slow": 1.0,
+  "top_chip": "WAITING",
+  "pain1": "A 2026 invoice still unpaid.",
+  "top_note": "Reminders by phone. Nothing in writing.",
+  "bot_chip": "IN WRITING",
+  "pain2": "A file with three papers.",
+  "bot_note": "Same OHADA law in Kinshasa and Brazzaville.",
+  "law_kicker": "OHADA · DEBT RECOVERY",
+  "law_big": "Revised in Kinshasa on 17/10/2023",
+  "law_note": "Uniform Act on simplified recovery procedures · OHADA, 16/11/2023 · L’Essentiel Droits africains des affaires, 01/12/2023",
+  "check_title": "Three papers",
+  "steps": [
+   [
+    "Signed contract or purchase order",
+    "What was agreed"
+   ],
+   [
+    "Delivery note signed by your client",
+    "What was delivered"
+   ],
+   [
+    "A dated formal demand",
+    "With proof of receipt"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "DEBT",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/13c6e77c-df82-5db9-b79d-c2ba9eaa3aeb/scratchpad/out/SmartLawyer_PROMO_Unpaid-Invoice-OHADA_EN_25-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_PAPERS",
+  "hold": 1.06,
+  "slow": 1.0,
+  "top_chip": "EN ATTENTE",
+  "pain1": "Une facture de 2026 toujours impayée.",
+  "top_note": "Des relances au téléphone. Rien par écrit.",
+  "bot_chip": "PAR ÉCRIT",
+  "pain2": "Un dossier de trois papiers.",
+  "bot_note": "Même droit OHADA à Kinshasa et à Brazzaville.",
+  "law_kicker": "OHADA · RECOUVREMENT",
+  "law_big": "Révisé à Kinshasa le 17/10/2023",
+  "law_note": "Acte uniforme sur les procédures simplifiées de recouvrement · OHADA, 16/11/2023 · L’Essentiel Droits africains des affaires, 01/12/2023",
+  "check_title": "Trois papiers",
+  "steps": [
+   [
+    "Contrat ou bon de commande signé",
+    "Ce qui a été convenu"
+   ],
+   [
+    "Bon de livraison signé par le client",
+    "Ce qui a été livré"
+   ],
+   [
+    "Une mise en demeure datée",
+    "Avec preuve de réception"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group\n(sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "DETTE",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/13c6e77c-df82-5db9-b79d-c2ba9eaa3aeb/scratchpad/out/SmartLawyer_PROMO_Facture-Impayee-OHADA_FR_25-12-2026_hugo.mp4"
+ }
+]

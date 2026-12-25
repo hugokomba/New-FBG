@@ -1,0 +1,89 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "tag": "刚果（金） · 我们的方法 · 合同",
+  "big_txt": "22",
+  "big_label": "家分包商被认定不合格",
+  "q": "您的合同在国外签署。它在刚果（金）站得住吗？",
+  "date": "21/12/2026",
+  "date_what": "分包监管机构ARSP第044号决定：卢阿拉巴省一座矿山须终止与22家不合格分包商的合同。",
+  "ctx1": "合同已经签署。",
+  "ctx2": "核查却在签约之后。",
+  "ctx_src": "来源：ARSP第044号决定，2026年12月21日 · actualite.cd，2026年12月22日",
+  "steps_title": "我们核查什么",
+  "steps_sub": "在合同最终确定之前",
+  "steps": [
+   [
+    "谁来签约",
+    "实际履约、已在商业登记处注册的当地公司"
+   ],
+   [
+    "每家分包商",
+    "在首张发票之前，确认其在分包监管机构ARSP的资格"
+   ],
+   [
+    "争议解决途径",
+    "OHADA仲裁与调解自2018年起适用：写明仲裁地和规则"
+   ]
+  ],
+  "gain_line": "您只签一次，所有核查都在签约之前完成。",
+  "gain": [
+   "签约主体正确",
+   "合作方合格",
+   "途径清晰"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "big_open",
+    4.4
+   ],
+   [
+    "ctx_card",
+    5.0
+   ],
+   [
+    "steps_cards",
+    8.6
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.92,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/13c6e77c-df82-5db9-b79d-c2ba9eaa3aeb/scratchpad/out/wechat/SmartLawyer_INVEST_Signed-Abroad-Three-Checks_ZH_26-12-2026_hugo.mp4"
+ }
+]
