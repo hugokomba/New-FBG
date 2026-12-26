@@ -1,0 +1,91 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "tag": "刚果（金）–安哥拉 · 我们的方法 · 控股公司",
+  "top_chip": "通常核查的",
+  "top": "资产本身。",
+  "top_note": "矿山、许可证、合同。",
+  "bot_chip": "我们首先核查的",
+  "bot": "资产之上的控股公司。",
+  "bot_note": "它适用的法律，它自己的规则。",
+  "tgt_kicker": "安哥拉 · 生效日期",
+  "tgt_big": "30/07/2026",
+  "tgt_text": "现有控股公司须在180天内合规。",
+  "tgt_note": "该规定针对控股公司，而非资产。",
+  "tgt_src": "来源：CMS，2026年8月6日 · PwC，2026年7月30日",
+  "steps_title": "我们的工作方法",
+  "steps": [
+   [
+    "每家控股公司适用哪部法律",
+    "刚果（金）和刚果（布）适用OHADA法律；安哥拉适用安哥拉法律，由我们的当地合作方协助。"
+   ],
+   [
+    "该法律对控股公司本身有何要求",
+    "在安哥拉：专属经营范围、资本市场监管机构、外部审计师。"
+   ],
+   [
+    "一份注明日期的计划：已确认／待确认",
+    "此处，180天的确切截止日仍待确认。"
+   ]
+  ],
+  "gain_line": "整个架构，一目了然。",
+  "gain": [
+   "法律逐一明确",
+   "规则逐条列出",
+   "待定事项注明日期"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "split_open",
+    4.8
+   ],
+   [
+    "ctx_big",
+    4.8
+   ],
+   [
+    "steps_frise",
+    8.8
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_zoom",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.92,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/d1f6871c-c0e8-592a-b61b-462a0a801511/scratchpad/out/wechat/SmartLawyer_INVEST_Holding-Before-Asset_ZH_27-12-2026_hugo.mp4"
+ }
+]
