@@ -1,0 +1,101 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_HOLD",
+  "hold": 1.08,
+  "slow": 1.0,
+  "kicker": "ANGOLA · HOLDING COMPANIES",
+  "big": "180",
+  "big_label": "DAYS",
+  "head1": "Your holding company in Angola has until late January.",
+  "head2": "DECREE 5/26",
+  "dec_kicker": "PRESIDENTIAL LEGISLATIVE DECREE No. 5/26 · IN FORCE SINCE",
+  "dec_date": "30/07/2026",
+  "dec_what": "Existing holding companies have 180 days to comply.",
+  "dec_note": "By our count: around late January 2027.",
+  "src": "Sources: CMS, 06/08/2026 · PwC, 30/07/2026 · Forbes África Lusófona, 22/08/2026",
+  "pt_kicker": "WHAT THE REGIME REQUIRES",
+  "points": [
+   [
+    "1",
+    "PURPOSE",
+    "Managing shareholdings, and nothing else.",
+    "An exclusive purpose for the holding company."
+   ],
+   [
+    "2",
+    "CMC",
+    "Registered with the Capital Markets Commission.",
+    "An external auditor and an annual inventory of holdings."
+   ],
+   [
+    "3",
+    "IF NOT",
+    "Fines up to 500 M Kz.",
+    "And a court can dissolve the company."
+   ]
+  ],
+  "end_line": "Is your holding covered?",
+  "end_note": "We check it with our local correspondent in Angola.",
+  "cta_pre": "Comment",
+  "cta_kw": "HOLDING",
+  "cta_line": "Free 15-min call",
+  "subs": {
+   "open": "Votre holding en Angola a jusqu’à fin janvier. Décret n.º 5/26, 180 jours.",
+   "decision": "En vigueur depuis le 30/07/2026 : 180 jours pour les holdings existantes. Selon notre calcul, vers fin janvier 2027.",
+   "pt1": "Un : la holding gère des participations, et rien d’autre.",
+   "pt2": "Deux : enregistrement à la Commission des marchés de capitaux (CMC), auditeur externe, inventaire annuel.",
+   "pt3": "Trois : sinon, amendes jusqu’à 500 millions de kwanzas, et dissolution judiciaire possible.",
+   "end": "Votre holding est-elle visée ? Nous le vérifions avec notre correspondant local en Angola.",
+   "cta": "Commentez HOLDING pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/d1f6871c-c0e8-592a-b61b-462a0a801511/scratchpad/out/SmartLawyer_Angola-Holding-180-Days_EN_26-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_HOLD",
+  "hold": 1.08,
+  "slow": 1.0,
+  "kicker": "ANGOLA · SOCIÉTÉS HOLDING",
+  "big": "180",
+  "big_label": "JOURS",
+  "head1": "Votre holding en Angola a jusqu’à fin janvier.",
+  "head2": "DÉCRET 5/26",
+  "dec_kicker": "DÉCRET LÉGISLATIF PRÉSIDENTIEL N.º 5/26 · EN VIGUEUR DEPUIS LE",
+  "dec_date": "30/07/2026",
+  "dec_what": "Les holdings existantes ont 180 jours pour se mettre en règle.",
+  "dec_note": "Selon notre calcul : vers fin janvier 2027.",
+  "src": "Sources : CMS, 06/08/2026 · PwC, 30/07/2026 · Forbes África Lusófona, 22/08/2026",
+  "pt_kicker": "CE QUE LE RÉGIME EXIGE",
+  "points": [
+   [
+    "1",
+    "OBJET",
+    "Gérer des participations, et rien d’autre.",
+    "Un objet exclusif pour la société holding."
+   ],
+   [
+    "2",
+    "CMC",
+    "Enregistrée à la Commission des marchés de capitaux.",
+    "Un auditeur externe et un inventaire annuel des participations."
+   ],
+   [
+    "3",
+    "SINON",
+    "Amendes jusqu’à 500 M Kz.",
+    "Et un juge peut dissoudre la société."
+   ]
+  ],
+  "end_line": "Votre holding est-elle visée ?",
+  "end_note": "Nous le vérifions avec notre correspondant local en Angola.",
+  "cta_pre": "Commentez",
+  "cta_kw": "HOLDING",
+  "cta_line": "15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/d1f6871c-c0e8-592a-b61b-462a0a801511/scratchpad/out/SmartLawyer_Holding-Angola-180-Jours_FR_26-12-2026_hugo.mp4"
+ }
+]

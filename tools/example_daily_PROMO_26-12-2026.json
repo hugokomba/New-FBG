@@ -1,0 +1,104 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_DIGI",
+  "hold": 1.06,
+  "slow": 1.0,
+  "myth_lbl": "MYTH",
+  "myth": "My digital provider only needs a trade-register extract.",
+  "real_lbl": "REALITY",
+  "reality": "Since 1 July 2026, covered digital activities also need an authorisation.",
+  "real_src": "Sources: Leganet (Y. Yemba Olela) · Droit Médias Finance, 20/03/2026",
+  "rule_kicker": "DRC · DIGITAL CODE",
+  "rule_big": "Ordinance-Law No. 23/010",
+  "rule_text": "Of 13/03/2023 · ministerial order applicable since 01/07/2026",
+  "src": "Sources: Leganet (Y. Yemba Olela) · Droit Médias Finance, 20/03/2026",
+  "steps_title": "Before you sign: 3 checks",
+  "tab": "CHECK",
+  "steps": [
+   [
+    "Trade register",
+    "Its RCCM extract"
+   ],
+   [
+    "Authorisation",
+    "Digital since 01/07/2026, and the central bank (BCC) if it collects your payments"
+   ],
+   [
+    "The contract",
+    "Where your data sits, and how you get it back"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "DIGITAL",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/d1f6871c-c0e8-592a-b61b-462a0a801511/scratchpad/out/SmartLawyer_PROMO_Digital-Provider-Check_EN_26-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_DIGI",
+  "hold": 1.06,
+  "slow": 1.0,
+  "myth_lbl": "IDÉE REÇUE",
+  "myth": "Mon prestataire numérique n’a besoin que d’un RCCM.",
+  "real_lbl": "RÉALITÉ",
+  "reality": "Depuis le 1er juillet 2026, les activités numériques visées demandent aussi une autorisation.",
+  "real_src": "Sources : Leganet (Y. Yemba Olela) · Droit Médias Finance, 20/03/2026",
+  "rule_kicker": "RDC · CODE DU NUMÉRIQUE",
+  "rule_big": "Ordonnance-loi n° 23/010",
+  "rule_text": "Du 13/03/2023 · arrêté ministériel applicable depuis le 01/07/2026",
+  "src": "Sources : Leganet (Y. Yemba Olela) · Droit Médias Finance, 20/03/2026",
+  "steps_title": "Avant de signer : 3 vérifications",
+  "tab": "VÉRIFICATION",
+  "steps": [
+   [
+    "Le registre",
+    "Son extrait RCCM"
+   ],
+   [
+    "L’autorisation",
+    "Numérique depuis le 01/07/2026, et de la BCC s’il encaisse vos paiements"
+   ],
+   [
+    "Le contrat",
+    "Où sont vos données, et comment les récupérer"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group\n(sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "NUMÉRIQUE",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/d1f6871c-c0e8-592a-b61b-462a0a801511/scratchpad/out/SmartLawyer_PROMO_Prestataire-Numerique_FR_26-12-2026_hugo.mp4"
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_HOLD",
+  "hold": 0.95,
+  "slow": 1.0,
+  "kicker": "安哥拉 · 控股公司",
+  "big": "180",
+  "big_label": "天",
+  "head1": "您在安哥拉的控股公司，期限至一月底。",
+  "head2": "第5/26号法令",
+  "dec_kicker": "第5/26号总统立法法令 · 生效日期",
+  "dec_date": "30/07/2026",
+  "dec_what": "现有控股公司须在180天内合规。",
+  "dec_note": "按我们的计算：约在2027年1月底。",
+  "src": "来源：CMS，2026年8月6日 · PwC，2026年7月30日 · Forbes África Lusófona，2026年8月22日",
+  "pt_kicker": "该制度的要求",
+  "points": [
+   [
+    "1",
+    "经营范围",
+    "只管理股权，别无他业。",
+    "控股公司须为专属经营范围。"
+   ],
+   [
+    "2",
+    "CMC",
+    "在资本市场委员会登记。",
+    "聘请外部审计师，每年申报持股清单。"
+   ],
+   [
+    "3",
+    "否则",
+    "罚款最高5亿宽扎。",
+    "法院还可解散该公司。"
+   ]
+  ],
+  "end_line": "您的控股公司是否适用？",
+  "end_note": "我们与安哥拉当地合作方一起为您核实。",
+  "cta_pre": "评论",
+  "cta_kw": "HOLDING",
+  "cta_line": "免费15分钟咨询",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/d1f6871c-c0e8-592a-b61b-462a0a801511/scratchpad/out/wechat/SmartLawyer_Angola-Holding-180-Days_ZH_26-12-2026_hugo.mp4"
+ }
+]
