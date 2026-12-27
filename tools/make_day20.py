@@ -60,7 +60,7 @@ def e_country(t, c):
     rows = c['ctry_rows']; y = 560
     for i, txt in enumerate(rows):
         p = eo(seg(t, .3 + i * .6, .8 + i * .6))
-        ti = timg(txt, font('ExtraBold', 54), WHITE, 800, align='left')
+        ti = timg(txt, font('ExtraBold', c.get('ctry_size', 54)), WHITE, c.get('ctry_w', 800), align='left')
         h = max(190, ti.height + 90)
         if p > 0:
             d.rounded_rectangle((100 - 60 * (1 - p), y, W - 100 - 60 * (1 - p), y + h), 22, fill=PANEL, outline=EDGE, width=2)

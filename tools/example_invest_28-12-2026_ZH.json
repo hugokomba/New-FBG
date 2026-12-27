@@ -1,0 +1,88 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "我们在您遇到障碍之前就了解它们，并为您扫清障碍。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "tag": "刚果（金）–安哥拉 · 我们的方法 · 尽职调查",
+  "q": "在刚果（金）签约之前：您的合作方真正归谁所有？",
+  "q_sub": "签约前，把背后的每一个名字落实到书面。",
+  "date": "15/02/2027",
+  "date_what": "安哥拉：登记实际受益人的截止日期",
+  "ctx1": "在安哥拉经营的每家公司，包括外国分支机构，都须在中央登记册上登记其实际受益人。",
+  "ctx2": "仍待明确：登记册本身的运作规则。",
+  "ctx_src": "来源：CMS，2026年8月31日 · PwC Portugal，2026年10月2日",
+  "steps_title": "我们的工作方法",
+  "steps_sub": "签约之前",
+  "steps": [
+   [
+    "股权链",
+    "一直追溯到最顶层的自然人"
+   ],
+   [
+    "逐国核对登记册",
+    "刚果（金）和刚果（布）的商业登记册；安哥拉由我们的当地合作方协助"
+   ],
+   [
+    "一份注明日期的档案",
+    "哪些已确认，哪些仍待明确"
+   ]
+  ],
+  "gain_line": "您的合规团队依据文件作决定，而不是依据口头保证。",
+  "gain": [
+   "每个名字都清楚",
+   "登记册已核对",
+   "待定事项注明日期"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "q_open",
+    4.4
+   ],
+   [
+    "ctx_card",
+    5.6
+   ],
+   [
+    "steps_cards",
+    8.6
+   ],
+   [
+    "gain_icons",
+    3.8
+   ],
+   [
+    "core_lines",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.92,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/b9ac0b7c-8281-57f2-8d89-4507f1386cbd/scratchpad/out/wechat/SmartLawyer_INVEST_Who-Owns-Your-Partner_ZH_28-12-2026_hugo.mp4"
+ }
+]
