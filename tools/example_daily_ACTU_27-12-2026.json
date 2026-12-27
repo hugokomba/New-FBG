@@ -1,0 +1,129 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_CLOCK",
+  "hold": 1.15,
+  "slow": 1.0,
+  "kicker": "ANGOLA · BENEFICIAL OWNERS",
+  "headline": "Your Angolan subsidiary must name its real owners.",
+  "cal_head": "15/02/2027",
+  "count_from": 99,
+  "count_to": 50,
+  "cal_unit": "days left, by our count",
+  "date_chip": "LAW No. 7/26",
+  "open_note": "In force since publication, 19/08/2026.",
+  "ctry_title": "Who must register, and what",
+  "ctry_src": "Sources: CMS, 31/08/2026 · PwC Portugal, 02/10/2026",
+  "ctry_size": 48,
+  "ctry_w": 700,
+  "ctry_rows": [
+   "Every private company in Angola, foreign branches included.",
+   "Its people: from 25% of capital or votes, or control.",
+   "Each change: 15 days. Yearly check: before 31 March."
+  ],
+  "twin_title": "Two dates",
+  "twin": [
+   [
+    "19/08/2026",
+    "Law No. 7/26",
+    "In force on publication"
+   ],
+   [
+    "15/02/2027",
+    "Existing companies",
+    "End of the 180 days"
+   ]
+  ],
+  "twin_line": "Still open: the register’s own rules.",
+  "twin_src": "Fines for a company: 250 000 to 50 million kwanzas · Sources: CMS, 31/08/2026 · PwC Portugal, 02/10/2026",
+  "tiles_title": "What we check first",
+  "tiles": [
+   [
+    "Your chain",
+    "Who owns, up to the top"
+   ],
+   [
+    "Who is named",
+    "Each person, from 25% or control"
+   ],
+   [
+    "Filing status",
+    "Whether filings are already accepted"
+   ]
+  ],
+  "tiles_note": "With our local correspondent in Angola.",
+  "cta_pre": "Comment",
+  "cta_kw": "ANGOLA",
+  "cta_line": "Free 15-min call",
+  "subs": {
+   "open": "Votre filiale angolaise doit nommer ses vrais propriétaires. Loi n.º 7/26, jusqu’au 15/02/2027 : 50 jours selon notre calcul.",
+   "country": "Toute société privée qui opère en Angola, succursales étrangères comprises ; les personnes physiques à partir de 25 % ou du contrôle ; chaque changement sous 15 jours, confirmation annuelle avant le 31 mars.",
+   "twin": "En vigueur depuis le 19/08/2026 ; fin des 180 jours le 15/02/2027. Encore ouvert : les règles du registre.",
+   "tiles": "Votre chaîne de détention, les personnes à nommer, et si les dépôts sont déjà acceptés : avec notre correspondant local.",
+   "cta": "Commentez ANGOLA pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/b9ac0b7c-8281-57f2-8d89-4507f1386cbd/scratchpad/out/SmartLawyer_Angola-Beneficial-Owners_EN_27-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_CLOCK",
+  "hold": 1.15,
+  "slow": 1.0,
+  "kicker": "ANGOLA · BÉNÉFICIAIRES EFFECTIFS",
+  "headline": "Votre filiale angolaise doit nommer ses vrais propriétaires.",
+  "cal_head": "15/02/2027",
+  "count_from": 99,
+  "count_to": 50,
+  "cal_unit": "jours restants, selon notre calcul",
+  "date_chip": "LOI N.º 7/26",
+  "open_note": "En vigueur depuis sa publication, le 19/08/2026.",
+  "ctry_title": "Qui doit déclarer, et quoi",
+  "ctry_src": "Sources : CMS, 31/08/2026 · PwC Portugal, 02/10/2026",
+  "ctry_size": 46,
+  "ctry_w": 700,
+  "ctry_rows": [
+   "Toute société privée en Angola, succursales étrangères comprises.",
+   "Ses personnes : dès 25 % du capital ou des votes, ou le contrôle.",
+   "Chaque changement : 15 jours. Confirmation : avant le 31 mars."
+  ],
+  "twin_title": "Deux dates",
+  "twin": [
+   [
+    "19/08/2026",
+    "Loi n.º 7/26",
+    "En vigueur dès sa publication"
+   ],
+   [
+    "15/02/2027",
+    "Sociétés existantes",
+    "Fin des 180 jours"
+   ]
+  ],
+  "twin_line": "Encore ouvert : les règles du registre.",
+  "twin_src": "Amendes pour une société : 250 000 à 50 millions de kwanzas · Sources : CMS, 31/08/2026 · PwC Portugal, 02/10/2026",
+  "tiles_title": "Ce que nous vérifions d’abord",
+  "tiles": [
+   [
+    "Votre chaîne",
+    "Qui détient, jusqu’au sommet"
+   ],
+   [
+    "Qui est nommé",
+    "Chaque personne, dès 25 % ou le contrôle"
+   ],
+   [
+    "L’état des dépôts",
+    "Si les dépôts sont déjà acceptés"
+   ]
+  ],
+  "tiles_note": "Avec notre correspondant local en Angola.",
+  "cta_pre": "Commentez",
+  "cta_kw": "ANGOLA",
+  "cta_line": "15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/b9ac0b7c-8281-57f2-8d89-4507f1386cbd/scratchpad/out/SmartLawyer_Angola-Beneficiaires-Effectifs_FR_27-12-2026_hugo.mp4"
+ }
+]

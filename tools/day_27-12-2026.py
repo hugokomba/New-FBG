@@ -80,16 +80,16 @@ V(('Who-Owns-Your-Partner', 'Qui-Possede-Votre-Partenaire'), DI, 'INVEST', 'arcs
        gain_line='Votre équipe conformité décide sur pièces, pas sur des assurances.',
        gain=['Chaque nom connu', 'Registres comparés', 'Points ouverts datés']),
   dict(tag='刚果（金）–安哥拉 · 我们的方法 · 尽职调查',
-       q='在刚果（金）签约之前：您的合作方真正归谁所有？', q_sub='签约前，把背后的每一个名字落实到书面。',
+       q='在刚果（金）签约之前：您的合作方真正归谁所有？', q_sub='签约前，每个名字都落实到书面。',
        date='15/02/2027', date_what='安哥拉：登记实际受益人的截止日期',
        ctx1='在安哥拉经营的每家公司，包括外国分支机构，都须在中央登记册上登记其实际受益人。',
-       ctx2='仍待明确：登记册本身的运作规则。', ctx_src='来源：CMS，2026年8月31日 · PwC Portugal，2026年10月2日',
+       ctx2='仍待明确：登记册的运作规则。', ctx_src='来源：CMS，2026年8月31日 · PwC Portugal，2026年10月2日',
        steps_title='我们的工作方法', steps_sub='签约之前',
        steps=[['股权链', '一直追溯到最顶层的自然人'],
               ['逐国核对登记册', '刚果（金）和刚果（布）的商业登记册；安哥拉由我们的当地合作方协助'],
               ['一份注明日期的档案', '哪些已确认，哪些仍待明确']],
        gain_line='您的合规团队依据文件作决定，而不是依据口头保证。',
-       gain=['每个名字都清楚', '登记册已核对', '待定事项注明日期']), hold=1.12)
+       gain=['每个名字都清楚', '登记册已核对', '待定事项有日期'], core='障碍未到，我们先知；\n障碍出现，我们清除。'), hold=1.12)
 
 # Investors 2 · no. 55 · front companies, whole tender cancelled · opening (c) highlighted rule summary
 SRC_T = 'Miningmx, 18/12/2026 · SMM, 22/12/2026'

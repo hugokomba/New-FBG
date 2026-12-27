@@ -1,0 +1,62 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_CLOCK",
+  "hold": 0.95,
+  "slow": 1.0,
+  "kicker": "安哥拉 · 实际受益人",
+  "headline": "您在安哥拉的子公司，必须申报其真正的所有人。",
+  "cal_head": "15/02/2027",
+  "count_from": 99,
+  "count_to": 50,
+  "cal_unit": "按我们的计算，剩余天数",
+  "date_chip": "第7/26号法律",
+  "open_note": "自2026年8月19日公布之日起生效。",
+  "ctry_title": "谁须登记，登记什么",
+  "ctry_src": "来源：CMS，2026年8月31日 · PwC Portugal，2026年10月2日",
+  "ctry_size": 48,
+  "ctry_w": 700,
+  "ctry_rows": [
+   "在安哥拉经营的所有私营公司，包括外国分支机构。",
+   "公司背后的自然人：持股或表决权达25%，或实际控制。",
+   "任何变更须在15天内申报；每年3月31日前确认一次。"
+  ],
+  "twin_title": "两个日期",
+  "twin": [
+   [
+    "19/08/2026",
+    "第7/26号法律",
+    "公布之日起生效"
+   ],
+   [
+    "15/02/2027",
+    "现有公司",
+    "180天期限届满"
+   ]
+  ],
+  "twin_line": "仍待明确：登记册本身的运作规则。",
+  "twin_src": "公司罚款：25万至5000万宽扎 · 来源：CMS、PwC Portugal",
+  "tiles_title": "我们首先核查",
+  "tiles": [
+   [
+    "您的股权链",
+    "谁持股，一直追溯到顶层"
+   ],
+   [
+    "须申报的人",
+    "持股达25%或实际控制的每个人"
+   ],
+   [
+    "申报状态",
+    "登记册是否已开始受理"
+   ]
+  ],
+  "tiles_note": "由我们在安哥拉的当地合作方协助。",
+  "cta_pre": "评论",
+  "cta_kw": "ANGOLA",
+  "cta_line": "免费15分钟咨询",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/b9ac0b7c-8281-57f2-8d89-4507f1386cbd/scratchpad/out/wechat/SmartLawyer_Angola-Beneficial-Owners_ZH_27-12-2026_hugo.mp4"
+ }
+]

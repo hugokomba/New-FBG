@@ -1,0 +1,102 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_BID",
+  "hold": 1.06,
+  "slow": 1.0,
+  "scene_time": "Friday, 4 pm.",
+  "scene_what": "The mining tender closes.",
+  "folder_label": "BID FILE",
+  "stamp": "FRONT?",
+  "pain1": "Your bid rejected because your company",
+  "pain2": "looks like a front?",
+  "law1": "16/12/2026",
+  "law2": "Tender cancelled",
+  "law_note": "A whole mining tender, by the DRC subcontracting regulator, on suspicion of front companies. Sources: Miningmx, 18/12/2026 · SMM, 22/12/2026",
+  "steps_title": "Before your next bid:\n3 proofs",
+  "steps": [
+   [
+    "Your capital",
+    "At least 51% Congolese, on the trade register"
+   ],
+   [
+    "Your management",
+    "Bylaws, signing powers and shareholder agreements that match"
+   ],
+   [
+    "Your ARSP file",
+    "Complete before the bid"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "ARSP",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/b9ac0b7c-8281-57f2-8d89-4507f1386cbd/scratchpad/out/SmartLawyer_PROMO_ARSP-Three-Proofs_EN_27-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_BID",
+  "hold": 1.06,
+  "slow": 1.0,
+  "scene_time": "Vendredi, 16 h.",
+  "scene_what": "L’appel d’offres minier se ferme.",
+  "folder_label": "DOSSIER D’OFFRE",
+  "stamp": "FAÇADE ?",
+  "pain1": "Votre offre rejetée parce que votre société",
+  "pain2": "ressemble à une façade ?",
+  "law1": "16/12/2026",
+  "law2": "Tout annulé",
+  "law_note": "Un appel d’offres minier entier, par l’ARSP, sur soupçon de sociétés écrans. Sources : Miningmx, 18/12/2026 · SMM, 22/12/2026",
+  "steps_title": "Avant votre offre :\n3 preuves",
+  "steps": [
+   [
+    "Votre capital",
+    "Au moins 51 % congolais, inscrit au RCCM"
+   ],
+   [
+    "Votre direction",
+    "Statuts, pouvoirs de signature et pactes d’associés qui concordent"
+   ],
+   [
+    "Votre dossier ARSP",
+    "Complet avant l’offre"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group\n(sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "ARSP",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/b9ac0b7c-8281-57f2-8d89-4507f1386cbd/scratchpad/out/SmartLawyer_PROMO_ARSP-Trois-Preuves_FR_27-12-2026_hugo.mp4"
+ }
+]
