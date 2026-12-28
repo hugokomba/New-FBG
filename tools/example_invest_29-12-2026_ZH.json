@@ -1,0 +1,90 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "障碍未到，我们先知；\n障碍出现，我们清除。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "tag": "刚果（金）–刚果（布） · 我们的方法 · 贸易融资",
+  "myth": "“已经登记了，那肯定有人核实过。”",
+  "reality": "布拉柴维尔新设的动产担保登记册，并不核实登记内容。我们来核实。",
+  "myth_src": "刚果（布）第2024-88号法令第6条 · Africactu，2026年12月24日",
+  "cost_title": "布拉柴维尔 · 在线登记册 · 22/12/2026",
+  "costs": [
+   "设备、车辆、库存、应收账款",
+   "任何贷款方都能查到哪些资产已被抵押",
+   "现有担保：须在六个月内转入登记"
+  ],
+  "cost_src": "来源：Sika Finance · Africactu，2026年12月24日",
+  "steps_title": "我们的工作方法",
+  "steps": [
+   [
+    "哪些资产已被抵押",
+    "刚果（金）和刚果（布）的商业登记册；布拉柴维尔的新登记册"
+   ],
+   [
+    "您自己的担保",
+    "登记在正确的登记册，顺位正确；在刚果（布），15天内完成新登记册登记"
+   ],
+   [
+    "登记册不核实的内容",
+    "我们将登记内容与合同和发票逐一比对"
+   ]
+  ],
+  "gain_line": "您的董事会依据一份注明日期的说明作决定：未抵押、已抵押、仍待明确。",
+  "gain": [
+   "资产已核查",
+   "担保已到位",
+   "待定事项有日期"
+  ],
+  "bg": "dots",
+  "scenes": [
+   [
+    "myth_open",
+    5.2
+   ],
+   [
+    "ctx_cards",
+    5.2
+   ],
+   [
+    "steps_frise",
+    8.6
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_fade",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.92,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2383a488-724f-5601-b0db-3df782724b22/scratchpad/out/wechat/SmartLawyer_INVEST_Registers-Before-Credit_ZH_29-12-2026_hugo.mp4"
+ }
+]
