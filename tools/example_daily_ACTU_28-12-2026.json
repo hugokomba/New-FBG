@@ -1,0 +1,74 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_SPLIT2",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "DRC · IMPORTS · PRE-SHIPMENT INSPECTION",
+  "top_chip": "UNTIL 31/12/2026",
+  "top": "BIVAC inspects your cargo.",
+  "top_note": "Pre-shipment inspection contract with the DRC Control Office (OCC).",
+  "bot_chip": "AFTER 31/12/2026",
+  "bot": "The inspector changes.",
+  "bot_note": "SGS has been selected to take over.",
+  "fx_kicker": "3 DAYS LEFT",
+  "fx_title": "What is confirmed",
+  "facts": [
+   "BIVAC’s contract ends on 31/12/2026",
+   "SGS selected as its successor",
+   "Files opened in December: check them"
+  ],
+  "fx_src": "Sources: Xtrafrica, 03/12/2026 · Actualite.cd, 24/12/2026",
+  "dc_title": "Three checks before you pay",
+  "docs": [
+   "Shipping date: before or after 31/12?",
+   "The OCC notice on the transition, not a rumour",
+   "Pro forma and file aligned with the new procedure"
+  ],
+  "cta_pre": "Shipping in January? Comment",
+  "cta_kw": "IMPORT",
+  "cta_line": "for a free 15-min call",
+  "subs": {
+   "open": "Jusqu’au 31/12/2026, BIVAC inspecte votre cargaison. Ensuite, l’inspecteur change : SGS a été retenue pour la suite.",
+   "facts": "Fin du contrat de BIVAC le 31/12/2026, SGS retenue ; dossiers ouverts en décembre : à vérifier.",
+   "docs": "Votre date d’embarquement ; la note de l’OCC sur la transition, pas une rumeur ; pro forma et dossier alignés.",
+   "cta": "Commentez IMPORT pour un appel gratuit de 15 minutes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2383a488-724f-5601-b0db-3df782724b22/scratchpad/out/SmartLawyer_BIVAC-Ends-SGS_EN_28-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_SPLIT2",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "RDC · IMPORTATIONS · INSPECTION AVANT EMBARQUEMENT",
+  "top_chip": "JUSQU’AU 31/12/2026",
+  "top": "BIVAC inspecte votre cargaison.",
+  "top_note": "Contrat d’inspection avant embarquement avec l’Office congolais de contrôle (OCC).",
+  "bot_chip": "APRÈS LE 31/12/2026",
+  "bot": "L’inspecteur change.",
+  "bot_note": "SGS a été retenue pour la suite.",
+  "fx_kicker": "J-3",
+  "fx_title": "Ce qui est confirmé",
+  "facts": [
+   "Fin du contrat de BIVAC le 31/12/2026",
+   "SGS retenue pour lui succéder",
+   "Dossiers ouverts en décembre : à vérifier"
+  ],
+  "fx_src": "Sources : Xtrafrica, 03/12/2026 · Actualite.cd, 24/12/2026",
+  "dc_title": "Trois vérifications avant de payer",
+  "docs": [
+   "Date d’embarquement : avant ou après le 31/12 ?",
+   "La note de l’OCC sur la transition, pas une rumeur",
+   "Pro forma et dossier alignés sur la nouvelle procédure"
+  ],
+  "cta_pre": "Vous expédiez en janvier ? Commentez",
+  "cta_kw": "IMPORT",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2383a488-724f-5601-b0db-3df782724b22/scratchpad/out/SmartLawyer_Fin-BIVAC-SGS_FR_28-12-2026_hugo.mp4"
+ }
+]

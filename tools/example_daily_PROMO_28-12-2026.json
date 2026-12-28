@@ -1,0 +1,134 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_LAWCARD",
+  "hold": 1.06,
+  "slow": 1.0,
+  "hook": "Your clients want to deposit savings with you?",
+  "doc_head": "DRC MICROFINANCE LAW No. 11/020 · SUMMARY",
+  "doc_lines": [
+   [
+    "A micro-credit company lends,",
+    false
+   ],
+   [
+    "but collects no public savings.",
+    true
+   ],
+   [
+    "A microfinance company takes",
+    false
+   ],
+   [
+    "savings and lends, BCC-licensed.",
+    true
+   ]
+  ],
+  "tag": "Check your category.",
+  "doc_src": "Sources: USAID, 10/2022 · Université William Booth, 2014",
+  "law1": "15/09/2011",
+  "law2": "Law No. 11/020",
+  "law_note": "Lending and taking savings are two different categories under DRC microfinance law.",
+  "steps_title": "Before the first deposit:\n3 checks",
+  "steps": [
+   [
+    "Your category today",
+    "Micro-credit: you lend, you do not collect savings"
+   ],
+   [
+    "The category for savings",
+    "Microfinance company, licensed by the BCC"
+   ],
+   [
+    "Your BCC file",
+    "And anti-money-laundering procedures, ready first"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "MICRO",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Fees on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2383a488-724f-5601-b0db-3df782724b22/scratchpad/out/SmartLawyer_PROMO_Microfinance-Savings_EN_28-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_LAWCARD",
+  "hold": 1.06,
+  "slow": 1.0,
+  "hook": "Vos clients veulent déposer leur épargne chez vous ?",
+  "doc_head": "LOI N° 11/020 SUR LA MICROFINANCE (RDC) · RÉSUMÉ",
+  "doc_lines": [
+   [
+    "L’entreprise de microcrédit prête,",
+    false
+   ],
+   [
+    "sans collecter l’épargne du public.",
+    true
+   ],
+   [
+    "La société de microfinance collecte",
+    false
+   ],
+   [
+    "l’épargne et prête, agréée par la BCC.",
+    true
+   ]
+  ],
+  "tag": "Vérifiez votre catégorie.",
+  "doc_src": "Sources : USAID, 10/2022 · Université William Booth, 2014",
+  "law1": "15/09/2011",
+  "law2": "Loi n° 11/020",
+  "law_note": "Prêter et collecter l’épargne : deux catégories différentes dans la loi congolaise sur la microfinance.",
+  "steps_title": "Avant le premier dépôt :\n3 vérifications",
+  "steps": [
+   [
+    "Votre catégorie aujourd’hui",
+    "Microcrédit : vous prêtez, sans collecter l’épargne"
+   ],
+   [
+    "La catégorie pour l’épargne",
+    "Société de microfinance, agréée par la BCC"
+   ],
+   [
+    "Votre dossier BCC",
+    "Et les procédures anti-blanchiment, prêts avant"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group\n(sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "MICRO",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Honoraires sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2383a488-724f-5601-b0db-3df782724b22/scratchpad/out/SmartLawyer_PROMO_Microfinance-Epargne_FR_28-12-2026_hugo.mp4"
+ }
+]

@@ -1,0 +1,35 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_SPLIT2",
+  "hold": 0.95,
+  "slow": 1.0,
+  "kicker": "刚果（金） · 进口 · 装运前检验",
+  "top_chip": "至 31/12/2026",
+  "top": "由BIVAC检验您的货物。",
+  "top_note": "与刚果（金）监管办公室（OCC）签订的装运前检验合同。",
+  "bot_chip": "31/12/2026 之后",
+  "bot": "检验机构将更换。",
+  "bot_note": "SGS已被选定接替。",
+  "fx_kicker": "还剩3天",
+  "fx_title": "已确认的信息",
+  "facts": [
+   "BIVAC合同于12月31日到期",
+   "SGS被选定为接替机构",
+   "12月开立的档案：请核查"
+  ],
+  "fx_src": "来源：Xtrafrica，2026年12月3日 · Actualite.cd，2026年12月24日",
+  "dc_title": "付款前的三项核查",
+  "docs": [
+   "装运日期：在12月31日之前还是之后？",
+   "阅读OCC关于过渡期的通知，而非传言",
+   "形式发票和档案与新程序保持一致"
+  ],
+  "cta_pre": "1月发货？请评论",
+  "cta_kw": "IMPORT",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/2383a488-724f-5601-b0db-3df782724b22/scratchpad/out/wechat/SmartLawyer_BIVAC-Ends-SGS_ZH_28-12-2026_hugo.mp4"
+ }
+]
