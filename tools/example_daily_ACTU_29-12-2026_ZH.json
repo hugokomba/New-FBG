@@ -1,0 +1,40 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_RIVER",
+  "hold": 1.08,
+  "slow": 1.0,
+  "kicker": "CEMAC · 刚果（金） · 金融科技",
+  "hook": "金沙萨的金融科技公司想进入布拉柴维尔？监管机构不同。",
+  "north": "布拉柴维尔 · CEMAC",
+  "south": "金沙萨 · 刚果（金）",
+  "barrier": "另一监管机构",
+  "map_note": "刚果（金）不是CEMAC成员国。",
+  "date_big": "23/01/2027",
+  "date_text": "中部非洲金融市场监管机构COSUMAF：加密资产规则草案征询意见截至此日",
+  "date_note": "征询于2026年12月23日启动 · 数字资产服务提供商规则草案",
+  "rows_kicker": "草案 · 尚未生效",
+  "rows_title": "三个要点",
+  "rows": [
+   [
+    "一张牌照 = CEMAC六国",
+    "根据草案，一张牌照可覆盖全部六国"
+   ],
+   [
+    "最低资本：5000万／3亿／10亿",
+    "中非法郎，草案门槛，按类别划分"
+   ],
+   [
+    "刚果（金）不属于CEMAC",
+    "刚果中央银行的牌照不覆盖布拉柴维尔"
+   ]
+  ],
+  "rows_src": "来源：Agence Ecofin，2026年12月28日 · Droit Médias Finance，2026年12月23日",
+  "cta_pre": "两岸都有业务？请评论",
+  "cta_kw": "FINTECH",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/54dda7cc-7c0d-5c34-9937-f8c3a090d91b/scratchpad/out/wechat/SmartLawyer_COSUMAF-Crypto-Licence_ZH_29-12-2026_hugo.mp4"
+ }
+]

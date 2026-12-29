@@ -175,7 +175,7 @@ actu_zh = dict(ZH, model='ALERTE_RIVER', hold=1.08, slow=1.0, kicker='CEMAC · �
   out=os.path.join(WOUT, f'SmartLawyer_COSUMAF-Crypto-Licence_ZH_{D}_hugo.mp4'))
 
 # ============================== PROMO · 29/12/2026 · ARSP: stay registered in 2027 ==============================
-SRC_A = 'Sources: Radio Okapi, 14/11/2026 · Mediacongo · Law No. 17/001'
+SRC_A = 'Sources: Radio Okapi, 14/11/2026 · Mediacongo · Law\xa0No.\xa017/001'
 promo_en = dict(EN, model='SOLUTION_CERT', hold=1.06, slow=1.0,
   hook='Your ARSP certificate: still good in January?', cert_head='ARSP CERTIFICATE', cert_sub='Subcontracting · DRC',
   open_note='Registered in 2026 does not mean compliant in 2027.',
@@ -193,7 +193,7 @@ promo_fr = dict(FR, model='SOLUTION_CERT', hold=1.06, slow=1.0,
   open_note='Inscrit en 2026 ne veut pas dire en règle en 2027.',
   rule_kicker='DEPUIS LE 01/12/2026', rule_big='Contrôles pour rester inscrit',
   rule_text='Quitus valide, vrais propriétaires, 51 % congolais.',
-  src='Sources : Radio Okapi, 14/11/2026 · Mediacongo · loi n° 17/001',
+  src='Sources : Radio Okapi, 14/11/2026 · Mediacongo · loi\xa0n°\xa017/001',
   steps_title='Avant la prochaine commande :\n3 vérifications',
   steps=[['Quitus fiscal à jour', 'Valide, pour rester dans le système'],
          ['51 % congolais, toujours', 'Même après une cession de parts dans l’année'],

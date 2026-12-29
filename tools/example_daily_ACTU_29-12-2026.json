@@ -1,0 +1,84 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_RIVER",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "CEMAC · DRC · FINTECH",
+  "hook": "Your Kinshasa fintech wants Brazzaville? Different regulator.",
+  "north": "BRAZZAVILLE · CEMAC",
+  "south": "KINSHASA · DRC",
+  "barrier": "OTHER REGULATOR",
+  "map_note": "The DRC is not in CEMAC.",
+  "date_big": "23/01/2027",
+  "date_text": "COSUMAF draft crypto rules: comments until this date",
+  "date_note": "Consultation opened on 23/12/2026 · draft rules for digital-asset service providers",
+  "rows_kicker": "DRAFT · NOT YET IN FORCE",
+  "rows_title": "Three points",
+  "rows": [
+   [
+    "One licence, 6 countries",
+    "In the draft, one licence would cover all six"
+   ],
+   [
+    "Minimum capital: 50 M · 300 M · 1 bn FCFA",
+    "Draft thresholds, by category"
+   ],
+   [
+    "The DRC is not CEMAC",
+    "Your Central Bank of Congo licence does not cover Brazzaville"
+   ]
+  ],
+  "rows_src": "Sources: Agence Ecofin, 28/12/2026 · Droit Médias Finance, 23/12/2026",
+  "cta_pre": "Fintech on both banks? Comment",
+  "cta_kw": "FINTECH",
+  "cta_line": "for a free 15-min call",
+  "subs": {
+   "open": "Votre fintech de Kinshasa vise Brazzaville ? Autre régulateur : la RDC n’est pas dans la CEMAC.",
+   "date": "Projets de la COSUMAF sur la crypto : observations jusqu’au 23/01/2027.",
+   "rows": "Projet : un agrément pour 6 pays, 50 M à 1 Md FCFA de capital ; l’agrément BCC ne couvre pas Brazzaville.",
+   "cta": "Commentez FINTECH pour un appel gratuit de 15 minutes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/54dda7cc-7c0d-5c34-9937-f8c3a090d91b/scratchpad/out/SmartLawyer_COSUMAF-Crypto-Licence_EN_29-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_RIVER",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "CEMAC · RDC · FINTECH",
+  "hook": "Votre fintech de Kinshasa vise Brazzaville ? Autre régulateur.",
+  "north": "BRAZZAVILLE · CEMAC",
+  "south": "KINSHASA · RDC",
+  "barrier": "AUTRE RÉGULATEUR",
+  "map_note": "La RDC n’est pas dans la CEMAC.",
+  "date_big": "23/01/2027",
+  "date_text": "Projets crypto de la COSUMAF : observations jusqu’à cette date",
+  "date_note": "Consultation ouverte le 23/12/2026 · projets pour les prestataires de services sur actifs numériques",
+  "rows_kicker": "PROJET · PAS ENCORE EN VIGUEUR",
+  "rows_title": "Trois points",
+  "rows": [
+   [
+    "Un agrément, 6 pays",
+    "Dans le projet, un seul agrément couvrirait les six"
+   ],
+   [
+    "Capital minimum : 50 M · 300 M · 1 Md FCFA",
+    "Seuils du projet, selon la catégorie"
+   ],
+   [
+    "La RDC, hors CEMAC",
+    "Votre agrément BCC ne couvre pas Brazzaville"
+   ]
+  ],
+  "rows_src": "Sources : Agence Ecofin, 28/12/2026 · Droit Médias Finance, 23/12/2026",
+  "cta_pre": "Une fintech sur les deux rives ? Commentez",
+  "cta_kw": "FINTECH",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/54dda7cc-7c0d-5c34-9937-f8c3a090d91b/scratchpad/out/SmartLawyer_COSUMAF-Agrement-Crypto_FR_29-12-2026_hugo.mp4"
+ }
+]

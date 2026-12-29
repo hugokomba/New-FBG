@@ -1,0 +1,100 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_CERT",
+  "hold": 1.06,
+  "slow": 1.0,
+  "hook": "Your ARSP certificate: still good in January?",
+  "cert_head": "ARSP CERTIFICATE",
+  "cert_sub": "Subcontracting · DRC",
+  "open_note": "Registered in 2026 does not mean compliant in 2027.",
+  "rule_kicker": "SINCE 01/12/2026",
+  "rule_big": "Checks to stay registered",
+  "rule_text": "Valid tax clearance, declared real owners, 51% Congolese capital.",
+  "src": "Sources: Radio Okapi, 14/11/2026 · Mediacongo · Law No. 17/001",
+  "steps_title": "Before your next order:\n3 checks",
+  "steps": [
+   [
+    "Tax clearance, up to date",
+    "Valid, to stay in the system"
+   ],
+   [
+    "51% Congolese, still",
+    "Even after a share sale during the year"
+   ],
+   [
+    "Real owners, as of today",
+    "Your declaration matches who owns the company"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "ARSP",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Price on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/54dda7cc-7c0d-5c34-9937-f8c3a090d91b/scratchpad/out/SmartLawyer_PROMO_ARSP-Stay-Registered_EN_29-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_CERT",
+  "hold": 1.06,
+  "slow": 1.0,
+  "hook": "Votre attestation ARSP vaut-elle encore en janvier ?",
+  "cert_head": "ATTESTATION ARSP",
+  "cert_sub": "Sous-traitance · RDC",
+  "open_note": "Inscrit en 2026 ne veut pas dire en règle en 2027.",
+  "rule_kicker": "DEPUIS LE 01/12/2026",
+  "rule_big": "Contrôles pour rester inscrit",
+  "rule_text": "Quitus valide, vrais propriétaires, 51 % congolais.",
+  "src": "Sources : Radio Okapi, 14/11/2026 · Mediacongo · loi n° 17/001",
+  "steps_title": "Avant la prochaine commande :\n3 vérifications",
+  "steps": [
+   [
+    "Quitus fiscal à jour",
+    "Valide, pour rester dans le système"
+   ],
+   [
+    "51 % congolais, toujours",
+    "Même après une cession de parts dans l’année"
+   ],
+   [
+    "Vrais propriétaires, à jour",
+    "Votre déclaration correspond aux détenteurs d’aujourd’hui"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group\n(sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "ARSP",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Prix sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/54dda7cc-7c0d-5c34-9937-f8c3a090d91b/scratchpad/out/SmartLawyer_PROMO_ARSP-Rester-Inscrit_FR_29-12-2026_hugo.mp4"
+ }
+]
