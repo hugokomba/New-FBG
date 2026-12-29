@@ -1,0 +1,133 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "障碍未到，我们先知；\n障碍出现，我们清除。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "tag": "刚果（布） · 石油 · 本地成分",
+  "scene": [
+   [
+    "周二上午9点，巴黎。",
+    [
+     201,
+     162,
+     39
+    ],
+    "Bold",
+    50
+   ],
+   [
+    "您的团队正在为刚果（布）的石油服务投标报价。",
+    [
+     247,
+     244,
+     236
+    ],
+    "Black",
+    74
+   ],
+   [
+    "本地成分法律已经读过了。",
+    [
+     247,
+     244,
+     236
+    ],
+    "ExtraBold",
+    58
+   ],
+   [
+    "那么合同，有人读过吗？",
+    [
+     201,
+     162,
+     39
+    ],
+    "Black",
+    72
+   ]
+  ],
+  "scene_first": 2,
+  "scene_icon": "strike",
+  "strike_text": "只读法律",
+  "scene_src": "来源：刚果（布）《政府公报》第51期，2026年12月17日 · Ecomatin，2026年12月18日",
+  "cost_title": "17/12/2026",
+  "costs": [
+   "《政府公报》：一份产品分成合同，经2026年9月29日的法律批准",
+   "第17条：刚果籍员工的培训与雇用",
+   "本地义务就写在合同本身之中"
+  ],
+  "cost_src": "来源：刚果（布）《政府公报》第51期 · Ecomatin",
+  "steps_title": "我们的工作方法",
+  "steps": [
+   [
+    "许可区块的合同",
+    "按公布文本阅读您作业区块的合同"
+   ],
+   [
+    "然后是法律和分包合同",
+    "先读实施条例，再逐条审阅您的分包合同"
+   ],
+   [
+    "一项义务，一份证明",
+    "招聘、培训、招标：由谁承担，作业者将要求什么证明"
+   ]
+  ],
+  "gain_line": "报价只计入真正的要求。",
+  "gain": [
+   "中标后没有意外",
+   "每项义务都有证明",
+   "每份合同单独审阅"
+  ],
+  "bg": "tri",
+  "scenes": [
+   [
+    "scene_open",
+    5.0
+   ],
+   [
+    "ctx_list",
+    4.6
+   ],
+   [
+    "steps_outline",
+    8.6
+   ],
+   [
+    "gain_center",
+    3.8
+   ],
+   [
+    "core_zoom",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.92,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/54dda7cc-7c0d-5c34-9937-f8c3a090d91b/scratchpad/out/wechat/SmartLawyer_INVEST_Oil-Contract-Before-Law_ZH_30-12-2026_hugo.mp4"
+ }
+]
