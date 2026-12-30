@@ -1,0 +1,139 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_Q2",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "DRC · IMPORT & EXPORT · OGEFREM",
+  "q": "Who exactly are you paying for your FERI?",
+  "eq": [
+   [
+    "FERI · FERE · AD",
+    "w"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "SYGREM",
+    "r"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "OGEFREM ACCOUNT",
+    "g"
+   ]
+  ],
+  "date": "FROM JANUARY 2027",
+  "council_kicker": "OGEFREM notice of 11/12/2026",
+  "council_date": "JAN. 2027",
+  "council_line": "Import and export forms, and their fees, move to one platform: SYGREM",
+  "src": "Sources: Le Potentiel, 28/12/2026 (OGEFREM notice of 11/12/2026) · Mediacongo, 26/11/2026",
+  "check_chip": "WHAT TO DO",
+  "decisions": [
+   [
+    "FERI · FERE · AD on SYGREM",
+    "New import (FERI), export (FERE) and destination certificates (AD) go through the platform.",
+    "Smart Lawyer checks which form each flow needs."
+   ],
+   [
+    "Is your forwarder ready?",
+    "Ask today whether your file is set up on the platform.",
+    "First Business Group follows it on the ground."
+   ],
+   [
+    "The fee goes to OGEFREM",
+    "Paid to OGEFREM’s own account. Never to a middleman.",
+    "Keep the receipt in the file."
+   ]
+  ],
+  "still_kicker": "STILL OPEN",
+  "still": [
+   "Files opened before January",
+   "Fee amounts: not in the pages we read"
+  ],
+  "cta_pre": "Import or export? Comment",
+  "cta_kw": "FERI",
+  "cta_line": "for a free 15-min call",
+  "subs": {
+   "open": "Vous payez votre FERI à qui, exactement ? En janvier 2027 : SYGREM, et le compte de l’OGEFREM.",
+   "council": "Avis de l’OGEFREM du 11/12/2026 : fiches d’import et d’export, et leurs redevances, sur une seule plateforme.",
+   "dec1": "Les nouvelles FERI, FERE et attestations de destination passent par SYGREM.",
+   "dec2": "Demandez dès aujourd’hui à votre transitaire si votre dossier est prêt sur la plateforme.",
+   "dec3": "La redevance va sur le compte de l’OGEFREM. Jamais chez un intermédiaire.",
+   "still": "Encore ouvert : les dossiers ouverts avant janvier, et les montants.",
+   "cta": "Import ou export ? Commentez FERI pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/SmartLawyer_SYGREM-FERI-January_EN_30-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_Q2",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "RDC · IMPORT & EXPORT · OGEFREM",
+  "q": "Vous payez votre FERI à qui, exactement ?",
+  "eq": [
+   [
+    "FERI · FERE · AD",
+    "w"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "SYGREM",
+    "r"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "COMPTE OGEFREM",
+    "g"
+   ]
+  ],
+  "date": "DÈS JANVIER 2027",
+  "council_kicker": "Avis de l’OGEFREM du 11/12/2026",
+  "council_date": "JANV. 2027",
+  "council_line": "Fiches d’import et d’export, et leurs redevances, sur une seule plateforme : SYGREM",
+  "src": "Sources : Le Potentiel, 28/12/2026 (avis de l’OGEFREM du 11/12/2026) · Mediacongo, 26/11/2026",
+  "check_chip": "À FAIRE",
+  "decisions": [
+   [
+    "FERI · FERE · AD sur SYGREM",
+    "Les nouvelles FERI (import), FERE (export) et attestations de destination (AD) passent par la plateforme.",
+    "Smart Lawyer vérifie la fiche qu’exige chaque flux."
+   ],
+   [
+    "Votre transitaire est-il prêt ?",
+    "Demandez dès aujourd’hui si votre dossier est prêt sur la plateforme.",
+    "First Business Group suit le dossier sur le terrain."
+   ],
+   [
+    "La redevance va à l’OGEFREM",
+    "Sur le compte de l’OGEFREM. Jamais chez un intermédiaire.",
+    "Gardez le reçu au dossier."
+   ]
+  ],
+  "still_kicker": "ENCORE OUVERT",
+  "still": [
+   "Les dossiers ouverts avant janvier",
+   "Les montants : absents des pages lues"
+  ],
+  "cta_pre": "Import ou export ? Commentez",
+  "cta_kw": "FERI",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/SmartLawyer_SYGREM-FERI-Janvier_FR_30-12-2026_hugo.mp4"
+ }
+]

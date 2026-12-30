@@ -1,0 +1,92 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "障碍未到，我们先知；\n障碍出现，我们清除。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "误区",
+  "real_chip": "事实",
+  "tag": "刚果（金） · 关键矿产 · 我们的方法",
+  "top_chip": "您的董事会会问",
+  "top": "每一美元都去了哪里？",
+  "top_note": "投资刚果（金）矿产，就要能说清楚。",
+  "bot_chip": "我们提供的",
+  "bot": "每笔付款一份档案。",
+  "bot_note": "依据文本、收款账户、收据。",
+  "tgt_kicker": "美国司法部 · FCPA执法指引",
+  "tgt_big": "09/06/2025",
+  "tgt_text": "关键矿产被列入国家安全优先事项。",
+  "tgt_note": "FCPA仍在执行。指引影响执法方向，法律本身不变。",
+  "tgt_src": "来源：Norton Rose Fulbright，2025年6月 · Latham & Watkins，2025年6月18日",
+  "steps_title": "我们的工作方法",
+  "steps_sub": "付款发出之前",
+  "steps": [
+   [
+    "每一项官方收费",
+    "规定它的文本，以及收款的官方账户"
+   ],
+   [
+    "每一个中间方",
+    "归谁所有、书面授权、收费事由"
+   ],
+   [
+    "每笔付款一份档案",
+    "金额、收款方、收据"
+   ]
+  ],
+  "gain_line": "您的合规团队依据事实批准，而不是依据信任。",
+  "gain": [
+   "收费可追溯",
+   "中间方已核实",
+   "收据已归档"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "split_open",
+    4.8
+   ],
+   [
+    "ctx_big",
+    5.0
+   ],
+   [
+    "steps_cards",
+    8.6
+   ],
+   [
+    "gain_checks",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.92,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/wechat/SmartLawyer_INVEST_FCPA-Every-Payment-On-Paper_ZH_31-12-2026_hugo.mp4"
+ }
+]

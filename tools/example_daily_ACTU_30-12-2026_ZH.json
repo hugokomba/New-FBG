@@ -1,0 +1,66 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_Q2",
+  "hold": 1.08,
+  "slow": 1.0,
+  "kicker": "刚果（金） · 进出口 · OGEFREM",
+  "q": "您的FERI费用，究竟付给了谁？",
+  "eq": [
+   [
+    "FERI · FERE · AD",
+    "w"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "SYGREM平台",
+    "r"
+   ],
+   [
+    "↓",
+    "o"
+   ],
+   [
+    "OGEFREM账户",
+    "g"
+   ]
+  ],
+  "date": "2027年1月起",
+  "council_kicker": "刚果（金）货运管理局OGEFREM 2026年12月11日公告",
+  "council_date": "2027年1月",
+  "council_line": "进出口单证及其费用，统一通过一个平台：SYGREM",
+  "src": "来源：Le Potentiel，2026年12月28日（OGEFREM 2026年12月11日公告） · Mediacongo，2026年11月26日",
+  "check_chip": "该怎么做",
+  "decisions": [
+   [
+    "FERI · FERE · AD 通过SYGREM",
+    "新的进口单证（FERI）、出口单证（FERE）和目的地证明（AD）均通过该平台办理。",
+    "Smart Lawyer核实每类货物流向所需的单证。"
+   ],
+   [
+    "您的货代准备好了吗？",
+    "今天就询问：您的档案是否已在平台上设置完毕。",
+    "First Business Group在当地跟进。"
+   ],
+   [
+    "费用付给OGEFREM",
+    "付入OGEFREM自己的账户，绝不经过中间人。",
+    "收据存入档案。"
+   ]
+  ],
+  "still_kicker": "仍待明确",
+  "still": [
+   "1月之前已开立的档案",
+   "费用金额：所读页面未公布"
+  ],
+  "cta_pre": "进口还是出口？请评论",
+  "cta_kw": "FERI",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/wechat/SmartLawyer_SYGREM-FERI-January_ZH_30-12-2026_hugo.mp4"
+ }
+]

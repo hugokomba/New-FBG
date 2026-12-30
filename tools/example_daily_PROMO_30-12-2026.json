@@ -1,0 +1,136 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_CROSS",
+  "hold": 1.06,
+  "slow": 1.0,
+  "hook": "Three colleagues, one trip, three different papers.",
+  "north": "BRAZZAVILLE",
+  "south": "KINSHASA",
+  "passports": [
+   [
+    "Congolese",
+    "No visa + ETA",
+    true
+   ],
+   [
+    "Cameroonian",
+    "No visa + ETA",
+    true
+   ],
+   [
+    "French",
+    "e-Visa",
+    false
+   ]
+  ],
+  "open_note": "Working there? Separate papers.",
+  "open_src": "From 01/01/2027 · Sources: Les Dépêches de Brazzaville via AllAfrica, 29/12/2026 · Journal de Brazza, 29/12/2026",
+  "rule_kicker": "DECREE ADOPTED 28/12/2026",
+  "rule_big": "e-Visa + ETA",
+  "rule_text": "Africans: no visa, online check. Others: e-Visa.",
+  "src": "Law No. 23-2026 · Sources: Les Dépêches de Brazzaville via AllAfrica, 29/12/2026 · Journal de Brazza, 29/12/2026",
+  "steps_title": "Passport by passport:\n3 checks",
+  "steps": [
+   [
+    "African nationals",
+    "No visa, but the online ETA before the flight"
+   ],
+   [
+    "Other nationals",
+    "The e-Visa, applied for online"
+   ],
+   [
+    "Work assignment",
+    "Work papers checked separately. Entering is not working."
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "VISA",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Price on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/SmartLawyer_PROMO_Mixed-Team-Brazzaville_EN_30-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_CROSS",
+  "hold": 1.06,
+  "slow": 1.0,
+  "hook": "Trois collègues, un voyage, trois papiers différents.",
+  "north": "BRAZZAVILLE",
+  "south": "KINSHASA",
+  "passports": [
+   [
+    "Congolais",
+    "Sans visa + ETA",
+    true
+   ],
+   [
+    "Camerounais",
+    "Sans visa + ETA",
+    true
+   ],
+   [
+    "Français",
+    "e-Visa",
+    false
+   ]
+  ],
+  "open_note": "Y travailler ? Papiers à part.",
+  "open_src": "Au 01/01/2027 · Sources : Les Dépêches de Brazzaville via AllAfrica, 29/12/2026 · Journal de Brazza, 29/12/2026",
+  "rule_kicker": "DÉCRET ADOPTÉ LE 28/12/2026",
+  "rule_big": "e-Visa + ETA",
+  "rule_text": "Africains : sans visa, contrôle en ligne. Autres : e-Visa.",
+  "src": "Loi n° 23-2026 · Sources : Les Dépêches de Brazzaville via AllAfrica, 29/12/2026 · Journal de Brazza, 29/12/2026",
+  "steps_title": "Passeport par passeport :\n3 vérifications",
+  "steps": [
+   [
+    "Ressortissants africains",
+    "Sans visa, mais l’ETA en ligne avant le vol"
+   ],
+   [
+    "Autres nationalités",
+    "L’e-Visa, demandé en ligne"
+   ],
+   [
+    "Mission de travail",
+    "Papiers de travail vérifiés à part. Entrer n’est pas travailler."
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group\n(sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "VISA",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Prix sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/SmartLawyer_PROMO_Equipe-Mixte-Brazzaville_FR_30-12-2026_hugo.mp4"
+ }
+]
