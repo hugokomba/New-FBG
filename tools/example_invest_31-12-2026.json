@@ -1,0 +1,384 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "tag": "DRC · CRITICAL MINERALS · OUR APPROACH",
+  "top_chip": "YOUR BOARD ASKS",
+  "top": "Where did every dollar go?",
+  "top_note": "Investing in DRC minerals means showing it.",
+  "bot_chip": "WHAT WE SHOW",
+  "bot": "One file per payment.",
+  "bot_note": "The text, the account, the receipt.",
+  "tgt_kicker": "US DOJ · FCPA GUIDELINES",
+  "tgt_big": "09/06/2025",
+  "tgt_text": "Critical minerals are named among national-security priorities.",
+  "tgt_note": "The FCPA is still enforced. The guidelines steer enforcement; the law is unchanged.",
+  "tgt_src": "Sources: Norton Rose Fulbright, 06/2025 · Latham & Watkins, 18/06/2025",
+  "steps_title": "How we work",
+  "steps_sub": "Before a payment leaves",
+  "steps": [
+   [
+    "Each official fee",
+    "The text that sets it, and the official account it is paid to"
+   ],
+   [
+    "Each intermediary",
+    "Who owns it, its written mandate, what it is paid for"
+   ],
+   [
+    "One file per payment",
+    "Amount, payee, receipt"
+   ]
+  ],
+  "gain_line": "Your compliance team signs off on facts, not on trust.",
+  "gain": [
+   "Fees traced",
+   "Intermediaries known",
+   "Receipts filed"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "split_open",
+    4.8
+   ],
+   [
+    "ctx_big",
+    5.0
+   ],
+   [
+    "steps_cards",
+    8.6
+   ],
+   [
+    "gain_checks",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/SmartLawyer_INVEST_FCPA-Every-Payment-On-Paper_EN_31-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "IDÉE REÇUE",
+  "real_chip": "RÉALITÉ",
+  "tag": "RDC · MINERAIS CRITIQUES · NOTRE APPROCHE",
+  "top_chip": "VOTRE CONSEIL DEMANDE",
+  "top": "Où est allé chaque dollar ?",
+  "top_note": "Investir dans les minerais de RDC, c’est pouvoir le montrer.",
+  "bot_chip": "CE QUE NOUS MONTRONS",
+  "bot": "Un dossier par paiement.",
+  "bot_note": "Le texte, le compte, le reçu.",
+  "tgt_kicker": "DOJ AMÉRICAIN · LIGNES DIRECTRICES FCPA",
+  "tgt_big": "09/06/2025",
+  "tgt_text": "Les minerais critiques figurent parmi les priorités de sécurité nationale.",
+  "tgt_note": "Le FCPA reste appliqué. Les lignes directrices orientent les poursuites ; la loi ne change pas.",
+  "tgt_src": "Sources : Norton Rose Fulbright, 06/2025 · Latham & Watkins, 18/06/2025",
+  "steps_title": "Notre méthode",
+  "steps_sub": "Avant qu’un paiement ne parte",
+  "steps": [
+   [
+    "Chaque redevance officielle",
+    "Le texte qui la fixe, et le compte officiel où elle est payée"
+   ],
+   [
+    "Chaque intermédiaire",
+    "Qui le détient, son mandat écrit, ce pour quoi il est payé"
+   ],
+   [
+    "Un dossier par paiement",
+    "Montant, bénéficiaire, reçu"
+   ]
+  ],
+  "gain_line": "Votre équipe conformité valide des faits, pas une confiance.",
+  "gain": [
+   "Redevances tracées",
+   "Intermédiaires connus",
+   "Reçus classés"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "split_open",
+    4.8
+   ],
+   [
+    "ctx_big",
+    5.0
+   ],
+   [
+    "steps_cards",
+    8.6
+   ],
+   [
+    "gain_checks",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/SmartLawyer_INVEST_FCPA-Chaque-Paiement-Trace_FR_31-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "tag": "DRC · TRADE · IMPORT & EXPORT",
+  "dl_kicker": "Shipping equipment to a DRC project in 2027? Check your FERI first.",
+  "dl_big": "JAN.",
+  "dl_unit": "2027",
+  "dl_size": 290,
+  "dl_text": "New FERI, FERE and AD, and their fees: one platform, SYGREM.",
+  "today_frac": 0.95,
+  "tl_start": "Notice · 11/12/2026",
+  "tl_end": "January 2027",
+  "tl_today": "Today",
+  "dl_src": "Sources: Le Potentiel, 28/12/2026 (OGEFREM notice of 11/12/2026) · Mediacongo, 26/11/2026",
+  "cost_title": "WHAT THE SOURCES SAY",
+  "costs": [
+   "FERI: import · FERE: export · AD: destination certificate",
+   "Fees paid to OGEFREM’s own accounts, not through a third party",
+   "Still to confirm: files opened before January"
+  ],
+  "cost_src": "Sources: Mediacongo, 26/11/2026 · AllAfrica, 02/09/2026 · Le Potentiel, 28/12/2026",
+  "steps_title": "What we check",
+  "steps": [
+   [
+    "Shipper and forwarder",
+    "Set up on the platform, before booking"
+   ],
+   [
+    "The right form for each flow",
+    "Import, export, destination"
+   ],
+   [
+    "Every fee",
+    "To an OGEFREM account, receipt in the file"
+   ]
+  ],
+  "gain_line": "Your cargo file matches on arrival.",
+  "gain": [
+   "No surprise at the port",
+   "The right form",
+   "Every receipt filed"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "dl_open",
+    5.0
+   ],
+   [
+    "ctx_cards",
+    4.8
+   ],
+   [
+    "steps_frise",
+    8.8
+   ],
+   [
+    "gain_center",
+    3.8
+   ],
+   [
+    "core_zoom",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/SmartLawyer_INVEST_FERI-One-Platform-2027_EN_31-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "IDÉE REÇUE",
+  "real_chip": "RÉALITÉ",
+  "tag": "RDC · COMMERCE · IMPORT & EXPORT",
+  "dl_kicker": "Vous livrez un projet en RDC en 2027 ? Vérifiez d’abord votre FERI.",
+  "dl_big": "JANV.",
+  "dl_unit": "2027",
+  "dl_size": 270,
+  "dl_text": "Nouvelles FERI, FERE et AD, et leurs redevances : une plateforme, SYGREM.",
+  "today_frac": 0.95,
+  "tl_start": "Avis · 11/12/2026",
+  "tl_end": "Janvier 2027",
+  "tl_today": "Aujourd’hui",
+  "dl_src": "Sources : Le Potentiel, 28/12/2026 (avis de l’OGEFREM du 11/12/2026) · Mediacongo, 26/11/2026",
+  "cost_title": "CE QUE DISENT LES SOURCES",
+  "costs": [
+   "FERI : import · FERE : export · AD : attestation de destination",
+   "Redevances sur les comptes de l’OGEFREM, sans passer par un tiers",
+   "À confirmer : les dossiers ouverts avant janvier"
+  ],
+  "cost_src": "Sources : Mediacongo, 26/11/2026 · AllAfrica, 02/09/2026 · Le Potentiel, 28/12/2026",
+  "steps_title": "Nos vérifications",
+  "steps": [
+   [
+    "Chargeur et transitaire",
+    "Prêts sur la plateforme, avant la réservation"
+   ],
+   [
+    "La bonne fiche pour chaque flux",
+    "Import, export, destination"
+   ],
+   [
+    "Chaque redevance",
+    "Sur un compte de l’OGEFREM, reçu au dossier"
+   ]
+  ],
+  "gain_line": "Votre dossier cargo concorde à l’arrivée.",
+  "gain": [
+   "Pas de surprise au port",
+   "La bonne fiche",
+   "Chaque reçu classé"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "dl_open",
+    5.0
+   ],
+   [
+    "ctx_cards",
+    4.8
+   ],
+   [
+    "steps_frise",
+    8.8
+   ],
+   [
+    "gain_center",
+    3.8
+   ],
+   [
+    "core_zoom",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/7a16dcdb-197b-5100-98ce-464371ff678a/scratchpad/out/SmartLawyer_INVEST_FERI-Une-Plateforme-2027_FR_31-12-2026_hugo.mp4"
+ }
+]
