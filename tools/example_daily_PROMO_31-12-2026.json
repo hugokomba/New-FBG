@@ -1,0 +1,106 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "SOLUTION_CHAIN",
+  "hold": 1.06,
+  "slow": 1.0,
+  "myth_lbl": "MYTH",
+  "myth": "I signed, so my shares now belong to my holding.",
+  "real_lbl": "REALITY",
+  "reality": "Signed is not transferred. In an OHADA SARL, three steps make it count.",
+  "real_src": "OHADA Uniform Act on commercial companies, art. 317 and 319",
+  "rule_kicker": "HOLDING · OHADA SARL",
+  "rule_big": "Art. 317 and 319",
+  "rule_text": "Written transfer, served on the company, then the RCCM.",
+  "src": "OHADA Uniform Act on commercial companies, art. 317 and 319",
+  "steps_title": "Your shares to your holding:\n3 steps",
+  "top_box": "YOUR SARL",
+  "bot_box": "YOUR HOLDING",
+  "steps": [
+   [
+    "Partners’ consent",
+    "The holding is a third party: holders of 3/4 of the shares agree, unless the articles say otherwise"
+   ],
+   [
+    "A written transfer",
+    "Served on the company"
+   ],
+   [
+    "Articles and RCCM",
+    "Amended articles and RCCM filing: now it binds third parties"
+   ]
+  ],
+  "team_title": "Smart Lawyer (legal)\n+ First Business Group\n(on the ground)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Comment",
+  "cta_kw": "HOLDING",
+  "cta_line": "Free 15-min consultation",
+  "cta_price": "Price on request",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/SmartLawyer_PROMO_Holding-Shares-Transfer_EN_31-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "SOLUTION_CHAIN",
+  "hold": 1.06,
+  "slow": 1.0,
+  "myth_lbl": "IDÉE REÇUE",
+  "myth": "J’ai signé, donc mes parts appartiennent à ma holding.",
+  "real_lbl": "RÉALITÉ",
+  "reality": "Signé n’est pas transféré. En SARL OHADA, trois étapes rendent la cession effective.",
+  "real_src": "Acte uniforme OHADA sur les sociétés commerciales, art. 317 et 319",
+  "rule_kicker": "HOLDING · SARL OHADA",
+  "rule_big": "Art. 317 et 319",
+  "rule_text": "Cession écrite, signifiée à la société, puis le RCCM.",
+  "src": "Acte uniforme OHADA sur les sociétés commerciales, art. 317 et 319",
+  "steps_title": "Vos parts vers votre holding :\n3 étapes",
+  "top_box": "VOTRE SARL",
+  "bot_box": "VOTRE HOLDING",
+  "steps": [
+   [
+    "Accord des associés",
+    "La holding est un tiers : les détenteurs des 3/4 des parts acceptent, sauf statuts contraires"
+   ],
+   [
+    "Une cession écrite",
+    "Signifiée à la société"
+   ],
+   [
+    "Statuts et RCCM",
+    "Statuts modifiés et publicité au RCCM : la cession devient opposable aux tiers"
+   ]
+  ],
+  "team_title": "Smart Lawyer (juridique)\n+ First Business Group\n(sur le terrain)",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "cta_pre": "Commentez",
+  "cta_kw": "HOLDING",
+  "cta_line": "Consultation gratuite de 15 min",
+  "cta_price": "Prix sur demande",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/SmartLawyer_PROMO_Holding-Cession-Parts_FR_31-12-2026_hugo.mp4"
+ }
+]

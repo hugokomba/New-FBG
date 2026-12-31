@@ -1,0 +1,114 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "core": "障碍未到，我们先知；\n障碍出现，我们清除。",
+  "core_gold": [],
+  "cta_pre": "在您做出承诺之前，先与我们沟通：",
+  "cta_main": "预约15分钟免费通话",
+  "cta_alt": "或私信我们",
+  "gain_title": "您的收获",
+  "of": "/",
+  "team": [
+   [
+    "Smart Lawyer",
+    "法律服务",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "实地执行",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "刚果（金） · 税务 · 我们的方法",
+  "hook": "刚果（金）检查暂停期将于1月23日结束。您的档案准备好了吗？",
+  "doc_head": "刚果（金） · 检查暂停期 · 官方信函内容（摘要）",
+  "doc_lines": [
+   [
+    "例行税务、准税务和经济检查",
+    false
+   ],
+   [
+    "在全国范围内暂停",
+    false
+   ],
+   [
+    "自2026年12月7日至2027年1月23日。",
+    true
+   ],
+   [
+    "仍有三项例外。",
+    true
+   ]
+  ],
+  "law_src": "来源：RTNC，2026年12月3日 · Actualite.cd，2026年12月6日",
+  "cost_title": "三项例外",
+  "costs": [
+   "标准化发票的现场检查",
+   "税务机关已安排的稽查任务",
+   "特别豁免：有严重欺诈迹象或紧急情况"
+  ],
+  "cost_src": "来源：RTNC，2026年12月3日 · Actualite.cd，2026年12月6日",
+  "steps_title": "我们的工作方法：1月24日之前",
+  "steps": [
+   [
+    "税款照常缴纳",
+    "每份申报已提交，每张收据已归档"
+   ],
+   [
+    "现在就核查发票",
+    "标准化发票检查从未停止"
+   ],
+   [
+    "每个税种一份档案",
+    "附税务机关联系人，1月24日前备妥"
+   ]
+  ],
+  "gain_line": "检查恢复时，您的团队凭现成档案作答。",
+  "gain": [
+   "全面可见",
+   "决策有据",
+   "没有意外"
+  ],
+  "bg": "grad",
+  "scenes": [
+   [
+    "law_open",
+    5.0
+   ],
+   [
+    "ctx_list",
+    4.6
+   ],
+   [
+    "step1",
+    2.8
+   ],
+   [
+    "step2",
+    2.8
+   ],
+   [
+    "step3",
+    2.8
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_fade",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 0.92,
+  "slow": 1.0,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/wechat/SmartLawyer_INVEST_Audit-Truce-Ready-File_ZH_01-01-2027_hugo.mp4"
+ }
+]

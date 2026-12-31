@@ -1,0 +1,65 @@
+[
+ {
+  "lang": "ZH",
+  "music": "music_intro1.wav",
+  "disclaimer": "一般信息，非法律意见",
+  "model": "ALERTE_PAY",
+  "hold": 1.05,
+  "slow": 1.0,
+  "kicker": "刚果（金） · 工资 · 强制医疗保险",
+  "big": "+2%",
+  "big_size": 215,
+  "big_label": "雇主承担",
+  "head1": "您2027年的工资成本增加了。",
+  "head2": "AMO",
+  "slip_title": "工资单上的变化",
+  "slip_head": "工资单 · 适用《劳动法》的员工",
+  "slip_rows": [
+   [
+    "月工资总额",
+    "100%",
+    "n"
+   ],
+   [
+    "AMO · 雇主",
+    "+2%",
+    "r"
+   ],
+   [
+    "AMO · 员工，代扣",
+    "−0.5%",
+    "g"
+   ],
+   [
+    "缴纳给",
+    "FSS",
+    "k"
+   ]
+  ],
+  "src": "ARC-CSU 2026年7月20日决定 · 来源：Leganews（决定摘要） · RTNC，2026年12月8日 · LePoint.cd，2026年10月7日",
+  "clock_title": "何时开始？",
+  "clock_start": "征收开始：？",
+  "clock_end": "1月发薪",
+  "clock_mid": "开始日期",
+  "clock_note": "尚未正式公布。征收工作正在准备中。",
+  "checks_title": "现在该做什么",
+  "checks": [
+   [
+    "2%列入2027年预算",
+    "按每份工资总额，每月计算"
+   ],
+   [
+    "0.5%显示在工资单上",
+    "员工部分，代扣并列明"
+   ],
+   [
+    "询问FSS",
+    "书面确认开始日期，在1月发薪之前"
+   ]
+  ],
+  "cta_pre": "您有多少员工？请评论",
+  "cta_kw": "AMO",
+  "cta_line": "预约15分钟免费通话",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/wechat/SmartLawyer_AMO-Payroll-2027_ZH_31-12-2026_hugo.mp4"
+ }
+]

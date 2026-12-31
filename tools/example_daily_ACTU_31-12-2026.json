@@ -1,0 +1,135 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_PAY",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "DRC · PAYROLL · COMPULSORY HEALTH INSURANCE",
+  "big": "+2%",
+  "big_size": 215,
+  "big_label": "EMPLOYER SHARE",
+  "head1": "Your 2027 payroll just got heavier.",
+  "head2": "AMO",
+  "slip_title": "What it changes on a payslip",
+  "slip_head": "PAYSLIP · LABOUR CODE STAFF",
+  "slip_rows": [
+   [
+    "Gross monthly pay",
+    "100%",
+    "n"
+   ],
+   [
+    "AMO · employer",
+    "+2%",
+    "r"
+   ],
+   [
+    "AMO · employee, withheld",
+    "−0.5%",
+    "g"
+   ],
+   [
+    "Paid to",
+    "FSS",
+    "k"
+   ]
+  ],
+  "src": "Decision ARC-CSU of 20/07/2026 · Sources: Leganews (decision summary) · RTNC, 08/12/2026 · LePoint.cd, 07/10/2026",
+  "clock_title": "When does it start?",
+  "clock_start": "Collection\nstarts: ?",
+  "clock_end": "January\npayroll",
+  "clock_mid": "Start date",
+  "clock_note": "Not official yet. Collection is being prepared.",
+  "checks_title": "What to do now",
+  "checks": [
+   [
+    "2% in the 2027 budget",
+    "On every gross salary, every month"
+   ],
+   [
+    "0.5% on the payslip",
+    "The employee share, withheld and shown"
+   ],
+   [
+    "Ask the FSS",
+    "The start date, in writing, before January payroll"
+   ]
+  ],
+  "cta_pre": "How many employees? Comment",
+  "cta_kw": "AMO",
+  "cta_line": "for a free 15-min call",
+  "subs": {
+   "open": "Votre masse salariale 2027 vient de prendre 2 % : la part employeur de l’AMO.",
+   "slip": "Salaire brut : 2 % à la charge de l’employeur, 0,5 % retenus au salarié, versés au FSS.",
+   "clock": "La date de départ n’est pas encore officielle. La collecte se prépare.",
+   "checks": "Budgétez les 2 %, montrez les 0,5 % sur le bulletin, demandez la date au FSS par écrit.",
+   "cta": "Combien de salariés ? Commentez AMO pour 15 minutes offertes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/SmartLawyer_AMO-Payroll-2027_EN_31-12-2026_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_PAY",
+  "hold": 1.1,
+  "slow": 1.0,
+  "kicker": "RDC · PAIE · ASSURANCE MALADIE OBLIGATOIRE",
+  "big": "+2 %",
+  "big_size": 215,
+  "big_label": "PART EMPLOYEUR",
+  "head1": "Votre masse salariale 2027 vient de s’alourdir.",
+  "head2": "AMO",
+  "slip_title": "Ce qui change sur le bulletin",
+  "slip_head": "BULLETIN DE PAIE · CODE DU TRAVAIL",
+  "slip_rows": [
+   [
+    "Salaire brut mensuel",
+    "100 %",
+    "n"
+   ],
+   [
+    "AMO · employeur",
+    "+2 %",
+    "r"
+   ],
+   [
+    "AMO · salarié, retenue",
+    "−0,5 %",
+    "g"
+   ],
+   [
+    "Versé au",
+    "FSS",
+    "k"
+   ]
+  ],
+  "src": "Décision ARC-CSU du 20/07/2026 · Sources : Leganews (résumé de la décision) · RTNC, 08/12/2026 · LePoint.cd, 07/10/2026",
+  "clock_title": "Quand cela commence-t-il ?",
+  "clock_start": "Début de la\ncollecte : ?",
+  "clock_end": "Paie de\njanvier",
+  "clock_mid": "Date de départ",
+  "clock_note": "Pas encore officielle. La collecte se prépare.",
+  "checks_title": "À faire maintenant",
+  "checks": [
+   [
+    "2 % au budget 2027",
+    "Sur chaque salaire brut, chaque mois"
+   ],
+   [
+    "0,5 % sur le bulletin",
+    "La part du salarié, retenue et affichée"
+   ],
+   [
+    "Interrogez le FSS",
+    "La date de départ, par écrit, avant la paie de janvier"
+   ]
+  ],
+  "cta_pre": "Combien de salariés ? Commentez",
+  "cta_kw": "AMO",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/SmartLawyer_AMO-Paie-2027_FR_31-12-2026_hugo.mp4"
+ }
+]
