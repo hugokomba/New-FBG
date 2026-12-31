@@ -1,0 +1,404 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "DRC · TAX · OUR APPROACH",
+  "hook": "The DRC audit truce ends on 23 January. Is your file ready?",
+  "doc_head": "DRC · AUDIT TRUCE · WHAT THE OFFICIAL LETTER SAYS (SUMMARY)",
+  "doc_lines": [
+   [
+    "Routine tax, parafiscal and economic checks",
+    false
+   ],
+   [
+    "are paused nationwide",
+    false
+   ],
+   [
+    "from 7 December 2026 to 23 January 2027.",
+    true
+   ],
+   [
+    "Three exceptions remain.",
+    true
+   ]
+  ],
+  "law_src": "Sources: RTNC, 03/12/2026 · Actualite.cd, 06/12/2026",
+  "cost_title": "THE 3 EXCEPTIONS",
+  "costs": [
+   "Field checks on standardised invoices",
+   "Missions already scheduled by the revenue agencies",
+   "Special derogation: serious signs of fraud, or urgency"
+  ],
+  "cost_src": "Sources: RTNC, 03/12/2026 · Actualite.cd, 06/12/2026",
+  "steps_title": "How we work, before 24 January",
+  "steps": [
+   [
+    "Taxes still due",
+    "Every return filed, every receipt in the file"
+   ],
+   [
+    "Invoices tested now",
+    "Standardised-invoice checks never stopped"
+   ],
+   [
+    "One file per tax",
+    "With the agency contact, ready before 24 January"
+   ]
+  ],
+  "gain_line": "When checks restart, your team answers from a ready file.",
+  "gain": [
+   "Full visibility",
+   "Informed decisions",
+   "No surprises"
+  ],
+  "bg": "grad",
+  "scenes": [
+   [
+    "law_open",
+    5.0
+   ],
+   [
+    "ctx_list",
+    4.6
+   ],
+   [
+    "step1",
+    2.8
+   ],
+   [
+    "step2",
+    2.8
+   ],
+   [
+    "step3",
+    2.8
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_fade",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/SmartLawyer_INVEST_Audit-Truce-Ready-File_EN_01-01-2027_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "RDC · FISCALITÉ · NOTRE APPROCHE",
+  "hook": "La trêve des contrôles finit le 23 janvier. Votre dossier est prêt ?",
+  "doc_head": "RDC · TRÊVE DES CONTRÔLES · CE QUE DIT LA LETTRE OFFICIELLE (RÉSUMÉ)",
+  "doc_lines": [
+   [
+    "Les contrôles fiscaux, parafiscaux et économiques de routine",
+    false
+   ],
+   [
+    "sont suspendus sur tout le territoire",
+    false
+   ],
+   [
+    "du 7 décembre 2026 au 23 janvier 2027.",
+    true
+   ],
+   [
+    "Trois exceptions demeurent.",
+    true
+   ]
+  ],
+  "law_src": "Sources : RTNC, 03/12/2026 · Actualite.cd, 06/12/2026",
+  "cost_title": "LES 3 EXCEPTIONS",
+  "costs": [
+   "Contrôles de terrain sur la facture normalisée",
+   "Missions déjà programmées par les régies financières",
+   "Dérogation spéciale : indices sérieux de fraude, ou urgence"
+  ],
+  "cost_src": "Sources : RTNC, 03/12/2026 · Actualite.cd, 06/12/2026",
+  "steps_title": "Notre méthode, avant le 24 janvier",
+  "steps": [
+   [
+    "Les impôts restent dus",
+    "Chaque déclaration déposée, chaque reçu au dossier"
+   ],
+   [
+    "Factures testées dès maintenant",
+    "Les contrôles de la facture normalisée continuent"
+   ],
+   [
+    "Un dossier par impôt",
+    "Avec l’interlocuteur de la régie, prêt avant le 24 janvier"
+   ]
+  ],
+  "gain_line": "Quand les contrôles reprennent, votre équipe répond avec un dossier prêt.",
+  "gain": [
+   "Une visibilité complète",
+   "Des décisions éclairées",
+   "Aucune surprise"
+  ],
+  "bg": "grad",
+  "scenes": [
+   [
+    "law_open",
+    5.0
+   ],
+   [
+    "ctx_list",
+    4.6
+   ],
+   [
+    "step1",
+    2.8
+   ],
+   [
+    "step2",
+    2.8
+   ],
+   [
+    "step3",
+    2.8
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_fade",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/SmartLawyer_INVEST_Treve-Controles-Dossier-Pret_FR_01-01-2027_hugo.mp4"
+ },
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "ANGOLA · OIL · WITH A LOCAL CORRESPONDENT",
+  "q": "Buying into an Angolan oil block?",
+  "q_sub": "When does it really close?",
+  "tgt_kicker": "ANGOLA · BLOCK 28 · DECEMBER 2026",
+  "tgt_big": "27.5%",
+  "tgt_text": "Azule Energy’s stake transfer to QatarEnergy: approved by executive decree.",
+  "tgt_note": "Azule (BP–Eni) remains operator with 32.5%. Angola is not OHADA.",
+  "tgt_src": "Sources: Club of Mozambique (Reuters), 16/12/2026 · Upstream, 21/12/2026",
+  "steps_title": "How we work",
+  "steps": [
+   [
+    "Who approves, by which act",
+    "With our local correspondent, and where it is published"
+   ],
+   [
+    "A written condition",
+    "A condition of closing in the purchase agreement"
+   ],
+   [
+    "Closing after the decree",
+    "Read word for word before closing"
+   ]
+  ],
+  "gain_line": "Your board plans on the approval step, not on a guess.",
+  "gain": [
+   "Approval mapped",
+   "Condition written",
+   "Decree read"
+  ],
+  "bg": "tri",
+  "scenes": [
+   [
+    "q_open",
+    4.4
+   ],
+   [
+    "ctx_big",
+    5.0
+   ],
+   [
+    "steps_list",
+    8.6
+   ],
+   [
+    "gain_checks",
+    3.8
+   ],
+   [
+    "core_lines",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/SmartLawyer_INVEST_Angola-Decree-Before-Closing_EN_01-01-2027_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "tag": "ANGOLA · PÉTROLE · AVEC UN CORRESPONDANT LOCAL",
+  "q": "Vous entrez dans un bloc pétrolier angolais ?",
+  "q_sub": "Quand est-ce vraiment conclu ?",
+  "tgt_kicker": "ANGOLA · BLOC 28 · DÉCEMBRE 2026",
+  "tgt_big": "27,5 %",
+  "tgt_text": "La cession d’Azule Energy à QatarEnergy : approuvée par décret exécutif.",
+  "tgt_note": "Azule (BP–Eni) reste opérateur avec 32,5 %. L’Angola n’est pas OHADA.",
+  "tgt_src": "Sources : Club of Mozambique (Reuters), 16/12/2026 · Upstream, 21/12/2026",
+  "steps_title": "Notre méthode",
+  "steps": [
+   [
+    "Qui approuve, par quel acte",
+    "Avec notre correspondant local, et où c’est publié"
+   ],
+   [
+    "Une condition écrite",
+    "Une condition de la conclusion dans le contrat d’achat"
+   ],
+   [
+    "Conclure après le décret",
+    "Lu mot à mot avant de conclure"
+   ]
+  ],
+  "gain_line": "Votre conseil planifie sur l’étape d’approbation, pas sur une supposition.",
+  "gain": [
+   "Approbation identifiée",
+   "Condition écrite",
+   "Décret lu"
+  ],
+  "bg": "tri",
+  "scenes": [
+   [
+    "q_open",
+    4.4
+   ],
+   [
+    "ctx_big",
+    5.0
+   ],
+   [
+    "steps_list",
+    8.6
+   ],
+   [
+    "gain_checks",
+    3.8
+   ],
+   [
+    "core_lines",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/189e3019-0831-5784-926a-db8d32cbf3b7/scratchpad/out/SmartLawyer_INVEST_Angola-Decret-Avant-Conclusion_FR_01-01-2027_hugo.mp4"
+ }
+]
