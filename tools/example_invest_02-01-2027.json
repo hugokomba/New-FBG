@@ -1,0 +1,366 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "tag": "DRC · MINING · SUBCONTRACTING",
+  "myth": "“Registered in Kinshasa, so it is Congolese-owned.”",
+  "reality": "Eligibility depends on who really owns it and who manages it.",
+  "myth_src": "Sources: Miningmx, 18/12/2026 · SMM, 22/12/2026",
+  "tgt_kicker": "ARSP · THE SUBCONTRACTING REGULATOR · 16/12/2026",
+  "tgt_big": "51%",
+  "tgt_text": "A whole open-pit mining tender cancelled over suspected front companies.",
+  "tgt_note": "An eligible subcontractor is at least 51% Congolese-owned.",
+  "tgt_src": "Sources: Miningmx, 18/12/2026 · SMM, 22/12/2026",
+  "steps_title": "What we check before you sign",
+  "steps": [
+   [
+    "Shareholders, RCCM extract",
+    "The register: at least 51% Congolese"
+   ],
+   [
+    "Who manages, who signs",
+    "The real managers and signatories, not just the owners"
+   ],
+   [
+    "ARSP file before the bid",
+    "The partner’s ARSP documents in your file"
+   ]
+  ],
+  "gain_line": "Your bid already answers the regulator’s first question.",
+  "gain": [
+   "Partner verified",
+   "File complete",
+   "No surprises"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "myth_open",
+    5.0
+   ],
+   [
+    "ctx_big",
+    4.6
+   ],
+   [
+    "steps_frise",
+    8.6
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_zoom",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/be41fb43-2929-555c-bd41-5d43d74e81aa/scratchpad/out/SmartLawyer_INVEST_Subcontractor-Ownership-Check_EN_02-01-2027_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "IDÉE REÇUE",
+  "real_chip": "RÉALITÉ",
+  "tag": "RDC · MINES · SOUS-TRAITANCE",
+  "myth": "« Immatriculé à Kinshasa, donc à capitaux congolais. »",
+  "reality": "L’éligibilité dépend de qui détient réellement la société et de qui la dirige.",
+  "myth_src": "Sources : Miningmx, 18/12/2026 · SMM, 22/12/2026",
+  "tgt_kicker": "ARSP · LE RÉGULATEUR DE LA SOUS-TRAITANCE · 16/12/2026",
+  "tgt_big": "51 %",
+  "tgt_text": "Tout un appel d’offres minier à ciel ouvert annulé sur soupçon de sociétés écrans.",
+  "tgt_note": "Un sous-traitant éligible est détenu à 51 % au moins par des Congolais.",
+  "tgt_src": "Sources : Miningmx, 18/12/2026 · SMM, 22/12/2026",
+  "steps_title": "Ce que nous vérifions avant votre signature",
+  "steps": [
+   [
+    "Actionnaires, extrait RCCM",
+    "Le registre : 51 % congolais au moins"
+   ],
+   [
+    "Qui dirige, qui signe",
+    "Les vrais dirigeants et signataires, pas seulement les détenteurs"
+   ],
+   [
+    "Dossier ARSP avant l’offre",
+    "Les documents ARSP du partenaire dans votre dossier"
+   ]
+  ],
+  "gain_line": "Votre offre répond déjà à la première question du régulateur.",
+  "gain": [
+   "Partenaire vérifié",
+   "Dossier complet",
+   "Aucune surprise"
+  ],
+  "bg": "arcs",
+  "scenes": [
+   [
+    "myth_open",
+    5.0
+   ],
+   [
+    "ctx_big",
+    4.6
+   ],
+   [
+    "steps_frise",
+    8.6
+   ],
+   [
+    "gain_center",
+    3.6
+   ],
+   [
+    "core_zoom",
+    3.4
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/be41fb43-2929-555c-bd41-5d43d74e81aa/scratchpad/out/SmartLawyer_INVEST_Sous-Traitant-Capitaux-Congolais_FR_02-01-2027_hugo.mp4"
+ },
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "core": "We know the roadblocks before you hit them, and we clear them.",
+  "core_gold": [
+   "roadblocks",
+   "clear"
+  ],
+  "cta_pre": "Talk to us before you commit:",
+  "cta_main": "Book a free 15 min call",
+  "cta_alt": "or DM us",
+  "gain_title": "WHAT YOU GAIN",
+  "of": " of ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Legal",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "On the ground",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "MYTH",
+  "real_chip": "REALITY",
+  "tag": "DRC · COBALT · EXPORTS",
+  "pins": [
+   "LUALABA",
+   "SHANGHAI"
+  ],
+  "halt": "HALTED SINCE 30/11/2026",
+  "q": "Buying DRC cobalt for 2027?",
+  "q_sub": "Is the quota really secured?",
+  "date": "30/11/2026",
+  "date_what": "DRC cobalt exports halted",
+  "ctx1": "All exports, artisanal included, until a new decision expressly allows them.",
+  "ctx2": "Unshipped volumes do not roll over automatically. 2026 and 2027 rights guarantee nothing at restart.",
+  "ctx_src": "Sources: Agence Ecofin, 23/11/2026 · Bankable, 24/11/2026",
+  "steps_title": "How we work",
+  "steps": [
+   [
+    "Allocated vs shipped",
+    "Rebuilt month by month"
+   ],
+   [
+    "Contracts on authorised volumes",
+    "Each supply contract aligned"
+   ],
+   [
+    "The new decision, word for word",
+    "Volumes and allocation rules, read before shipping resumes"
+   ]
+  ],
+  "gain_line": "A first review is planned four months after the halt. Your plan does not rest on a guess.",
+  "gain": [
+   "Volumes rebuilt",
+   "Contracts aligned",
+   "Decision read"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "cobalt_map_open",
+    5.2
+   ],
+   [
+    "ctx_card",
+    5.0
+   ],
+   [
+    "steps_outline",
+    8.6
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/be41fb43-2929-555c-bd41-5d43d74e81aa/scratchpad/out/SmartLawyer_INVEST_Cobalt-2027-Quota_EN_02-01-2027_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "core": "Nous connaissons les blocages avant que vous les rencontriez, et nous les neutralisons.",
+  "core_gold": [
+   "blocages",
+   "neutralisons"
+  ],
+  "cta_pre": "Parlez-nous avant de vous engager :",
+  "cta_main": "Réservez un appel gratuit de 15 min",
+  "cta_alt": "ou écrivez-nous",
+  "gain_title": "CE QUE VOUS GAGNEZ",
+  "of": " sur ",
+  "team": [
+   [
+    "Smart Lawyer",
+    "Juridique",
+    "sl_logo.png"
+   ],
+   [
+    "First Business Group",
+    "Sur le terrain",
+    "fbg_logo.png"
+   ]
+  ],
+  "myth_chip": "IDÉE REÇUE",
+  "real_chip": "RÉALITÉ",
+  "tag": "RDC · COBALT · EXPORTATIONS",
+  "pins": [
+   "LUALABA",
+   "SHANGHAI"
+  ],
+  "halt": "ARRÊT DEPUIS LE 30/11/2026",
+  "q": "Vous achetez du cobalt de RDC pour 2027 ?",
+  "q_sub": "Le quota est-il vraiment acquis ?",
+  "date": "30/11/2026",
+  "date_what": "Exportations de cobalt de la RDC arrêtées",
+  "ctx1": "Toutes les exportations, artisanal compris, jusqu’à une décision expresse de reprise.",
+  "ctx2": "Volumes non expédiés : pas de report automatique. Droits 2026 et 2027 : aucune garantie à la reprise.",
+  "ctx_src": "Sources : Agence Ecofin, 23/11/2026 · Bankable, 24/11/2026",
+  "steps_title": "Notre méthode",
+  "steps": [
+   [
+    "Attribué et expédié",
+    "Reconstitués mois par mois"
+   ],
+   [
+    "Contrats sur les volumes autorisés",
+    "Chaque contrat aligné"
+   ],
+   [
+    "La nouvelle décision, mot à mot",
+    "Volumes et règles d’attribution lus avant la reprise des envois"
+   ]
+  ],
+  "gain_line": "Un premier réexamen est prévu quatre mois après l’arrêt. Votre plan ne repose pas sur une supposition.",
+  "gain": [
+   "Volumes reconstitués",
+   "Contrats alignés",
+   "Décision lue"
+  ],
+  "bg": "lines",
+  "scenes": [
+   [
+    "cobalt_map_open",
+    5.2
+   ],
+   [
+    "ctx_card",
+    5.0
+   ],
+   [
+    "steps_outline",
+    8.6
+   ],
+   [
+    "gain_pills",
+    3.8
+   ],
+   [
+    "core_words",
+    3.6
+   ],
+   [
+    "cta",
+    4.6
+   ]
+  ],
+  "hold": 1.12,
+  "slow": 1.08,
+  "out": "/tmp/claude-0/-home-claude-new-fbg/be41fb43-2929-555c-bd41-5d43d74e81aa/scratchpad/out/SmartLawyer_INVEST_Cobalt-Quota-2027_FR_02-01-2027_hugo.mp4"
+ }
+]
