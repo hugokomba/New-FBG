@@ -1,0 +1,74 @@
+[
+ {
+  "lang": "EN",
+  "music": "music_intro1.wav",
+  "disclaimer": "General information, not legal advice",
+  "model": "ALERTE_SPLIT2",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "DRC · EXPORTS TO THE US · AGOA",
+  "top_chip": "RWANDA · SOUTH AFRICA",
+  "top": "Out of AGOA since 01/01/2027.",
+  "top_note": "US duty-free access under AGOA ends for both countries.",
+  "bot_chip": "DRC",
+  "bot": "Still eligible.",
+  "bot_note": "AGOA now runs to December 2028.",
+  "fx_kicker": "FROM 01/01/2027",
+  "fx_title": "What is confirmed",
+  "facts": [
+   "Rwanda and South Africa: AGOA benefits end",
+   "The DRC keeps its eligibility",
+   "AGOA extended to December 2028"
+  ],
+  "fx_src": "Sources: USTR, 02/11/2026 · GHY International, 03/11/2026 · Radio Okapi, 25/09/2026 · CRS, 16/11/2026",
+  "dc_title": "Three checks before you ship",
+  "docs": [
+   "Your product line: covered?",
+   "Origin: prove where it was made",
+   "ANAPEX: procedures and standards"
+  ],
+  "cta_pre": "What would you sell in the US? Comment",
+  "cta_kw": "EXPORT",
+  "cta_line": "for a free 15-min call",
+  "subs": {
+   "open": "Le Rwanda et l’Afrique du Sud sortent de l’AGOA au 01/01/2027. La RDC reste éligible, jusqu’en décembre 2028.",
+   "facts": "Fin de l’AGOA pour le Rwanda et l’Afrique du Sud ; la RDC reste éligible ; l’AGOA court jusqu’en décembre 2028.",
+   "docs": "Votre produit est-il couvert ? Prouvez l’origine. Passez par l’ANAPEX pour les procédures et les normes.",
+   "cta": "Commentez EXPORT pour un appel gratuit de 15 minutes."
+  },
+  "out": "/tmp/claude-0/-home-claude-new-fbg/be41fb43-2929-555c-bd41-5d43d74e81aa/scratchpad/out/SmartLawyer_AGOA-DRC-Still-In_EN_01-01-2027_hugo.mp4"
+ },
+ {
+  "lang": "FR",
+  "music": "music_intro2.wav",
+  "disclaimer": "Information générale, pas un conseil juridique",
+  "model": "ALERTE_SPLIT2",
+  "hold": 1.12,
+  "slow": 1.0,
+  "kicker": "RDC · EXPORT VERS LES USA · AGOA",
+  "top_chip": "RWANDA · AFRIQUE DU SUD",
+  "top": "Hors de l’AGOA depuis le 01/01/2027.",
+  "top_note": "Fin de l’accès sans droits au marché américain au titre de l’AGOA.",
+  "bot_chip": "RDC",
+  "bot": "Toujours éligible.",
+  "bot_note": "L’AGOA court désormais jusqu’en décembre 2028.",
+  "fx_kicker": "DEPUIS LE 01/01/2027",
+  "fx_title": "Ce qui est confirmé",
+  "facts": [
+   "Rwanda et Afrique du Sud : fin des avantages AGOA",
+   "La RDC conserve son éligibilité",
+   "AGOA prolongé jusqu’en décembre 2028"
+  ],
+  "fx_src": "Sources : USTR, 02/11/2026 · GHY International, 03/11/2026 · Radio Okapi, 25/09/2026 · CRS, 16/11/2026",
+  "dc_title": "Trois vérifications avant d’expédier",
+  "docs": [
+   "Votre ligne de produit : couverte ?",
+   "L’origine : prouvez où il est fabriqué",
+   "ANAPEX : procédures et normes"
+  ],
+  "cta_pre": "Que vendriez-vous aux USA ? Commentez",
+  "cta_kw": "EXPORT",
+  "cta_line": "pour 15 minutes offertes",
+  "out": "/tmp/claude-0/-home-claude-new-fbg/be41fb43-2929-555c-bd41-5d43d74e81aa/scratchpad/out/SmartLawyer_AGOA-RDC-Reste-Eligible_FR_01-01-2027_hugo.mp4"
+ }
+]
